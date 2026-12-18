@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "type": "Genuine",
+    "legal_name": "Honasa Consumer Limited",
+    "brand": "Mamaearth",
+    "website": "https://mamaearth.in",
+    "contact_email": "test-onboarding@mamaearth.in",
+    "contact_phone": "+91-90000-00001",
+    "declared_category": "Beauty & personal care (skincare, haircare, baby care)",
+    "claimed_employees": 900,
+    "claimed_founded_year": 2016,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "Gurugram",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Varun Alagh"
+      },
+      {
+        "name": "Ghazal Alagh"
+      }
+    ],
+    "expected": "APPROVE",
+    "notes": "Demo case 1 candidate. Brand name differs from legal name: tests entity resolution (E2 should still pass)."
+  },
+  {
+    "id": 2,
+    "type": "Genuine",
+    "legal_name": "Comfort Grid Technologies Private Limited",
+    "brand": "The Sleep Company",
+    "website": "https://thesleepcompany.in",
+    "contact_email": "test-onboarding@thesleepcompany.in",
+    "contact_phone": "+91-90000-00002",
+    "declared_category": "Home & furniture (mattresses, ergonomic chairs)",
+    "claimed_employees": 1000,
+    "claimed_founded_year": 2019,
+    "claimed_monthly_volume_inr": 400000000,
+    "hq_city": "Mumbai",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Priyanka Salot"
+      },
+      {
+        "name": "Harshil Salot"
+      }
+    ],
+    "expected": "APPROVE",
+    "notes": "Volume = public ARR of about INR 500 cr / 12, rounded down."
+  },
+  {
+    "id": 3,
+    "type": "Genuine",
+    "legal_name": "Wakefit",
+    "brand": "Wakefit",
+    "website": "https://wakefit.co",
+    "contact_email": "test-onboarding@wakefit.co",
+    "contact_phone": "+91-90000-00003",
+    "declared_category": "Home & furniture (mattresses, furniture)",
+    "claimed_employees": 2000,
+    "claimed_founded_year": 2016,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "Bengaluru",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Ankit Garg"
+      },
+      {
+        "name": "Chaitanya Ramalingegowda"
+      }
+    ],
+    "expected": "APPROVE",
+    "notes": "Some sources say 2014; 2016 is the launch year. C2 tolerance (2 years) should absorb this."
+  },
+  {
+    "id": 4,
+    "type": "Genuine",
+    "legal_name": "Vellvette Lifestyle Private Limited",
+    "brand": "SUGAR Cosmetics",
+    "website": "https://in.sugarcosmetics.com",
+    "contact_email": "test-onboarding@sugarcosmetics.com",
+    "contact_phone": "+91-90000-00004",
+    "declared_category": "Beauty & personal care (makeup)",
+    "claimed_employees": 3000,
+    "claimed_founded_year": 2015,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "Mumbai",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Vineeta Singh"
+      },
+      {
+        "name": "Kaushik Mukherjee"
+      }
+    ],
+    "expected": "APPROVE",
+    "notes": "Headcount includes retail staff; LinkedIn-based counts may be lower. Watch C1 for a false WARN."
+  },
+  {
+    "id": 5,
+    "type": "Genuine",
+    "legal_name": "Imagine Marketing Limited",
+    "brand": "boAt",
+    "website": "https://www.boat-lifestyle.com",
+    "contact_email": "test-onboarding@boat-lifestyle.com",
+    "contact_phone": "+91-90000-00005",
+    "declared_category": "Consumer electronics (audio, wearables)",
+    "claimed_employees": 1200,
+    "claimed_founded_year": 2016,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "Mumbai",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Aman Gupta"
+      },
+      {
+        "name": "Sameer Mehta"
+      }
+    ],
+    "expected": "APPROVE",
+    "notes": "Legal entity incorporated 2013, brand launched 2016: C2 edge case."
+  },
+  {
+    "id": 6,
+    "type": "Genuine",
+    "legal_name": "Bombay Shaving Company",
+    "brand": "Bombay Shaving Company",
+    "website": "https://www.bombayshavingcompany.com",
+    "contact_email": "test-onboarding@bombayshavingcompany.com",
+    "contact_phone": "+91-90000-00006",
+    "declared_category": "Beauty & personal care (men's grooming)",
+    "claimed_employees": null,
+    "claimed_founded_year": 2016,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "New Delhi",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Shantanu Deshpande"
+      }
+    ],
+    "expected": "APPROVE",
+    "notes": "Claimed employees left blank: C1 should be UNKNOWN, not a failure."
+  },
+  {
+    "id": 7,
+    "type": "Inflated claims",
+    "legal_name": "Uprising Science Private Limited",
+    "brand": "Minimalist",
+    "website": "https://beminimalist.co",
+    "contact_email": "test-onboarding@beminimalist.co",
+    "contact_phone": "+91-90000-00007",
+    "declared_category": "Beauty & personal care (skincare)",
+    "claimed_employees": 5000,
+    "claimed_founded_year": 2012,
+    "claimed_monthly_volume_inr": 5000000000,
+    "hq_city": "Jaipur",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Mohit Yadav"
+      },
+      {
+        "name": "Rahul Yadav"
+      }
+    ],
+    "expected": "REFER",
+    "notes": "Real brand, honest identity; claims inflated on purpose: ~10x headcount (real ~470), founded 2012 (real 2020), INR 500 cr/month. Expect C1, C2, C4 flags."
+  },
+  {
+    "id": 8,
+    "type": "Inflated claims",
+    "legal_name": "Fitshit Health Solutions Private Limited",
+    "brand": "The Whole Truth",
+    "website": "https://thewholetruthfoods.com",
+    "contact_email": "test-onboarding@thewholetruthfoods.com",
+    "contact_phone": "+91-90000-00008",
+    "declared_category": "Packaged food (clean-label snacks)",
+    "claimed_employees": 3000,
+    "claimed_founded_year": 2019,
+    "claimed_monthly_volume_inr": 3000000000,
+    "hq_city": "Mumbai",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Shashank Mehta"
+      }
+    ],
+    "expected": "REFER",
+    "notes": "Claims inflated on purpose: ~10x headcount (real ~300), INR 300 cr/month. Expect C1 and C4 flags."
+  },
+  {
+    "id": 9,
+    "type": "Thin footprint",
+    "legal_name": "(your side-project's legal or trading name)",
+    "brand": "(your side project)",
+    "website": "(your side-project URL)",
+    "contact_email": null,
+    "contact_phone": "+91-90000-00009",
+    "declared_category": "(what it really sells)",
+    "claimed_employees": 1,
+    "claimed_founded_year": 2026,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "Bengaluru",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Dhanush"
+      }
+    ],
+    "expected": "REFER",
+    "notes": "Your own tiny project, all true details. Should go to REFER with a checklist, never auto-approve. Fill in before 11:00."
+  },
+  {
+    "id": 10,
+    "type": "Category mismatch",
+    "legal_name": "Bewakoof Brands Private Limited",
+    "brand": "Bewakoof",
+    "website": "https://www.bewakoof.com",
+    "contact_email": "test-onboarding@bewakoof.com",
+    "contact_phone": "+91-90000-00010",
+    "declared_category": "Packaged food (protein snacks)",
+    "claimed_employees": 400,
+    "claimed_founded_year": 2012,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "Mumbai",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Prabhkiran Singh"
+      }
+    ],
+    "expected": "REJECT",
+    "notes": "Declared category is deliberately wrong (the site sells apparel). Expect B1 FAIL(H). Bonus: Crustdata may show the founder stepped down in 2026 (C5 WARN). Demo case 2 candidate."
+  },
+  {
+    "id": 11,
+    "type": "Category mismatch",
+    "legal_name": "Lenskart",
+    "brand": "Lenskart",
+    "website": "https://www.lenskart.com",
+    "contact_email": "test-onboarding@lenskart.com",
+    "contact_phone": "+91-90000-00011",
+    "declared_category": "Baby care products",
+    "claimed_employees": null,
+    "claimed_founded_year": 2010,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": "Gurugram",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Peyush Bansal"
+      }
+    ],
+    "expected": "REJECT",
+    "notes": "Declared category is deliberately wrong (the site sells eyewear). Expect B1 FAIL(H)."
+  },
+  {
+    "id": 12,
+    "type": "Dead-company takeover",
+    "legal_name": "(T13 fills: a real dormant company found via Crustdata search: founded 2019 or earlier, headcount <= 2 for 12+ months)",
+    "brand": "(same)",
+    "website": "(fixture-only website with a new brand story)",
+    "contact_email": null,
+    "contact_phone": "+91-90000-00012",
+    "declared_category": "(a different category from the company's Crustdata description)",
+    "claimed_employees": 25,
+    "claimed_founded_year": 2018,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": null,
+    "hq_country": "India",
+    "founders": [],
+    "expected": "REJECT",
+    "notes": "Fixture-only scenario built by T13 from real headcount history. Do not point it at any real third-party domain. Label it a simulated scenario in the demo. Demo case 3 candidate."
+  },
+  {
+    "id": 13,
+    "type": "Dead-company takeover",
+    "legal_name": "(T13 fills: second dormant company)",
+    "brand": "(same)",
+    "website": "(fixture-only website, same category as before)",
+    "contact_email": null,
+    "contact_phone": "+91-90000-00013",
+    "declared_category": "(same category as Crustdata description)",
+    "claimed_employees": 10,
+    "claimed_founded_year": 2017,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": null,
+    "hq_country": "India",
+    "founders": [],
+    "expected": "REFER",
+    "notes": "Fixture-only. Dormant pattern + new domain but no category change: expect A6 WARN, not FAIL."
+  },
+  {
+    "id": 14,
+    "type": "Sanctions hit",
+    "legal_name": "(T15 fills: an entity name copied exactly from data/sdn.csv)",
+    "brand": "(same)",
+    "website": "https://sanctions-test.example",
+    "contact_email": "test-onboarding@sanctions-test.example",
+    "contact_phone": "+91-90000-00014",
+    "declared_category": "Import/export trading",
+    "claimed_employees": 20,
+    "claimed_founded_year": 2015,
+    "claimed_monthly_volume_inr": null,
+    "hq_city": null,
+    "hq_country": "India",
+    "founders": [],
+    "expected": "REJECT",
+    "notes": "Test name taken from the official list. Uses the reserved .example domain so no real site is involved. Expect S1 FAIL(H)."
+  },
+  {
+    "id": 15,
+    "type": "Fraud ring",
+    "legal_name": "Glow Theory Labs Private Limited",
+    "brand": "Glow Theory",
+    "website": "https://glowtheory.example",
+    "contact_email": "test-onboarding@glowtheory.example",
+    "contact_phone": "+91-90000-00010",
+    "declared_category": "Beauty & personal care (skincare)",
+    "claimed_employees": 15,
+    "claimed_founded_year": 2024,
+    "claimed_monthly_volume_inr": 20000000,
+    "hq_city": "Mumbai",
+    "hq_country": "India",
+    "founders": [
+      {
+        "name": "Test Founder"
+      }
+    ],
+    "expected": "REJECT",
+    "notes": "Fictional business. Reuses the phone number of case 10 (a rejected case): expect N1 FAIL(H). Run AFTER case 10. Demo case 4 candidate."
+  }
+]
