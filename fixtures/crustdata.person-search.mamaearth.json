@@ -1,0 +1,422 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/person/search",
+    "body": {
+      "filters": {
+        "op": "and",
+        "conditions": [
+          {
+            "field": "basic_profile.name",
+            "type": "=",
+            "value": "Varun Alagh"
+          },
+          {
+            "field": "experience.employment_details.current.company_name",
+            "type": "(.)",
+            "value": "Honasa"
+          }
+        ]
+      },
+      "limit": 3
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 870,
+    "creditsUsed": "0.33",
+    "headers": {
+      "x-credits-used": "0.33",
+      "x-ratelimit-limit": "5",
+      "x-ratelimit-remaining": "4",
+      "x-ratelimit-reset": "60",
+      "content-type": "application/json"
+    }
+  },
+  "response": {
+    "profiles": [
+      {
+        "crustdata_person_id": 363264,
+        "metadata": {
+          "updated_at": "2026-12-05T09:38:19+00:00"
+        },
+        "fit": null,
+        "basic_profile": {
+          "name": "Varun Alagh",
+          "professional_network_name": "Varun Alagh",
+          "headline": "Co-Founder, CEO, Building brands for Millennials and Gen Zs",
+          "current_title": "Co-Founder, Chief Dad and CEO",
+          "normalized_title": {
+            "matched_title": "President & Co-Founder",
+            "department": "Executive Leadership",
+            "sub_department": "Founder & Entrepreneurship Leadership",
+            "similarity": 0.8899,
+            "confident": true
+          },
+          "profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/person/16f6803ea751fa1b9582957c097fb05054da0f1438a28052b9b7dd5387a9fc62.jpg",
+          "location": {
+            "city": "Gurugram",
+            "state": "Haryana",
+            "country": "India",
+            "continent": "Asia",
+            "raw": "Gurgaon, Haryana, India",
+            "full_location": "Gurgaon, Haryana, India"
+          }
+        },
+        "contact": {
+          "has_business_email": false,
+          "has_personal_email": null,
+          "has_phone_number": null
+        },
+        "social_handles": {
+          "professional_network_identifier": {
+            "profile_url": "https://www.linkedin.com/in/varunalagh84"
+          },
+          "dev_platform_identifier": {
+            "profile_url": null
+          },
+          "twitter_identifier": {
+            "slug": "VarunAlagh"
+          }
+        },
+        "experience": {
+          "employment_details": {
+            "current": [
+              {
+                "name": "Honasa Consumer Ltd.",
+                "company_website": "https://honasa.in/",
+                "professional_network_id": "13242942",
+                "title": "Co-Founder, Chief Dad and CEO",
+                "location": {
+                  "raw": "Gurgaon, India"
+                },
+                "employment_type": "Full-time",
+                "start_date": "2016-11-01T00:00:00",
+                "end_date": null,
+                "is_default": true,
+                "crustdata_company_id": 1132667,
+                "company_status": "active",
+                "company_profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/4f84505dff3098977b63f896bb1aa72f175dbdb24d55598b1be3c35fb732c6b9.jpg",
+                "company_professional_network_profile_url": "https://www.linkedin.com/company/honasa-consumer-ltd",
+                "seniority_level": "CXO",
+                "function_category": "",
+                "years_at_company": "More than 10 years",
+                "years_at_company_raw": 10,
+                "company_headcount_latest": 1176,
+                "company_headcount_range": "1001-5000",
+                "company_industries": [
+                  "Personal Care Product Manufacturing",
+                  "Chemical Manufacturing",
+                  "Manufacturing"
+                ],
+                "company_professional_network_industry": "Personal Care Product Manufacturing",
+                "position_id": 884174871,
+                "company_type": "Privately Held",
+                "company_headquarters_country": "India",
+                "company_hq_location": "Gurgaon Sector 45, Wazirabad, Gwal Pahari, Jharsa, Smaspur, Haryāna, India",
+                "company_hq_location_address_components": [],
+                "business_email_verified": false
+              }
+            ],
+            "past": [
+              {
+                "name": "The Coca-Cola Company",
+                "company_website": "http://www.coca-colacompany.com",
+                "professional_network_id": "1694",
+                "title": "Senior Brand Manager",
+                "location": {
+                  "raw": "Gurgaon, India"
+                },
+                "employment_type": "",
+                "start_date": "2015-04-01T00:00:00",
+                "end_date": "2016-11-01T00:00:00",
+                "is_default": false,
+                "crustdata_company_id": 682221,
+                "company_status": "active",
+                "company_profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/06d2f5694bd395d74cee94cc6a3e8e71ef9d77c7230f3ac232802948ff5acb79.jpg",
+                "company_professional_network_profile_url": "https://www.linkedin.com/company/the-coca-cola-company",
+                "seniority_level": "Entry Level Manager",
+                "function_category": "Marketing",
+                "years_at_company": "1 to 2 years",
+                "years_at_company_raw": 1,
+                "company_headcount_latest": 60100,
+                "company_headcount_range": "10001+",
+                "company_industries": [
+                  "Food and Beverage Services",
+                  "Accommodation and Food Services"
+                ],
+                "company_professional_network_industry": "Food and Beverage Services",
+                "position_id": 659738300,
+                "company_type": "Public Company",
+                "company_headquarters_country": "United States",
+                "company_hq_location": "Atlanta, Georgia, United States",
+                "company_hq_location_address_components": [
+                  "Atlanta",
+                  "Fulton County",
+                  "Georgia",
+                  "United States"
+                ],
+                "business_email_verified": false
+              },
+              {
+                "name": "The Coca-Cola Company",
+                "company_website": "",
+                "professional_network_id": null,
+                "title": "Brand manager - Coca-Cola",
+                "location": {
+                  "raw": "Gurgaon, India"
+                },
+                "employment_type": "",
+                "start_date": "2013-05-01T00:00:00",
+                "end_date": "2015-04-01T00:00:00",
+                "is_default": false,
+                "crustdata_company_id": 0,
+                "company_status": null,
+                "company_profile_picture_permalink": "",
+                "company_professional_network_profile_url": "",
+                "seniority_level": "Entry Level Manager",
+                "function_category": "Marketing",
+                "years_at_company": "1 to 2 years",
+                "years_at_company_raw": 1,
+                "company_headcount_latest": 0,
+                "company_headcount_range": "",
+                "company_industries": [],
+                "company_professional_network_industry": "",
+                "position_id": 415058507,
+                "company_type": "",
+                "company_headquarters_country": "",
+                "company_hq_location": "",
+                "company_hq_location_address_components": [],
+                "business_email_verified": false
+              },
+              {
+                "name": "Diageo",
+                "company_website": "http://diageo.com",
+                "professional_network_id": "2496",
+                "title": "Sr. Brand Manager - Smirnoff",
+                "location": {
+                  "raw": "Mumbai"
+                },
+                "employment_type": "",
+                "start_date": "2012-03-01T00:00:00",
+                "end_date": "2013-05-01T00:00:00",
+                "is_default": false,
+                "crustdata_company_id": 1059626,
+                "company_status": "active",
+                "company_profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/8c1cdea2544abaee7ecf9f6a1e0be77c293a292939d85198283ca9f654614a57.jpg",
+                "company_professional_network_profile_url": "https://www.linkedin.com/company/diageo",
+                "seniority_level": "Entry Level Manager",
+                "function_category": "Marketing",
+                "years_at_company": "1 to 2 years",
+                "years_at_company_raw": 1,
+                "company_headcount_latest": 33276,
+                "company_headcount_range": "10001+",
+                "company_industries": [
+                  "Beverage Manufacturing",
+                  "Food and Beverage Manufacturing",
+                  "Manufacturing"
+                ],
+                "company_professional_network_industry": "Beverage Manufacturing",
+                "position_id": 266681641,
+                "company_type": "Public Company",
+                "company_headquarters_country": "United Kingdom",
+                "company_hq_location": "Park Royal, Church End, Harlesden, Stonebridge Park, Willesden Junction, Lower Place, Willesden Green, Old Oak Common, Neasden, North Acton, Stonebridge, Willesden, Kensal Green, Kensal Rise, England, United Kingdom",
+                "company_hq_location_address_components": [],
+                "business_email_verified": false
+              },
+              {
+                "name": "Unilever",
+                "company_website": "http://www.unilever.com",
+                "professional_network_id": "1248",
+                "title": "Regional Brand Manager Innovations South Asia  - Deodorants",
+                "location": {
+                  "raw": "Manila"
+                },
+                "employment_type": "",
+                "start_date": "2011-03-01T00:00:00",
+                "end_date": "2012-03-01T00:00:00",
+                "is_default": false,
+                "crustdata_company_id": 1268078,
+                "company_status": "active",
+                "company_profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a4b39c7b48e667e8c9bc473a55afeaa6660261d7bd925b1471b7dc48f2da58d8.jpg",
+                "company_professional_network_profile_url": "https://www.linkedin.com/company/unilever",
+                "seniority_level": "Entry Level Manager",
+                "function_category": "Marketing",
+                "years_at_company": "1 to 2 years",
+                "years_at_company_raw": 1,
+                "company_headcount_latest": 160616,
+                "company_headcount_range": "10001+",
+                "company_industries": [
+                  "Manufacturing"
+                ],
+                "company_professional_network_industry": "Manufacturing",
+                "position_id": 193207354,
+                "company_type": "Public Company",
+                "company_headquarters_country": "United Kingdom",
+                "company_hq_location": "London, England, United Kingdom",
+                "company_hq_location_address_components": [
+                  "London",
+                  "London",
+                  "Greater London",
+                  "England",
+                  "United Kingdom"
+                ],
+                "business_email_verified": false
+              },
+              {
+                "name": "Unilever",
+                "company_website": "http://www.unilever.com",
+                "professional_network_id": "1248",
+                "title": "Area Sales & customer manager, Delhi NCR & Rajasthan",
+                "employment_type": "",
+                "start_date": "2010-06-01T00:00:00",
+                "end_date": "2011-02-01T00:00:00",
+                "is_default": false,
+                "crustdata_company_id": 1268078,
+                "company_status": "active",
+                "company_profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a4b39c7b48e667e8c9bc473a55afeaa6660261d7bd925b1471b7dc48f2da58d8.jpg",
+                "company_professional_network_profile_url": "https://www.linkedin.com/company/unilever",
+                "seniority_level": "Entry Level Manager",
+                "function_category": "Sales",
+                "years_at_company": "Less than 1 year",
+                "years_at_company_raw": 0,
+                "company_headcount_latest": 160616,
+                "company_headcount_range": "10001+",
+                "company_industries": [
+                  "Manufacturing"
+                ],
+                "company_professional_network_industry": "Manufacturing",
+                "position_id": 131986751,
+                "company_type": "Public Company",
+                "company_headquarters_country": "United Kingdom",
+                "company_hq_location": "London, England, United Kingdom",
+                "company_hq_location_address_components": [
+                  "London",
+                  "London",
+                  "Greater London",
+                  "England",
+                  "United Kingdom"
+                ],
+                "business_email_verified": false
+              },
+              {
+                "name": "Unilever",
+                "company_website": "http://www.unilever.com",
+                "professional_network_id": "1248",
+                "title": "Area Sales Manager, Delhi NCR",
+                "employment_type": "",
+                "start_date": "2008-05-01T00:00:00",
+                "end_date": "2010-06-01T00:00:00",
+                "is_default": false,
+                "crustdata_company_id": 1268078,
+                "company_status": "active",
+                "company_profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a4b39c7b48e667e8c9bc473a55afeaa6660261d7bd925b1471b7dc48f2da58d8.jpg",
+                "company_professional_network_profile_url": "https://www.linkedin.com/company/unilever",
+                "seniority_level": "Entry Level Manager",
+                "function_category": "Sales",
+                "years_at_company": "3 to 5 years",
+                "years_at_company_raw": 2,
+                "company_headcount_latest": 160616,
+                "company_headcount_range": "10001+",
+                "company_industries": [
+                  "Manufacturing"
+                ],
+                "company_professional_network_industry": "Manufacturing",
+                "position_id": 37075665,
+                "company_type": "Public Company",
+                "company_headquarters_country": "United Kingdom",
+                "company_hq_location": "London, England, United Kingdom",
+                "company_hq_location_address_components": [
+                  "London",
+                  "London",
+                  "Greater London",
+                  "England",
+                  "United Kingdom"
+                ],
+                "business_email_verified": false
+              },
+              {
+                "name": "Unilever",
+                "company_website": "http://www.unilever.com",
+                "professional_network_id": "1248",
+                "title": "Business Leadership Trainee",
+                "employment_type": "",
+                "start_date": "2007-05-01T00:00:00",
+                "end_date": "2008-04-01T00:00:00",
+                "is_default": false,
+                "crustdata_company_id": 1268078,
+                "company_status": "active",
+                "company_profile_picture_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a4b39c7b48e667e8c9bc473a55afeaa6660261d7bd925b1471b7dc48f2da58d8.jpg",
+                "company_professional_network_profile_url": "https://www.linkedin.com/company/unilever",
+                "seniority_level": "In Training",
+                "function_category": "",
+                "years_at_company": "Less than 1 year",
+                "years_at_company_raw": 0,
+                "company_headcount_latest": 160616,
+                "company_headcount_range": "10001+",
+                "company_industries": [
+                  "Manufacturing"
+                ],
+                "company_professional_network_industry": "Manufacturing",
+                "position_id": 37076255,
+                "company_type": "Public Company",
+                "company_headquarters_country": "United Kingdom",
+                "company_hq_location": "London, England, United Kingdom",
+                "company_hq_location_address_components": [
+                  "London",
+                  "London",
+                  "Greater London",
+                  "England",
+                  "United Kingdom"
+                ],
+                "business_email_verified": false
+              }
+            ]
+          }
+        },
+        "education": {
+          "schools": [
+            {
+              "school": "XLRI Jamshedpur",
+              "degree": "PGDBM",
+              "start_year": 2005,
+              "end_year": 2007,
+              "institute_logo_url": "https://media.licdn.com/dms/image/v2/D560BAQFlrTfCjkb1Mw/company-logo_400_400/company-logo_400_400/0/1738822143571/xlri_logo?e=1798070400&v=beta&t=C5iP5KQgCcuCMdeduq2scZCzo2aWzr2Q3evkl7FqXps",
+              "professional_network_id": "365197",
+              "description": "",
+              "institute_logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/5294a309aa3aecf43a33c6d1dab83d08a0ba7fe30c5b12e106af0bb88a29f27e.jpg",
+              "location": {
+                "city": "Jamshedpur",
+                "state": "Jharkhand",
+                "country": "India",
+                "continent": "Asia",
+                "raw": "Circuit House Area (East)"
+              }
+            },
+            {
+              "school": "Delhi College of Engineering",
+              "degree": "BE",
+              "start_year": 2001,
+              "end_year": 2005,
+              "institute_logo_url": "https://media.licdn.com/dms/image/v2/C560BAQFXWfIz3NjOVw/company-logo_400_400/company-logo_400_400/0/1631387954354?e=1798070400&v=beta&t=LNDhnMuaHG7NFzgndTesF9S8U993HLS5VyKzcLiTWCQ",
+              "professional_network_id": "680890",
+              "description": "",
+              "institute_logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/2a881c78fa2de313abf4e584d9400d72790f60187fae95db0a0f16a6d4016ec2.jpg",
+              "location": {
+                "city": "Delhi",
+                "state": "Delhi",
+                "country": "India",
+                "continent": "Asia",
+                "raw": "Shahbad Daulatpur, Main Bawana Road"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "next_cursor": null,
+    "total_count": 1,
+    "total_count_relation": null,
+    "remarks": []
+  }
+}

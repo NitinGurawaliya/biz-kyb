@@ -1,0 +1,30 @@
+{
+  "_request": {
+    "inputHash": "63ce637b7ece882c822b1a19f548a67da7b3a1806b1cd454fbafb17c45f9c6b2",
+    "model": "gemini-3-flash-preview",
+    "schema": "websiteclassification.v1"
+  },
+  "_meta": {
+    "status": 200
+  },
+  "response": {
+    "actualCategory": "Beauty and personal care products including skincare, haircare, makeup, and baby care",
+    "matchesDeclared": "yes",
+    "prohibitedItems": [],
+    "hasRefundPolicy": false,
+    "hasTerms": false,
+    "hasPrivacyPolicy": false,
+    "hasContactInfo": true,
+    "isPlaceholder": false,
+    "riskTier": "low",
+    "quotes": [
+      "Mamaearth is Asia’s 1st brand with Made Safe Certified products.",
+      "Face Wash\", \"Sunscreen\", \"Face Serum\", \"Face Cream",
+      "Hair shampoo\", \"Hair Oil\", \"Hair Conditioner",
+      "Lipsticks\", \"Kajal\", \"Foundation\", \"Compact",
+      "Baby Shampoo\", \"Baby Body Lotion\", \"Baby Wash",
+      "Sale price₹269Regular price₹449",
+      "care@mamaearth.in"
+    ]
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "id": "case_4c48fae306ac45f6",
+  "links": [],
+  "entity": {
+    "name": "Lenskart.com",
+    "found": true,
+    "domain": "lenskart.com",
+    "evidence": [
+      {
+        "quote": "domain lenskart.com -> \"Lenskart.com\" (id 5862, lenskart.com, confidence 1)",
+        "source": "crustdata:/company/identify"
+      },
+      {
+        "quote": "brand \"Lenskart\" -> \"Lenskart Support\" (id 74772408, lenskart.com, confidence 0.8)",
+        "source": "crustdata:/company/identify"
+      }
+    ],
+    "companyId": 5862,
+    "matchedBy": "both",
+    "confidence": "high",
+    "nameCompanyId": 74772408,
+    "domainCompanyId": 5862
+  },
+  "reasons": [
+    "B1",
+    "B4",
+    "R1"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found Lenskart.com (lenskart.com) with high confidence, matched by both",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain lenskart.com -> \"Lenskart.com\" (id 5862, lenskart.com, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Lenskart\" -> \"Lenskart Support\" (id 74772408, lenskart.com, confidence 0.8)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "Lenskart.com",
+        "domain": "lenskart.com",
+        "companyId": 5862,
+        "confidence": "high"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Name and domain resolve to two Crustdata records that share the domain lenskart.com, so they are the same business",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain lenskart.com -> \"Lenskart.com\" (id 5862, lenskart.com, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Lenskart\" -> \"Lenskart Support\" (id 74772408, lenskart.com, confidence 0.8)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": {
+        "nameCompanyId": 74772408,
+        "domainCompanyId": 5862
+      },
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain lenskart.com matches website lenskart.com",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@lenskart.com",
+          "source": "application"
+        },
+        {
+          "url": "https://www.lenskart.com",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "lenskart.com",
+        "websiteDomain": "lenskart.com"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.lenskart.com/en-us",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://www.lenskart.com/en-us",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain is 5919 days old",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/lenskart.com",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Older than 183 days",
+      "observed": {
+        "registeredAt": "2010-10-04T18:13:42Z",
+        "domainAgeDays": 5919
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Crustdata shows 17163 employees with no collapse",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.lenskart.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "headcount": 17163
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "8,691,297 monthly visits",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.lenskart.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": {
+        "monthlyVisits": 8691297
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "Last activity on 2026-12-14",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.lenskart.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": {
+        "lastActivityDate": "2026-12-14"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No dormant-then-revived pattern. Headcount is 17198 (2026-12), above 2",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.lenskart.com",
+          "quote": "Headcount 17198 at 2026-12; founded 2008",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2008,
+        "dormantMonths": 0,
+        "latestHeadcount": 17198
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Applicant did not claim an employee count",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claimed founded 2010 vs 2008 on Crustdata (2 years apart)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.lenskart.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "diffYears": 2,
+        "claimedYear": 2010,
+        "observedYear": 2008
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.lenskart.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Applicant did not claim a monthly volume",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "All 1 founder(s) found and currently at this company",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/in/peyushbansal",
+          "quote": "Peyush Bansal: Co-Founder, Chief Executive Officer at Lenskart.com",
+          "source": "crustdata:/person/search"
+        }
+      ],
+      "expected": "Each founder found and currently at this company",
+      "observed": {
+        "founders": [
+          {
+            "name": "Peyush Bansal",
+            "found": true,
+            "currentCompany": "Lenskart.com",
+            "currentlyAtCompany": true
+          }
+        ]
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Declared \"Baby care products\" but the website sells Eyewear and contact lenses",
+      "status": "FAIL",
+      "evidence": [
+        {
+          "quote": "Lenskart.us is an online retail store that provides both prescription and non-prescription eyewear.",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Download Lenskart App to buyEyeglasses, Sunglasses and Contact Lenses",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Kids Eyeglasses",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Refund & Exchange",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Email: support@lenskart.us",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Terms and Conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Privacy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "$ 149",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Baby care products\"",
+      "observed": {
+        "actualCategory": "Eyewear and contact lenses",
+        "matchesDeclared": "no"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Lenskart.us is an online retail store that provides both prescription and non-prescription eyewear.",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Download Lenskart App to buyEyeglasses, Sunglasses and Contact Lenses",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Kids Eyeglasses",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Refund & Exchange",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Email: support@lenskart.us",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Terms and Conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Privacy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "$ 149",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.lenskart.com/en-us/us_return_exchange",
+          "source": "website"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us/us_terms_conditions",
+          "source": "website"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us/us_privacy_policy",
+          "source": "website"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us/contact-lenses.html?viewType=tile&pageCount=2",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website is missing postal address",
+      "status": "WARN",
+      "evidence": [
+        {
+          "quote": "support@lenskart.us",
+          "source": "website"
+        },
+        {
+          "quote": "+919999899998",
+          "source": "website"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us/contact-lenses.html?viewType=tile&pageCount=2",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 1,
+        "phones": 1,
+        "addresses": 0
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Lenskart.us is an online retail store that provides both prescription and non-prescription eyewear.",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Download Lenskart App to buyEyeglasses, Sunglasses and Contact Lenses",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Kids Eyeglasses",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Refund & Exchange",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Email: support@lenskart.us",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Terms and Conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Privacy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "$ 149",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Eyewear and contact lenses",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Baby care products",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Eyewear and contact lenses (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.lenskart.com/en-us",
+          "quote": "Lenskart.us is an online retail store that provides both prescription and non-prescription eyewear.",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Eyewear and contact lenses",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "1 uncorroborated severe allegation about a business with about 17163 staff; needs a human to confirm",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://www.google.com/goto?url=CAESoQEBxCJF1wfo3-Rzb3x0hsVhPSYONFfG_dcQulhzQaQmN3Zcydu_IWeTY0dcWnFkOWUoLC1cphL5Id2_SG_sHhaxxIIWv2UsMutFT97FIrRZ10Em9VvEiCgsbmpkusLf2U1h9m6peC9c93Cr3EweTvL1uWgqCNoUCWS4_42Pa8hjnL4OCi7zTwyqsqDWrl1u-IBwaINiU4xoDG5C4VK-qQuXKg",
+          "quote": "Lenskart's top executives had manipulated the company's accounting",
+          "source": "gemini:classifyNews"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 5,
+        "severe": 1,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "5 complaint post(s) found, normal background for a business with about 17163 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.reddit.com/r/indiasocial/comments/1f8xsug/lenskart_is_scamming_us/",
+          "quote": "Lenskart is scamming us : r/indiasocial",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.reddit.com/r/LegalAdviceIndia/comments/1clj7e2/i_got_scammed_by_lenskart/",
+          "quote": "I got scammed by Lenskart! : r/LegalAdviceIndia",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.reddit.com/r/kolkata/comments/1l3aphe/lenskart_is_scammer/",
+          "quote": "Lenskart is scammer : r/kolkata",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESoAEBxCJF16Bs-g4yX6hQKlqicXLnqoafwsNlPzKFmC6UXdvgucRPEIG29qsKqfU3DPbxCr-RXbXYEBgXhNeDNenzT33t-h94Jdqx9CTV7ryP2RMiqFkUOS94HQp-NUsBTDLPlA_KJwMFNUv3FeJYYFPaySD2e9k_Y62eX7XZjjwMLH-3tNQokwYfCO9obIToAON5KbbzK_RJdbXzaaclx_NK&gsessionid=AGrYFvxzUPAgFF7w62l4XyLcVfvBzCzwaJxX6i01CNytZzv0VO0_xQ",
+          "quote": "My experience with Lenskart (almost a scam)",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAEShwEBxCJF10_CODl80qTZxdMZ-uPvygSmP2FDuIrL0_W0LppydpvXdfJZptRWKEqD8GywbppAitsVkpFUR1shDTWKFwq_RQWdxAseXUZw9gIXIiVLecjJKJPngPBQq6lXrFU7LcAm_EUQObliZeLubnpGINLgsmD4qiD6IlWhj53ZdF7bu8XN97M&gsessionid=AGrYFvxzUPAgFF7w62l4XyLcVfvBzCzwaJxX6i01CNytZzv0VO0_xQ",
+          "quote": "Lenskart is a scam : r/indiasocial",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 5,
+        "headcount": 17163,
+        "scamComplaints": 5
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for Lenskart was rejected because the declared category of baby care products does not match the actual business of eyewear and contact lenses found on the website, as noted in signal B1. While the business identity and founder were successfully verified through signals E1 and C5, the website is missing a physical postal address according to signal B4. Additionally, signal R1 indicates one uncorroborated severe allegation that requires human review despite the company's large headcount. The website itself is well-established with high monthly traffic and a valid SSL certificate as shown in signals A1 and A4.",
+  "decision": "REJECT",
+  "createdAt": "2026-12-18T23:49:35.336Z",
+  "timingsMs": {
+    "news": 1732,
+    "rules": 0,
+    "total": 36238,
+    "intake": 0,
+    "company": 7509,
+    "narrate": 6629,
+    "network": 760,
+    "signals": 2,
+    "website": 10238,
+    "classify": 27113,
+    "founders": 731,
+    "identify": 2726,
+    "sanctions": 2
+  },
+  "trustScore": 65,
+  "application": {
+    "id": "case_4c48fae306ac45f6",
+    "brand": "Lenskart",
+    "hqCity": "Gurugram",
+    "website": "https://www.lenskart.com",
+    "founders": [
+      {
+        "name": "Peyush Bansal"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Lenskart",
+    "contactEmail": "test-onboarding@lenskart.com",
+    "contactPhone": "+91-90000-00011",
+    "claimedEmployees": null,
+    "declaredCategory": "Baby care products",
+    "claimedFoundedYear": 2010,
+    "claimedMonthlyVolumeInr": null
+  },
+  "creditsUsed": 0,
+  "humanChecklist": [
+    "B1: investigate sells what it declared (Declared \"Baby care products\" but the website sells Eyewear and contact lenses)",
+    "B4: confirm contact details (Website is missing postal address)",
+    "R1: confirm adverse media (1 uncorroborated severe allegation about a business with about 17163 staff; needs a human to confirm)"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

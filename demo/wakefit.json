@@ -1,0 +1,765 @@
+{
+  "id": "case_4f7681576c634a38",
+  "links": [],
+  "entity": {
+    "name": "Wakefit",
+    "found": true,
+    "domain": "wakefit.co",
+    "evidence": [
+      {
+        "quote": "domain wakefit.co -> \"Wakefit\" (id 6157, wakefit.co, confidence 1)",
+        "source": "crustdata:/company/identify"
+      },
+      {
+        "quote": "brand \"Wakefit\" -> \"Wakefit\" (id 6157, wakefit.co, confidence 1)",
+        "source": "crustdata:/company/identify"
+      }
+    ],
+    "companyId": 6157,
+    "matchedBy": "both",
+    "confidence": "high",
+    "nameCompanyId": 6157,
+    "domainCompanyId": 6157
+  },
+  "reasons": [
+    "C5"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found Wakefit (wakefit.co) with high confidence, matched by both",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain wakefit.co -> \"Wakefit\" (id 6157, wakefit.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Wakefit\" -> \"Wakefit\" (id 6157, wakefit.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "Wakefit",
+        "domain": "wakefit.co",
+        "companyId": 6157,
+        "confidence": "high"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Name and domain both resolve to Wakefit",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain wakefit.co -> \"Wakefit\" (id 6157, wakefit.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Wakefit\" -> \"Wakefit\" (id 6157, wakefit.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": {
+        "nameCompanyId": 6157,
+        "domainCompanyId": 6157
+      },
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain wakefit.co matches website wakefit.co",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@wakefit.co",
+          "source": "application"
+        },
+        {
+          "url": "https://www.wakefit.co",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "wakefit.co",
+        "websiteDomain": "wakefit.co"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://www.wakefit.co/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain registration date unavailable",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Older than 183 days",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Crustdata shows 2259 employees with no collapse",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/zense",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "headcount": 2259
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "8,585,627 monthly visits",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/zense",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": {
+        "monthlyVisits": 8585627
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "Last activity on 2026-11-30",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/zense",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": {
+        "lastActivityDate": "2026-11-30"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No dormant-then-revived pattern. Headcount is 2259 (2026-11), above 2",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/zense",
+          "quote": "Headcount 2259 at 2026-11; founded 2014",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2014,
+        "dormantMonths": 0,
+        "latestHeadcount": 2259
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 2,000 employees vs 2,259 observed on Crustdata (0.9×)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/zense",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 0.9,
+        "claimed": 2000,
+        "observed": 2259
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claimed founded 2016 vs 2014 on Crustdata (2 years apart)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/zense",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "diffYears": 2,
+        "claimedYear": 2016,
+        "observedYear": 2014
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/zense",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Applicant did not claim a monthly volume",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "Founder check: only at another company: Ankit Garg (Sagacito Technologies)",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/in/ankit-garg-015b1617",
+          "quote": "Ankit Garg: Co Founder, Product Head at Sagacito Technologies",
+          "source": "crustdata:/person/search"
+        },
+        {
+          "url": "https://www.linkedin.com/in/chaitanyar",
+          "quote": "Chaitanya Ramalingegowda: Co-Founder at Wakefit",
+          "source": "crustdata:/person/search"
+        }
+      ],
+      "expected": "Each founder found and currently at this company",
+      "observed": {
+        "founders": [
+          {
+            "name": "Ankit Garg",
+            "found": true,
+            "currentCompany": "Sagacito Technologies",
+            "currentlyAtCompany": false
+          },
+          {
+            "name": "Chaitanya Ramalingegowda",
+            "found": true,
+            "currentCompany": "Wakefit",
+            "currentlyAtCompany": true
+          }
+        ]
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Home furniture and mattresses, consistent with the declared \"Home & furniture (mattresses, furniture)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Wakefit offers products for sale, including but not limited to:",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Furniture (sofas, beds, wardrobes, dining sets, office furniture, recliners)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Sleep solutions (mattresses, pillows, comforters)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hosur Road, Bangalore 560029,",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Wakefit customer support number +91 9883333123",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "support@wakefit.co.",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Payment, Returns & Refunds",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Terms & Conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.wakefit.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Home & furniture (mattresses, furniture)\"",
+      "observed": {
+        "actualCategory": "Home furniture and mattresses",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Wakefit offers products for sale, including but not limited to:",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Furniture (sofas, beds, wardrobes, dining sets, office furniture, recliners)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Sleep solutions (mattresses, pillows, comforters)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hosur Road, Bangalore 560029,",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Wakefit customer support number +91 9883333123",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "support@wakefit.co.",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Payment, Returns & Refunds",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Terms & Conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.wakefit.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.wakefit.co/returns-and-refund",
+          "source": "website"
+        },
+        {
+          "url": "https://www.wakefit.co/terms",
+          "source": "website"
+        },
+        {
+          "url": "https://www.wakefit.co/privacy",
+          "source": "website"
+        },
+        {
+          "url": "https://www.wakefit.co/contact-us",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website lists contact details and an address",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "partner@wakefit.co",
+          "source": "website"
+        },
+        {
+          "quote": "media@wakefit.co",
+          "source": "website"
+        },
+        {
+          "quote": "support@wakefit.co",
+          "source": "website"
+        },
+        {
+          "url": "https://www.wakefit.co/contact-us",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 3,
+        "phones": 1,
+        "addresses": 5
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Wakefit offers products for sale, including but not limited to:",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Furniture (sofas, beds, wardrobes, dining sets, office furniture, recliners)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Sleep solutions (mattresses, pillows, comforters)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hosur Road, Bangalore 560029,",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Wakefit customer support number +91 9883333123",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "support@wakefit.co.",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Payment, Returns & Refunds",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Terms & Conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.wakefit.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Home furniture and mattresses",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Home & furniture (mattresses, furniture)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Home furniture and mattresses (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.wakefit.co/",
+          "quote": "Wakefit offers products for sale, including but not limited to:",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Home furniture and mattresses",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No severe or regulator coverage; 6 minor complaint item(s), normal for a business with about 2259 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.reddit.com/r/Bengaluru/comments/1n321nl/wakefit_is_the_biggest_scam/",
+          "quote": "Wakefit is the biggest scam! ... I ordered a sofa on 16th August. They kept delaying the order.",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESbAHEIkXXWpL-jkAtYx43sHdlpuLdaTc52kDpBbFuuc2hicSGWfG3-TTXOrxLx4aOOkGOhQl9sNkNWXUVbMy44Wp84fGI0YZ9qFijIR5YvEMNAinf-yCe34V2TF3dF7a_1JpJlk5NC90DZBLW8w",
+          "quote": "Fraudsters and sheer harassment ... Total scam! Wakefit took 1,20,000 for a bulk order but only delivered minor items under 10,000.",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/arjun-gupta-iitr_wakefit-fakedelivery-scam-activity-6949333328332218368-U0L5",
+          "quote": "This post is to bring out the pathetic customer experience and fraud carried out by Wakefit.",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESeQHEIkXXOZW0Kk3qSYICQTtjZmyRr-U5sJEknMquqAAjvq6l9F3ZxXNvPDVb-fB-JQamBwHWOnbRp2JLZD6EeDWANZ-Z8072we9CEU44cXafq_0Fvnbw5X3D1Ie5NBNHXNb8VyOnE41Y7Qbor1wrfqoC2GPqDwUxNCY",
+          "quote": "Wakefit is a fraud company",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESygEBxCJF1_F48zaywU6iy0YW6QYgaXxHujKNzaga0ikLx7HwLJIIkEx6nXdBWFtTCwLUuwvfoRTwrOYzOEPZkBKiWQcilKnDB9y7MOTeczdMWY8RyHx-A0fZfdfj0phh0QZpw75MfuuJMd0GJOCeLMsbPQSloNhxkuNNaD2h9YcXPFOeuXs7keUK26u-ZByQWrHMclqiPpzNCohyP8SvArVhJpYg6BaB36bhKnWHyk80ZOExrw_YnaII7YcEvaLWPQPfD8erYYo_1vPZ",
+          "quote": "Worst service by all.means...fake and false company.....request not to buy anything from wakefit as they keep changing their delivery dates",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESkwEBxCJF17PYAXOntLfFr-8o4DPY5rbH6JehOiR1YTE0kNDbu1_URvdXVRdEssNwQ-X2gJnPlKFfSOfk75gv1PzKA93Xcxeb-4Uwzc8s9AvjS8lxkMaX-Kw2IUbEhgKZv9E--9R1_ilX48YZa-DKRT_QkLRmtlcKvC92aiJIOJd4iNtHQyAxlXaPeduxQEh-T3wp7qY",
+          "quote": "Wakefit — Fraud Company. Don't deliver on time",
+          "source": "gemini:classifyNews"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 6,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "3 complaint post(s) found, normal background for a business with about 2259 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.reddit.com/r/Bengaluru/comments/1n321nl/wakefit_is_the_biggest_scam/",
+          "quote": "Wakefit is the biggest scam! : r/Bengaluru",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESlgEBxCJF19nxiB1hw4cgNAQUsgk9QfnLaP60cSklizwyP4Aoh21owBdX_OJ5Pus5JyKNGJ_r1zN8vvppSSDacdwJ9pyHgZLHay9nDSBL4YgG75IPQsUo77NzUxtMCFV9IXH8wLs9g1ICNwohM5jj7acclO5iQi1BVN_eMuzm7SY2busGAvQ2eUmQxPPl5Q5nl8mkbI_qA8c&gsessionid=DvEBH7EDZRzaqrEgjJekBHcg84t9QpysBr8m61LMruKepuQKAVaYcQ",
+          "quote": "Scammed by Wakefit for 37k, need advice : r/mumbai",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESlwEBxCJF17TYz2jjB5pNidN0Ncuo6jkQ8Mc6xkksq82MMd25cg4cWVf6upMBetYPsfiUH5EUW_RbL511alUP53wE3dc18NpLRRSlaNN-48A7msY_0xRJkyC7-dEqxzItk70mRPFJJqt6SGSi9kNsScG2jM_h0ESJLjK26VOYLxfFKap8eXVHgi1pVaUyeXDLL1pxGYnjxMnQ&gsessionid=DvEBH7EDZRzaqrEgjJekBHcg84t9QpysBr8m61LMruKepuQKAVaYcQ",
+          "quote": "Wakefit cheating/misleading scam : r/ConsumerAdvice",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 5,
+        "headcount": 2259,
+        "scamComplaints": 3
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for Wakefit is approved with a trust score of 95, as the business identity and domain were verified with high confidence (E1, E2, E3). The website is active with significant monthly traffic and a headcount of 2,259 employees (A1, A3, A4). The business category matches the declared home and furniture services, and no prohibited items were found (B1, B2). While a warning was noted regarding founder employment at another company (C5), the overall risk remains low with normal complaint levels for a company of this size (R1, R3).",
+  "decision": "APPROVE",
+  "createdAt": "2026-12-18T23:45:54.212Z",
+  "timingsMs": {
+    "news": 518,
+    "rules": 0,
+    "total": 14003,
+    "intake": 0,
+    "company": 814,
+    "narrate": 246,
+    "network": 751,
+    "signals": 3,
+    "website": 1599,
+    "classify": 12484,
+    "founders": 256,
+    "identify": 778,
+    "sanctions": 5
+  },
+  "trustScore": 95,
+  "application": {
+    "id": "case_4f7681576c634a38",
+    "brand": "Wakefit",
+    "hqCity": "Bengaluru",
+    "website": "https://www.wakefit.co",
+    "founders": [
+      {
+        "name": "Ankit Garg"
+      },
+      {
+        "name": "Chaitanya Ramalingegowda"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Wakefit",
+    "contactEmail": "test-onboarding@wakefit.co",
+    "contactPhone": "+91-90000-00003",
+    "claimedEmployees": 2000,
+    "declaredCategory": "Home & furniture (mattresses, furniture)",
+    "claimedFoundedYear": 2016,
+    "claimedMonthlyVolumeInr": null
+  },
+  "creditsUsed": 0,
+  "humanChecklist": [
+    "C5: confirm founder employment (Founder check: only at another company: Ankit Garg (Sagacito Technologies))"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/company/identify",
+    "body": {
+      "names": [
+        "Zzqx Glorptek Nonexistent Holdings"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 1218,
+    "creditsUsed": "0.2",
+    "headers": {
+      "x-credits-used": "0.2",
+      "x-ratelimit-limit": "5",
+      "x-ratelimit-remaining": "2",
+      "x-ratelimit-reset": "32",
+      "content-type": "application/json"
+    }
+  },
+  "response": [
+    {
+      "matched_on": "Zzqx Glorptek Nonexistent Holdings",
+      "match_type": "name",
+      "matches": [
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 13713179,
+            "basic_info": {
+              "name": "Nonexistent",
+              "crustdata_company_id": 13713179,
+              "primary_domain": "douglas.mn.us",
+              "all_domains": [
+                "douglas.mn.us"
+              ],
+              "website": "http://www.co.douglas.mn.us",
+              "professional_network_url": "https://www.linkedin.com/company/douglas-county_2",
+              "professional_network_id": "705965",
+              "profile_name": "Nonexistent",
+              "logo_permalink": null,
+              "description": "Population health promotion and wellness",
+              "company_type": "Government Agency",
+              "year_founded": null,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Wellness and Fitness Services",
+                "Recreational Facilities",
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 2948523,
+            "basic_info": {
+              "name": "Nonexistent",
+              "crustdata_company_id": 2948523,
+              "primary_domain": "buzzdub.com",
+              "all_domains": [
+                "buzzdub.com"
+              ],
+              "website": "http://buzzdub.com",
+              "professional_network_url": "https://www.linkedin.com/company/nonexistent",
+              "professional_network_id": "9401770",
+              "profile_name": "Nonexistent",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/75c1d7e63eea5265c78f8af3c8e72ed82ed5acac7a8cab1a2f7f33c8a15dac6b.jpg",
+              "description": "Not doing anything, but sometimes do nothing for no one. What else could the company with such name do?",
+              "company_type": "Public Company",
+              "year_founded": 2005,
+              "employee_count_range": "myself only",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Book and Periodical Publishing",
+                "Media and Telecommunications",
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 26411771,
+            "basic_info": {
+              "name": "Compass International Holdings",
+              "crustdata_company_id": 26411771,
+              "primary_domain": "compassinternationalholdings.com",
+              "all_domains": [
+                "compassinternationalholdings.com"
+              ],
+              "website": "https://compassinternationalholdings.com",
+              "professional_network_url": "https://www.linkedin.com/company/compass-international-holdings",
+              "professional_network_id": "111655670",
+              "profile_name": "Compass International Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/2599a9ea1dbc920a7c74649113a6e77dcd6be139f385af181240ffc73e6d6e1f.jpg",
+              "description": "We serve 340,000+ real estate professionals and affiliates in 2,000+ independently owned and operated brokerages based in every major U.S. city and across 120 countries and territories – combining expansive global reach with deep local expertise.",
+              "company_type": "Public Company",
+              "year_founded": null,
+              "employee_count_range": "5001-10000",
+              "markets": [],
+              "industries": [
+                "Real Estate",
+                "Real Estate and Equipment Rental Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 13293101,
+            "basic_info": {
+              "name": "NONEXISTENT WORLD",
+              "crustdata_company_id": 13293101,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "http://nonexistent.bigcartel.com",
+              "professional_network_url": "https://www.linkedin.com/company/nonexistent-world",
+              "professional_network_id": "42154919",
+              "profile_name": "NONEXISTENT WORLD",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/13d29193dded2fdbe4a6890b0b1eb043c371086aa36b940d011f150a63bced2f.jpg",
+              "description": null,
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "myself only",
+              "markets": [],
+              "industries": [
+                "Retail Apparel and Fashion",
+                "Retail"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1069732,
+            "basic_info": {
+              "name": "Eskom Holdings SOC Ltd",
+              "crustdata_company_id": 1069732,
+              "primary_domain": "eskom.co.za",
+              "all_domains": [
+                "eskom.co.za"
+              ],
+              "website": "http://www.eskom.co.za",
+              "professional_network_url": "https://www.linkedin.com/company/eskom",
+              "professional_network_id": "157352",
+              "profile_name": "Eskom Holdings SOC Ltd",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/bb85e26f12c66d6cc57a4d22671f2062cdc1eb5fb8be35ed4f7dff00248c494f.jpg",
+              "description": "Company profileEskom Holdings generates, transports and distributes approximately 95% of South Africa’s electricity – making up 60% of the total electricity consumed on the African continent. Eskom is the world’s eleventh-largest power utility in terms of generating capacity, ranks ninth in terms of sales, and boasts the world's largest dry-cooling power station.   Eskom Holdings’ Enterprises Division designs, builds and refurbishes Eskom’s assets, and acts as a catalyst for project development for the group. Eskom Enterprises’ main focus is to support Eskom Holdings and be the custodian of non-regulated businesses and offer strategic and commercial lifecycle services to the line divisions.",
+              "company_type": "Public Company",
+              "year_founded": 1923,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Utilities"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1101030,
+            "basic_info": {
+              "name": "MAS Holdings",
+              "crustdata_company_id": 1101030,
+              "primary_domain": "masholdings.com",
+              "all_domains": [
+                "mas-silueta.com",
+                "masholdings.com"
+              ],
+              "website": "http://www.masholdings.com",
+              "professional_network_url": "https://www.linkedin.com/company/mas-holdings",
+              "professional_network_id": "18236",
+              "profile_name": "MAS Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/339dfac807e7eab0e329bfea13cdc9d5cdf9b3863e6e8ec5ff48799bd4ee89a1.jpg",
+              "description": "MAS is an innovation driven company founded on a perfect blend of daring and visionary thinking. Focusing on fashion and lifestyle, we are one of Asia’s largest manufacturers of intimate apparel, sportswear, performance wear and swimwear and provide IT solutions to the apparel and footwear industry worldwide. MAS nurtures and drives a culture of excellence where over 114,000 global associates activate their full potential. Our identity, which goes beyond great products, is deeply embedded in community well-being and nurturing world-class teams.",
+              "company_type": "Privately Held",
+              "year_founded": 1987,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Apparel & Fashion"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1523825,
+            "basic_info": {
+              "name": "Norwegian Cruise Line Holdings Ltd.",
+              "crustdata_company_id": 1523825,
+              "primary_domain": "nclhltd.com",
+              "all_domains": [
+                "nclhltd.com"
+              ],
+              "website": "https://www.nclhltd.com/",
+              "professional_network_url": "https://www.linkedin.com/company/norwegian-cruise-line-holdings",
+              "professional_network_id": "165222",
+              "profile_name": "Norwegian Cruise Line Holdings Ltd.",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/349cd66fae371e89eda2dde71bbea95247abdf7227c3d38604838ea96dbc69ef.jpg",
+              "description": "Norwegian Cruise Line Holdings Ltd. (NYSE: NCLH) is a leading global cruise company which operates Norwegian Cruise Line, Oceania Cruises and Regent Seven Seas Cruises. With a combined fleet of 32 ships and approximately 66,500 berths, NCLH offers itineraries to approximately 700 destinations worldwide. NCLH expects to add 13 additional ships across its three brands through 2036, which will add approximately 41,000 berths to its fleet.",
+              "company_type": "Public Company",
+              "year_founded": 1966,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Travel Arrangements",
+                "Administrative and Support Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 6154073,
+            "basic_info": {
+              "name": "ALEC Holdings",
+              "crustdata_company_id": 6154073,
+              "primary_domain": "alec.ae",
+              "all_domains": [
+                "alec.ae"
+              ],
+              "website": "http://www.alec.ae",
+              "professional_network_url": "https://www.linkedin.com/company/alecholdings",
+              "professional_network_id": "581258",
+              "profile_name": "ALEC Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/1f873fe5ff03de462aa1b8383cdf0de05085049eeeef250cccc54129c3c390b5.jpg",
+              "description": "ALEC Holdings, part of the Investment Corporate of Dubai (ICD), is a leading construction and related businesses group operating in the UAE and KSA. The company builds and provides construction solutions that set industry benchmarks for quality, safety, functionality, and aesthetics.ALEC Holdings offers its clients complete turnkey solutions in construction, MEP, fit-out, marine, oil & gas, modular construction, energy efficiency and solar projects, heavy equipment rental, technology systems, data centers and asset maintenance. With these capabilities, the company successfully serves a diverse range of sectors including airports, retail, hotels & resorts, high-rise buildings, and themed projects.",
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Construction"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 681512,
+            "basic_info": {
+              "name": "Booking Holdings (NASDAQ: BKNG)",
+              "crustdata_company_id": 681512,
+              "primary_domain": "bookingholdings.com",
+              "all_domains": [
+                "bookingholdings.com",
+                "priceline.com"
+              ],
+              "website": "http://www.bookingholdings.com",
+              "professional_network_url": "https://www.linkedin.com/company/bookingholdings",
+              "professional_network_id": "10198247",
+              "profile_name": "Booking Holdings (NASDAQ: BKNG)",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/8f1cd9bc4c6458db395557a4721586c70a66433b19d620f339a74852a280de17.jpg",
+              "description": "Booking Holdings (NASDAQ: BKNG) is the world leader in online travel and services that support the entire travel journey. Our platforms - including Booking.com, Priceline, Agoda, KAYAK and OpenTable - utilize advanced AI, machine learning and other innovative technologies to simplify and personalize the travel experience. Booking Holdings’ portfolio of brands serves a broad range of customers, including leisure and business travelers, as well as travel and hospitality partners such as hotels, airlines, car rental providers, activities, and restaurants. Our platforms connect global travel demand with local supply, supporting millions of bookings every week in over 220 countries and territories.Each brand within the Booking Holdings portfolio serves a distinct role in the travel ecosystem:• Booking.com – a global leader in online travel, continuously investing in the technology that helps take the friction out of travel to connect millions of travelers with memorable experiences every day • Priceline – leading online travel platform delivering savings on millions of hotels, flights, alternative accommodations, rental cars, vacation packages, activities, and cruises for over 25 years • Agoda – global digital travel provider of accommodations, flights, ground transportation, and activities based in the heart of Asia • KAYAK – travel search engine processing billions of searches, partnering with hundreds of global travel brands, and earning the trust of millions of leisure and business travelers worldwide • OpenTable – leader in restaurant technology, connecting restaurants and diners, and helping diners discover and book the perfect table Our advanced technology platforms integrate search, pricing, availability, payments, and customer support to simplify travel planning and booking. Our mission is to make it easier for everyone to experience the world.",
+              "company_type": "Public Company",
+              "year_founded": 1997,
+              "employee_count_range": "10001+",
+              "markets": [
+                "NASDAQ"
+              ],
+              "industries": [
+                "Technology, Information and Internet",
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1166380,
+            "basic_info": {
+              "name": "Suntory Holdings Limited",
+              "crustdata_company_id": 1166380,
+              "primary_domain": "suntory.com",
+              "all_domains": [
+                "suntory.com"
+              ],
+              "website": "http://www.suntory.com",
+              "professional_network_url": "https://www.linkedin.com/company/suntory-holdings-limited",
+              "professional_network_id": "4822917",
+              "profile_name": "Suntory Holdings Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/6030cdbaae076c30112e6385ab3e96228d817f920e1c8de3592d983c7a6d78d5.jpg",
+              "description": "As a global leader in the beverage industry, Suntory Group aims to inspire the brilliance of life, by creating rich experiences for people, in harmony with nature. Sustained by the gifts of nature and water, the Group offers a uniquely diverse portfolio of products, from award-winning Japanese whiskies Yamazaki and Hibiki, iconic American whiskies Jim Beam and Maker's Mark, canned ready-to-drink -196 (minus one-nine-six), The Premium Malt’s beer, Japanese wine Tomi, and the world-famous Château Lagrange. Its brand collection also includes non-alcoholic favorites Orangina, Lucozade, Oasis, BOSS coffee, Suntory Tennensui water, TEA+ Oolong Tea, and V energy drink, as well as popular health and wellness product Sesamin EX. Founded as a family-owned business in 1899 in Osaka, Japan, Suntory Group has grown into a global company operating throughout the Americas, Europe, Africa, Asia and Oceania, with an annual revenue (excluding excise taxes) of $20.5 billion in 2025. Its 41,628 employees worldwide draw upon the unique blend of Japanese artisanship and global tastes to explore new product categories and markets.",
+              "company_type": "Privately Held",
+              "year_founded": 1899,
+              "employee_count_range": "10001+",
+              "markets": [
+                "TYO"
+              ],
+              "industries": [
+                "Food and Beverage Services",
+                "Accommodation and Food Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 681441,
+            "basic_info": {
+              "name": "Energizer Holdings",
+              "crustdata_company_id": 681441,
+              "primary_domain": "energizerholdings.com",
+              "all_domains": [
+                "energizerholdings.com",
+                "rayovac.eu"
+              ],
+              "website": "http://www.energizerholdings.com",
+              "professional_network_url": "https://www.linkedin.com/company/energizer",
+              "professional_network_id": "163631",
+              "profile_name": "Energizer Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/b4416a6fed5418fdd3066ef70e564e62c5774cf11098d7e7a7d25d74f7fb1bce.jpg",
+              "description": "Energizer Holdings responsibly creates products to make lives easier and more enjoyable. To do this, we lean into our culture as an organization – we win together, while serving each other, with a willingness to act boldly, all while doing right.   How do we make his happen? For starters, we focus on winning with our customers and consumers which allows us to maximize our revenue potential. It’s why our brands are ranked #1 or #2 in most markets where we compete across the globe.Next, as one team we set clear goals – and work hard to achieve them. Our teams around the world bring their diverse experiences and embrace individual perspectives to create a steady pipeline of innovation, best-in-class category fundamentals and optimized operational execution, all with a goal of delivering long-term value and success.",
+              "company_type": "Public Company",
+              "year_founded": 1896,
+              "employee_count_range": "5001-10000",
+              "markets": [
+                "NYSE"
+              ],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 682975,
+            "basic_info": {
+              "name": "Crown Holdings, Inc.",
+              "crustdata_company_id": 682975,
+              "primary_domain": "crowncork.com",
+              "all_domains": [
+                "crowncork.com"
+              ],
+              "website": "http://www.crowncork.com",
+              "professional_network_url": "https://www.linkedin.com/company/crown-holdings-inc-",
+              "professional_network_id": "15416",
+              "profile_name": "Crown Holdings, Inc.",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/3cf79312dc025afc966eca608898a4ebf6c2af73a05314ed6bdfb49f431c867b.jpg",
+              "description": "Crown is one of the leaders in the design, manufacture, and sale of packaging products and equipment for consumer and industrial products. Crown's packaging for consumer products includes steel and aluminum cans for food, beverage, household and other consumer products, glass bottles for beverage products and metal vacuum closures and steel crowns sold through Crown's sales organization to the soft drink, food, citrus, brewing, household products, personal care, and various other industries. Crown's packaging for industrial products includes steel and plastic strap consumables and equipment, paper-based protective packaging, and plastic film consumables and equipment, which are sold into the metals, food and beverage, construction, agricultural, corrugated, and general industries.In 2025, the company operated 179 facilities in 39 countries worldwide and had approximately 23,000 employees. Consolidated net sales in 2025 were $12.4 billion with 45% derived from operations outside the US and Canada.",
+              "company_type": "Public Company",
+              "year_founded": 1892,
+              "employee_count_range": "10001+",
+              "markets": [
+                "NYSE"
+              ],
+              "industries": [
+                "Packaging & Containers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 712815,
+            "basic_info": {
+              "name": "Futu Holdings Limited",
+              "crustdata_company_id": 712815,
+              "primary_domain": "futunn.com",
+              "all_domains": [
+                "futuhk.com",
+                "futunn.com"
+              ],
+              "website": "https://hk.futuhk.com/",
+              "professional_network_url": "https://www.linkedin.com/company/futu-hongkong",
+              "professional_network_id": "13745625",
+              "profile_name": "Futu Holdings Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a273ad4a203afb9c0c5a21e577f038a234bc56131ffe821fa7c371aaf9812fcb.jpg",
+              "description": "Futu Holdings Limited (Nasdaq: FUTU) is a leading fintech company committed to transforming the investing experience for investors worldwide. With a global presence across Hong Kong, Singapore, the U.S., Australia, Canada, Japan, Malaysia, and New Zealand, we serve over 32 million users through our one-stop digital platforms, Futubull and moomoo, enabling everyone to become a better investor on the go.At Futu, our mission remains unchanged since day 1: make investing easier and not alone. We empower investors of all levels to confidently navigate the market with all the essential tools and data to achieve their financial goals. Together, we strive to build a world where smarter investing is within reach for all.",
+              "company_type": "Public Company",
+              "year_founded": 2012,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "NASDAQ"
+              ],
+              "industries": [
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1001363,
+            "basic_info": {
+              "name": "CBZ Holdings Limited",
+              "crustdata_company_id": 1001363,
+              "primary_domain": "cbz.co.zw",
+              "all_domains": [
+                "cbz.co.zw"
+              ],
+              "website": "http://www.cbz.co.zw",
+              "professional_network_url": "https://www.linkedin.com/company/cbzholdings",
+              "professional_network_id": "34707455",
+              "profile_name": "CBZ Holdings Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c1eeb0315e8f211809d806149e35e8595bfb100c5e98216486e4be497277cd0f.jpg",
+              "description": "CBZ Holdings is a financial services Group, listed on the Zimbabwe Stock Exchange. We have 9 subsidiaries namely CBZ Bank, CBZ Capital, Datvest, CBZ Life, CBZ Agro-Yield, CBZ Risk Advisory, CBZ Properties, CBZ Insurance and CBZ Red Sphere Finance.We are there to bring convenience to our clients through innovation, efficient service delivery, competence and flexibility whilst adhering to principles of integrity, transparency and fairness.We are your Partners For Success!",
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "1001-5000",
+              "markets": [],
+              "industries": [
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1035739,
+            "basic_info": {
+              "name": "Masan Consumer Holdings",
+              "crustdata_company_id": 1035739,
+              "primary_domain": "masanconsumer.com",
+              "all_domains": [
+                "masanconsumer.com"
+              ],
+              "website": "https://careers.masanconsumer.com/",
+              "professional_network_url": "https://www.linkedin.com/company/masan-consumer-holdings",
+              "professional_network_id": "2756725",
+              "profile_name": "Masan Consumer Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/bb1e793efeabb9fc42f9cdb88791eae17efe979b8782ad8b0875c6896415c560.jpg",
+              "description": "Masan Consumer Holdings was established to be the Group’s primary platform to further invest in branded food and beverage opportunities and related sectors. Its core holdings include Masan Consumer and Masan Brewery.Masan Consumer is a leading FMCG company in Vietnam, dedicated to fulfilling diverse needs and elevating the nation's global presence. Every day, we strive to be Vietnam’s pride by uplifting the material and spiritual lives of Vietnamese consumers. Guided by \"Doing well by doing good,\" we prioritize sustainable growth with social responsibility and cultivate innovation. Our commitment extends to creating an environment where our people are the heartbeat of every initiative. Success, to us, transcends business results; it’s about witnessing the development of our people and tangible changes in the daily lives of the Vietnamese people we serve.",
+              "company_type": "Public Company",
+              "year_founded": 1996,
+              "employee_count_range": "5001-10000",
+              "markets": [
+                "HOSE"
+              ],
+              "industries": [
+                "Food and Beverage Services",
+                "Accommodation and Food Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1040552,
+            "basic_info": {
+              "name": "Solera Holdings, LLC.",
+              "crustdata_company_id": 1040552,
+              "primary_domain": "solera.com",
+              "all_domains": [
+                "audatex.co.za",
+                "autodata-group.com",
+                "lojack.com",
+                "solera.com"
+              ],
+              "website": "https://www.solera.com",
+              "professional_network_url": "https://www.linkedin.com/company/solera",
+              "professional_network_id": "85516",
+              "profile_name": "Solera Holdings, LLC.",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/6ed64cbf6cd56d83cbe755940c7dbc0f2728160c350279696289547ddd425c85.jpg",
+              "description": "Solera is the global leader in vehicle lifecycle management software-as-a-service, data, and services. Through four lines of business – vehicle claims, vehicle repairs, vehicle solutions, and fleet solutions – Solera is home to many leading brands in the vehicle lifecycle ecosystem, including Identifix, Audatex, DealerSocket, Omnitracs, LoJack, Spireon, eDriving/Mentor, Explore, cap hpi, Autodata, and others. Solera empowers its customers to succeed in the digital age by providing them with a “one-stop-shop” solution that streamlines operations, offers data-driven analytics, and enhances customer engagement, which Solera believes helps customers drive sales, promote customer retention, and improve profit margins. Solera serves over 280,000 global customers and partners in 120+ countries. For more information, visit www.solera.com.",
+              "company_type": "Privately Held",
+              "year_founded": 2005,
+              "employee_count_range": "5001-10000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "IT Services and IT Consulting",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1042595,
+            "basic_info": {
+              "name": "John Keells Holdings PLC",
+              "crustdata_company_id": 1042595,
+              "primary_domain": "keells.com",
+              "all_domains": [
+                "johnkeellsfoundation.com",
+                "keells.com"
+              ],
+              "website": "http://www.keells.com",
+              "professional_network_url": "https://www.linkedin.com/company/john-keells-holdings",
+              "professional_network_id": "75319",
+              "profile_name": "John Keells Holdings PLC",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/67529c30a798903e12ba0a5a6305c3a65e094d83b1da6bc8c6ee39b304a01a3d.jpg",
+              "description": "John Keells Holdings PLC (JKH) is the largest conglomerate listed on the Colombo Stock Exchange. With a heritage of over 150 years, through innovation and strategic partnerships, the John Keells Group of companies have become leaders in many key industry verticals, and the Group is a driver and an integral part of the Sri Lankan economy.",
+              "company_type": "Public Company",
+              "year_founded": 1870,
+              "employee_count_range": "10001+",
+              "markets": [
+                "COL"
+              ],
+              "industries": [
+                "Holding Companies"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1059586,
+            "basic_info": {
+              "name": "POSCO HOLDINGS",
+              "crustdata_company_id": 1059586,
+              "primary_domain": "posco.com",
+              "all_domains": [
+                "posco-america.com",
+                "posco.co.kr",
+                "posco.com"
+              ],
+              "website": "http://newsroom.posco.com/en",
+              "professional_network_url": "https://www.linkedin.com/company/posco",
+              "professional_network_id": "30197",
+              "profile_name": "POSCO HOLDINGS",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/4fb46bf6a12136d27e5ca8d981c71f0f890792fcd13badf93c243f8b624d0e51.jpg",
+              "description": "We expand beyond steel to forge a sustainable future for all. At the heart of materials innovation that moves the world—POSCO.POSCO group’s technology is not confined to a single industry; it inspires business in diverse sectors and fuels sustainable growth.With the world-class manufacturing excellence achieved in Industrial Resources, we are expanding our presence in the low-carbon transition and critical resources for future industries—from Strategic Resources for advanced sectors, i.e., EV, to Energy Resources powering the AI-driven technological revolution.",
+              "company_type": "Public Company",
+              "year_founded": 1968,
+              "employee_count_range": "10001+",
+              "markets": [
+                "KRX"
+              ],
+              "industries": [
+                "Holding Companies"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1070657,
+            "basic_info": {
+              "name": "ZMI Holdings",
+              "crustdata_company_id": 1070657,
+              "primary_domain": "zmiglobal.com",
+              "all_domains": [
+                "zmiglobal.com"
+              ],
+              "website": "http://www.zmiglobal.com",
+              "professional_network_url": "https://www.linkedin.com/company/zakher-marine-international-inc",
+              "professional_network_id": "1868172",
+              "profile_name": "ZMI Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/265de74ab84eb4301d4a596a9bba2fbb25fbb0b5767fca93b49038b3f4dc4296.jpg",
+              "description": "ZMI Holdings an ADNOC L&S company THE NEW WAVETransforming the Offshore Energy IndustryAn integrated service provider offering unparalleled commitment. At ZMI Holdings we know that the Energy Sector is under pressure to operate sustainably to offset the environmental impact.We understand that the industry will benefit significantly from having an integrated provider of offshore support solutions to optimize its production costs.We offer an unparalleled commitment to helping oil and gas companies transition into energy businesses through Innovative, Comprehensive, and Reliable offshore solutions to support the global initiative of the Net Zero Coalition.",
+              "company_type": "Privately Held",
+              "year_founded": 1984,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Maritime"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1136306,
+            "basic_info": {
+              "name": "LOLC Holdings PLC",
+              "crustdata_company_id": 1136306,
+              "primary_domain": "lolc.com",
+              "all_domains": [
+                "lolc.com",
+                "lolcgeneral.com",
+                "lolcgeneral.lk",
+                "lolcsecurities.com",
+                "lolcsecurities.lk"
+              ],
+              "website": "http://www.lolc.com",
+              "professional_network_url": "https://www.linkedin.com/company/lolc-holdings-plc",
+              "professional_network_id": "133434",
+              "profile_name": "LOLC Holdings PLC",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/ebb53c4b94192ebfd09c2a2ca858bdbda094e9fbbf58c691a17e25197f1b6ebc.jpg",
+              "description": "A formidable global conglomerate, LOLC Holdings has strategically diversified into key economic growth sectors across financial services, leisure, agriculture and plantations, construction and real estate, manufacturing and trading, technology, research and innovation and strategic investments.The LOLC Group is on an accelerated growth trajectory and is inspired by the quest to nurture and shape the future of individuals and communities across the world. As a leading player in the International MSME sector, the LOLC Group has been a catalyst in facilitating, whilst striving to maximise environmental benefits through green financing, promoting financial independence for women and uplifting customers from poverty through financial inclusion in global markets.In keeping with its alignment to UN Sustainable Development Goals, LOLC is a catalyst of economic development as a responsible lender while maintaining strong client protection principles. Transforming communities in the South and South East Asian markets, the LOLC Group has made giant strides to entrench its footprint across Africa and Central Asia. The Group has already built its reputation as one of the largest multi-currency, multi-geography inclusive finance platform in the world, backed by advanced tech platforms designed by its fully-owned subsidiary companies which have now been successfully adopted across borders.",
+              "company_type": "Public Company",
+              "year_founded": 1980,
+              "employee_count_range": "10001+",
+              "markets": [
+                "COL"
+              ],
+              "industries": [
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1258626,
+            "basic_info": {
+              "name": "Asahi Group Holdings",
+              "crustdata_company_id": 1258626,
+              "primary_domain": "asahigroup-holdings.com",
+              "all_domains": [
+                "asahigroup-holdings.com"
+              ],
+              "website": "https://www.asahigroup-holdings.com/en/",
+              "professional_network_url": "https://www.linkedin.com/company/asahigroup-holdings",
+              "professional_network_id": "33338663",
+              "profile_name": "Asahi Group Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/d5d32dd9d75f0da39f7f50f10f60432e9b579bfa44b176ec10abadaf62abcdf1.jpg",
+              "description": "Asahi Group Holdings, Ltd. is a global leader offering a diverse collection of brands centered on beer, alcohol and non-alcohol beverages, and food. Our vision is to be the leader in creating shared moments full of life with great taste. Established in Japan in 1889, the Group has always been committed to innovation and quality. This dedication has brought together iconic brands and the expertise of renowned breweries from around the world, including those with a rich heritage spanning over centuries. Our approach has culminated in a globally recognized portfolio of brands that includes premium beers such as Asahi Super Dry and Peroni Nastro Azzurro. We believe each new day shines a little brighter when our brands bring people together. Through our products and services, we foster sustainable connections among people, society, and nature, creating shared moments that connect, celebrate, and open new possibilities. Guided by our belief to Make the World Shine, and like the morning sun we are named after, we aspire to create a brighter world for everyone, everywhere through the power of these connections.With a global presence primarily in Japan & East Asia, Europe, Asia Pacific, we provide over 10 billion liters of beverages to consumers worldwide and generate revenues of over JPY 2.8 trillion annually. Headquartered in Japan, Asahi Group Holdings is listed on the Tokyo Stock Exchange (Prime Market: 2502.T).Must be legal drinking age to follow. Please share content with those who are of legal drinking age only.",
+              "company_type": "Public Company",
+              "year_founded": 1949,
+              "employee_count_range": "10001+",
+              "markets": [
+                "TYO"
+              ],
+              "industries": [
+                "Food and Beverage Services",
+                "Accommodation and Food Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1277117,
+            "basic_info": {
+              "name": "Burjeel Holdings",
+              "crustdata_company_id": 1277117,
+              "primary_domain": "burjeelholdings.com",
+              "all_domains": [
+                "burjeelholdings.com",
+                "operonixglobal.com"
+              ],
+              "website": "http://www.burjeelholdings.com",
+              "professional_network_url": "https://www.linkedin.com/company/burjeel-holdings",
+              "professional_network_id": "86210390",
+              "profile_name": "Burjeel Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/7cbe2f28a66e85c4ed9a9075abb4140c76a337d843fa9733471e2cfb1f85dab2.jpg",
+              "description": "Burjeel Holdings will lead the conversation on strengthening healthcare systems in emerging markets and across the globe",
+              "company_type": "Privately Held",
+              "year_founded": 2007,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1939354,
+            "basic_info": {
+              "name": "HEMAS HOLDINGS PLC",
+              "crustdata_company_id": 1939354,
+              "primary_domain": "hemas.com",
+              "all_domains": [
+                "hemas.com"
+              ],
+              "website": "http://www.hemas.com",
+              "professional_network_url": "https://www.linkedin.com/company/hemasholdingsplc",
+              "professional_network_id": "551282",
+              "profile_name": "HEMAS HOLDINGS PLC",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/664ade5bcc34fa01be2c7321ac8dfdbc1513021af16dd84bbf341df643c912eb.jpg",
+              "description": "Hemas started  with simple intent: to empower families to aspire for a better tomorrow. This core belief has informed our growth for over 70 years. Today, we empower families to aspire for more to live a better tomorrow through our focus in Consumer, Healthcare and Mobility. Woven into the socioeconomic fabric of Sri Lanka, Hemas has also expanded operations to Bangladesh. In our onward journey, we will continue to invest in diverse and passionate teams, create meaningful offerings, cultivate trusted partnerships, and champion a more inclusive world, so that we continue to create positive impact for all our stakeholders",
+              "company_type": "Public Company",
+              "year_founded": 1948,
+              "employee_count_range": "5001-10000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Consumer Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1954578,
+            "basic_info": {
+              "name": "Food Lover's Market Holdings",
+              "crustdata_company_id": 1954578,
+              "primary_domain": "foodloversmarket.co.za",
+              "all_domains": [
+                "foodloversmarket.co.za"
+              ],
+              "website": "https://foodloversmarket.co.za",
+              "professional_network_url": "https://www.linkedin.com/company/food-lovers-market-holdings",
+              "professional_network_id": "18160986",
+              "profile_name": "Food Lover's Market Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/45a7e02fbc9d88de7a43605b80cfe3d6d3a766495ea28ad68b5d2efeb7887e7b.jpg",
+              "description": "Food Lover's Market Holdings is the holding group for Food Lover's Market, FreshStop, Food Lover's Eatery, Market Liquors, Diamond Discount Liquors, VetsMart, Streatery, Seattle Coffee Company and FVC International.",
+              "company_type": "Privately Held",
+              "year_founded": 1993,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Retail"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1965755,
+            "basic_info": {
+              "name": "FGV Holdings Berhad",
+              "crustdata_company_id": 1965755,
+              "primary_domain": "fgvholdings.com",
+              "all_domains": [
+                "fgvholdings.com",
+                "fgvtransport.com"
+              ],
+              "website": "http://www.fgvholdings.com/",
+              "professional_network_url": "https://www.linkedin.com/company/fgvholdings",
+              "professional_network_id": "13178011",
+              "profile_name": "FGV Holdings Berhad",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/56a2111099b6738ef3787cf565a1afd069dbb9bfcbfe5db7904907a90acb41bb.jpg",
+              "description": "FGV Holdings Berhad is based in Malaysia and is one of the country’s leading globally-integrated, diversified agri-business that focuses on the whole supply chain of palm oil, sugar manufacturing and downstream activities in oils & fats and oleo-chemicals. We operate in more than 10 countries across Asia, the Middle East, North America, and Europe. Incorporated in Malaysia as a private limited company 2007, FGV initially operated as the commercial arm of Federal Land Development Authority (FELDA). On 28 June 2012, the company was listed on the main market of Bursa Malaysia Securities Berhad as Felda Global Ventures Holdings Berhad.   FGV operates on 439,725 ha of landbank  in Malaysia and Indonesia. FGV produces around 3 million MT Crude Palm Oil (CPO), processing over 13 million MT fruits including from Felda smallholders and third party estates.   Our focus spans three core business sectors: Plantation Sector, Logistics & Support Business (LSB) Sector and Sugar Sector. With more than 45,000 strong workfore including field workers, FGV aspires to be one of the world's leading agri-business companies while continuously drive a sustainable business and deliver value to our shareholders.© FGV Holdings Berhad (800165-P/200701042133). All rights reserved",
+              "company_type": "Public Company",
+              "year_founded": 2012,
+              "employee_count_range": "10001+",
+              "markets": [
+                "KLSE"
+              ],
+              "industries": [
+                "Food and Beverage Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        }
+      ]
+    }
+  ]
+}

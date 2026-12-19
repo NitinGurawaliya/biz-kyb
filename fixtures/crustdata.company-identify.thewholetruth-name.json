@@ -1,0 +1,694 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/company/identify",
+    "body": {
+      "names": [
+        "Fitshit Health Solutions Private Limited"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 1096,
+    "creditsUsed": "0.2",
+    "headers": {
+      "x-credits-used": "0.2",
+      "x-ratelimit-limit": "5",
+      "x-ratelimit-remaining": "1",
+      "x-ratelimit-reset": "18",
+      "content-type": "application/json"
+    }
+  },
+  "response": [
+    {
+      "matched_on": "Fitshit Health Solutions Private Limited",
+      "match_type": "name",
+      "matches": [
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 10482664,
+            "basic_info": {
+              "name": "Halo Health Solutions Private Limited",
+              "crustdata_company_id": 10482664,
+              "primary_domain": "halohealth.in",
+              "all_domains": [
+                "halohealth.in"
+              ],
+              "website": "http://www.halohealth.in",
+              "professional_network_url": "https://www.linkedin.com/company/halo-health-solutions-private-limited",
+              "professional_network_id": "87458353",
+              "profile_name": "Halo Health Solutions Private Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/2f066f87cb1805f569a48d5215827a55977b6d4af9289cf91e395e2f94ff3934.jpg",
+              "description": "Our mission is to empower the people encompassing the underprivileged section of society to access healthcare facilities at affordable costs.",
+              "company_type": "Privately Held",
+              "year_founded": 2022,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 8036799,
+            "basic_info": {
+              "name": "MedBridge Health Solutions Private Limited",
+              "crustdata_company_id": 8036799,
+              "primary_domain": "medbridge.in",
+              "all_domains": [
+                "medbridge.in"
+              ],
+              "website": "http://medbridge.in",
+              "professional_network_url": "https://www.linkedin.com/company/medbridgeheath",
+              "professional_network_id": "13735506",
+              "profile_name": "MedBridge Health Solutions Private Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/9ed841f7f3cbc9c751aa810691a2a60b3b72e2ddcae4cffee625263d48b5e184.jpg",
+              "description": "Here at Medbridge Consultancy we facilitate you to achieve NABH accreditations, Insurance and TPA Empanelment and provide Training for Personality Development and Behaviour and support for all legal formalities of healthcare provider. MedBridge is a Preventive Healthcare company which provides a wellness platform to corporates for their employees. We work closely with large insurance companies, TPAs, Insurance Brokers and corporates as our clients",
+              "company_type": "Privately Held",
+              "year_founded": 2018,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 3163163,
+            "basic_info": {
+              "name": "DECIPHER HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 3163163,
+              "primary_domain": "decipherindia.com",
+              "all_domains": [
+                "decipherindia.com"
+              ],
+              "website": "http://decipherindia.com",
+              "professional_network_url": "https://www.linkedin.com/company/decipher-health-solutions-private-limited",
+              "professional_network_id": "27925777",
+              "profile_name": "DECIPHER HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/6de0fa5d5b3535652fdf4ad78337f589060e22f7dc2f9e92193bb50a28754c49.jpg",
+              "description": "DECIPHER HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of NO.3, LAKSHMI ROAD,SHANTHINAGAR, BANGALORE., BANGALORE, Karnataka, India.",
+              "company_type": null,
+              "year_founded": 1999,
+              "employee_count_range": null,
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 69749134,
+            "basic_info": {
+              "name": "ELVISH HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 69749134,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/elvish-health-solutions-private-limited",
+              "professional_network_id": "27348489",
+              "profile_name": "ELVISH HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "ELVISH HEALTH SOLUTIONS PRIVATE LIMITED is a hospital & health care company based out of WZ-406/23, FIRST FLOOR, JANAKPARK, HARI NAGAR, NEW DELHI - 110064 NEW, DELHI, Delhi, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 4851388,
+            "basic_info": {
+              "name": "Anaysha Health Solutions Private Limited",
+              "crustdata_company_id": 4851388,
+              "primary_domain": "welivglobal.com",
+              "all_domains": [
+                "welivglobal.com"
+              ],
+              "website": "http://welivglobal.com",
+              "professional_network_url": "https://www.linkedin.com/company/anaysha-health-solutions-private-limited",
+              "professional_network_id": "71526006",
+              "profile_name": "Anaysha Health Solutions Private Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c352fbceb025471e4ffdaf1d7671b79e5a3a167c16a2356315c68ee60b990828.jpg",
+              "description": "Anaysha Health Solution specializes in manufacturing based on the needs of the customer. We manufacture high quality nutraceutical products using the latest technologies at competitive prices. All our active nutraceutical Ingredients are produced using stringent procedures and guidelines that apply to the production of Pharmaceuticals and Nutraceuticals products. We pride ourselves on the quality of the manufacturers we represent, along with the value we add to the supply chain in terms of technical and regulatory expertise, marketing support and exceptional customer service.",
+              "company_type": "Privately Held",
+              "year_founded": 2019,
+              "employee_count_range": "201-500",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Wellness and Fitness Services",
+                "Recreational Facilities",
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 18109433,
+            "basic_info": {
+              "name": "MEDOCEAN HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 18109433,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/medocean-health-solutions-private-limited",
+              "professional_network_id": "27857521",
+              "profile_name": "MEDOCEAN HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "MEDOCEAN HEALTH SOLUTIONS PRIVATE LIMITED is a hospital & health care company based out of B-5, Bldg-11, Shere-E-Punjab CHS LTD., Mahakali Caves Road, Andheri East,, Mumbai, Maharashtra, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 24746090,
+            "basic_info": {
+              "name": "AM HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 24746090,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/am-health-solutions-private-limited",
+              "professional_network_id": "28058346",
+              "profile_name": "AM HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "AM HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of WOODLAND COMPLEX WING Y-3, PAREIRA NAGAR, NAIGAON (E), THANE, Maharashtra, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 25474863,
+            "basic_info": {
+              "name": "CHEMZYME HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 25474863,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/chemzyme-health-solutions-private-limited",
+              "professional_network_id": "28005222",
+              "profile_name": "CHEMZYME HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "CHEMZYME HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of C-705, MARATHON INNOVA, OPP. PENINSULA CORPORATE PARK, OFF. GANPATRAO KADAM MARG, LOWER PAREL WEST, MUMBAI, Maharashtra, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 12199117,
+            "basic_info": {
+              "name": "PROVEN HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 12199117,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/proven-health-solutions-private-limited",
+              "professional_network_id": "27626780",
+              "profile_name": "PROVEN HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "PROVEN HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of 168/9,LANE W-12/30,WESTERN AVENUE SAINIK FARM NEW, DELHI, Delhi, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 16871359,
+            "basic_info": {
+              "name": "UNICARE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 16871359,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/unicare-health-solutions-private-limited",
+              "professional_network_id": "27285511",
+              "profile_name": "UNICARE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "UNICARE HEALTH SOLUTIONS PRIVATE LIMITED is a mining & metals company based out of A-561/3 SHASTRI NAGAR, DELHI, Delhi, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Mining",
+                "Oil, Gas, and Mining"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 24173942,
+            "basic_info": {
+              "name": "ICONIC HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 24173942,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/iconic-health-solutions-private-limited",
+              "professional_network_id": "27785391",
+              "profile_name": "ICONIC HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "ICONIC HEALTH SOLUTIONS PRIVATE LIMITED is a hospital & health care company based out of 632/ 13, MULTANI CHOWK, HISAR, Haryana, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 12263343,
+            "basic_info": {
+              "name": "CM HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 12263343,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/cm-health-solutions-private-limited",
+              "professional_network_id": "29065649",
+              "profile_name": "CM HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "CM HEALTH SOLUTIONS PRIVATE LIMITED is a hospital & health care company based out of 5, RAJKAMAL, OPP. VIDYANAGARI, KALINA, SANTACRUZ (EAST), MUMBAI, Maharashtra, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 30854620,
+            "basic_info": {
+              "name": "SAP HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 30854620,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/sap-health-solutions-private-limited",
+              "professional_network_id": "29049541",
+              "profile_name": "SAP HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "SAP HEALTH SOLUTIONS PRIVATE LIMITED is a hospital & health care company based out of D-11/17 MODEL TOWN NEW, DELHI, Delhi, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 27932484,
+            "basic_info": {
+              "name": "LOGICARE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 27932484,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/logicare-health-solutions-private-limited",
+              "professional_network_id": "28046076",
+              "profile_name": "LOGICARE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "LOGICARE HEALTH SOLUTIONS PRIVATE LIMITED is a hospital & health care company based out of Karnataka, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 29267861,
+            "basic_info": {
+              "name": "MEDICO HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 29267861,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/medico-health-solutions-private-limited",
+              "professional_network_id": "27594314",
+              "profile_name": "MEDICO HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "MEDICO HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of Ist FLOOR,D-2224 NEAR JWALA HOSPITAL,INDIRA NAGAR, LUCKNOW, Uttar Pradesh, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 10808587,
+            "basic_info": {
+              "name": "Medtech Health Solutions Private Limited",
+              "crustdata_company_id": 10808587,
+              "primary_domain": "medtechindia.com",
+              "all_domains": [
+                "medtechindia.com"
+              ],
+              "website": "http://www.medtechindia.com",
+              "professional_network_url": "https://www.linkedin.com/company/medtech-health-solutions-private-limited",
+              "professional_network_id": "1625719",
+              "profile_name": "Medtech Health Solutions Private Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/e93c7e4dbbc674022d0844abb54476d3e2f22441824bb31e7852a3112956af7f.jpg",
+              "description": null,
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "IT Services and IT Consulting",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 14487233,
+            "basic_info": {
+              "name": "Pranik Health Solutions Private Limited",
+              "crustdata_company_id": 14487233,
+              "primary_domain": "pranikhealth.com",
+              "all_domains": [
+                "pranikhealth.com"
+              ],
+              "website": "http://www.pranikhealth.com",
+              "professional_network_url": "https://www.linkedin.com/company/pranik",
+              "professional_network_id": "14483144",
+              "profile_name": "Pranik Health Solutions Private Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/9bc26f2f08006c1f586b35262eb18dc97f1b9449c78a30e7f187222aefb2e53d.jpg",
+              "description": "Vision to establish an ecosystem where we use “Nature” as “End to End Solution”. A wide range of products to provide Complete Care of Mind, Body & Soul. Caring a significant goal to offer Authentic & Innovative solution to ease your healthy living.",
+              "company_type": "Privately Held",
+              "year_founded": 2017,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Health, Wellness & Fitness"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 16063461,
+            "basic_info": {
+              "name": "TASS HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 16063461,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/tass-health-solutions-private-limited",
+              "professional_network_id": "27971491",
+              "profile_name": "TASS HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "TASS HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of H. NO- 1233/1, DAYANAND COLONY NEW RAILWAY ROAD, GURGAON, Haryana, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 70261206,
+            "basic_info": {
+              "name": "Mpathy Health Solutions Private Limited",
+              "crustdata_company_id": 70261206,
+              "primary_domain": "mpathyhealth.com",
+              "all_domains": [
+                "mpathyhealth.com"
+              ],
+              "website": "https://mpathyhealth.com/",
+              "professional_network_url": "https://www.linkedin.com/company/mpathy-health",
+              "professional_network_id": "110931034",
+              "profile_name": "Mpathy Health Solutions Private Limited",
+              "logo_permalink": null,
+              "description": "Our innovative health platform connects our customers and health insurance partners with health solution providers, insurance ecosystem & financial partners, enabling access to essential health ecosystem at one place. We also assist with health insurance policy consultation & claims settlement.",
+              "company_type": "Privately Held",
+              "year_founded": 2026,
+              "employee_count_range": "2-10",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 8657821,
+            "basic_info": {
+              "name": "YourDOST Health Solutions Private Limited",
+              "crustdata_company_id": 8657821,
+              "primary_domain": "yourdost.com",
+              "all_domains": [
+                "yourdost.com"
+              ],
+              "website": "http://yourdost.com",
+              "professional_network_url": "https://www.linkedin.com/company/yourdost-health-solutions-private-limited",
+              "professional_network_id": "27548949",
+              "profile_name": "YourDOST Health Solutions Private Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/411eccf5d383e9721acf47995cc165bcba0be55bfcbbb5de85eaa90148113829.jpg",
+              "description": "YourDOST Health Solutions Private Limited is a computer software company based out of 18-A Chhatrapati Shivaji ColonyChunabhattiKolar Road, Bhopal, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Software Development",
+                "Technology, Information and Internet",
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 11683438,
+            "basic_info": {
+              "name": "JUGRAJ HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 11683438,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/jugraj-health-solutions-private-limited",
+              "professional_network_id": "27420747",
+              "profile_name": "JUGRAJ HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "JUGRAJ HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of 104 4 P1 Gandhi Gram, (Behind Chakeri Police Station),, Kanpur, Uttar Pradesh, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 30368562,
+            "basic_info": {
+              "name": "MCLINICA HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 30368562,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/mclinica-health-solutions-private-limited",
+              "professional_network_id": "27530034",
+              "profile_name": "MCLINICA HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "MCLINICA HEALTH SOLUTIONS PRIVATE LIMITED is a hospital & health care company based out of 417, LEVEL-4 6/24, EAST PATEL NAGAR NEW, DELHI, Delhi, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 32414284,
+            "basic_info": {
+              "name": "QUALCARE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 32414284,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/qualcare-health-solutions-private-limited",
+              "professional_network_id": "27282858",
+              "profile_name": "QUALCARE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": null,
+              "description": "QUALCARE HEALTH SOLUTIONS PRIVATE LIMITED is a company based out of No.137, FIRST FLOOR, SOUTH MADA STREET, VILLIVAKKAM, CHENNAI, Tamil Nadu, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 8142851,
+            "basic_info": {
+              "name": "VridVeda Health Solutions Private Limited",
+              "crustdata_company_id": 8142851,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/vvhs",
+              "professional_network_id": "91347565",
+              "profile_name": "VridVeda Health Solutions Private Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/223fb2b81653a91419e61d930cfc9ff46269687f0077786b6180545052e27dae.jpg",
+              "description": null,
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 8829606,
+            "basic_info": {
+              "name": "PRIMROSE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "crustdata_company_id": 8829606,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/primrose-health-solutions-private-limited",
+              "professional_network_id": "27889501",
+              "profile_name": "PRIMROSE HEALTH SOLUTIONS PRIVATE LIMITED",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/e72f810c7ad4c87c95e4e85c33f6bd58ff023f626040e3ceabf1863abbaa9716.jpg",
+              "description": "PRIMROSE HEALTH SOLUTIONS PRIVATE LIMITED is a machinery company based out of No 875, Ground Floor, Modi Hospital Road, Mahalakshmipuram, Bangalore, Karnataka, India.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": [
+                "Machinery Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        }
+      ]
+    }
+  ]
+}

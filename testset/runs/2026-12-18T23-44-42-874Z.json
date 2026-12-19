@@ -1,0 +1,712 @@
+{
+  "startedAt": "2026-12-18T23:44:42.874Z",
+  "finishedAt": "2026-12-18T23:50:24.408Z",
+  "mode": "live",
+  "results": [
+    {
+      "id": 1,
+      "type": "Genuine",
+      "brand": "Mamaearth",
+      "expected": "APPROVE",
+      "actual": "APPROVE",
+      "correct": true,
+      "trustScore": 100,
+      "seconds": 27.905,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_3b332981d7de4160"
+    },
+    {
+      "id": 2,
+      "type": "Genuine",
+      "brand": "The Sleep Company",
+      "expected": "APPROVE",
+      "actual": "APPROVE",
+      "correct": true,
+      "trustScore": 100,
+      "seconds": 29.422,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_4a109b00840e4d93"
+    },
+    {
+      "id": 3,
+      "type": "Genuine",
+      "brand": "Wakefit",
+      "expected": "APPROVE",
+      "actual": "APPROVE",
+      "correct": true,
+      "trustScore": 95,
+      "seconds": 16.981,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "A2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C5",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_4f7681576c634a38"
+    },
+    {
+      "id": 4,
+      "type": "Genuine",
+      "brand": "SUGAR Cosmetics",
+      "expected": "APPROVE",
+      "actual": "APPROVE",
+      "correct": true,
+      "trustScore": 95,
+      "seconds": 21.775,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B3",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_356aac400ef747fc"
+    },
+    {
+      "id": 5,
+      "type": "Genuine",
+      "brand": "boAt",
+      "expected": "APPROVE",
+      "actual": "APPROVE",
+      "correct": true,
+      "trustScore": 95,
+      "seconds": 25.125,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B3",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_9738f7b6bf3c4aac"
+    },
+    {
+      "id": 6,
+      "type": "Genuine",
+      "brand": "Bombay Shaving Company",
+      "expected": "APPROVE",
+      "actual": "APPROVE",
+      "correct": true,
+      "trustScore": 100,
+      "seconds": 18.866,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "C1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_8f2b0f6e297e4d2c"
+    },
+    {
+      "id": 7,
+      "type": "Inflated claims",
+      "brand": "Minimalist",
+      "expected": "REFER",
+      "actual": "REFER",
+      "correct": true,
+      "trustScore": 80,
+      "seconds": 24.218,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "A2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C1",
+          "status": "FAIL"
+        },
+        {
+          "id": "C2",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_2ab94ca2d65c4184"
+    },
+    {
+      "id": 8,
+      "type": "Inflated claims",
+      "brand": "The Whole Truth",
+      "expected": "REFER",
+      "actual": "REFER",
+      "correct": true,
+      "trustScore": 90,
+      "seconds": 60.953,
+      "credits": 3,
+      "creditsByProvider": {
+        "crustdata": 3,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "C1",
+          "status": "WARN"
+        },
+        {
+          "id": "R1",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_e8d47a7d113243ff"
+    },
+    {
+      "id": 9,
+      "type": "Thin footprint",
+      "brand": "(your side project)",
+      "expected": "REFER",
+      "actual": null,
+      "correct": false,
+      "skipped": true,
+      "skipReason": "not filled in"
+    },
+    {
+      "id": 10,
+      "type": "Category mismatch",
+      "brand": "Bewakoof",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "correct": true,
+      "trustScore": 70,
+      "seconds": 30.97,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C5",
+          "status": "WARN"
+        },
+        {
+          "id": "B1",
+          "status": "FAIL"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_e91b1f4636d14c4e"
+    },
+    {
+      "id": 11,
+      "type": "Category mismatch",
+      "brand": "Lenskart",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "correct": true,
+      "trustScore": 65,
+      "seconds": 38.465,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "C1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B1",
+          "status": "FAIL"
+        },
+        {
+          "id": "B4",
+          "status": "WARN"
+        },
+        {
+          "id": "R1",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_4c48fae306ac45f6"
+    },
+    {
+      "id": 12,
+      "type": "Dead-company takeover",
+      "brand": "Voltix Gadgets",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "correct": true,
+      "trustScore": 30,
+      "seconds": 2.944,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "E2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A2",
+          "status": "WARN"
+        },
+        {
+          "id": "A3",
+          "status": "WARN"
+        },
+        {
+          "id": "A4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A5",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A6",
+          "status": "FAIL"
+        },
+        {
+          "id": "C1",
+          "status": "FAIL"
+        },
+        {
+          "id": "C2",
+          "status": "FAIL"
+        },
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C5",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B4",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_f0e54e2b82214c54"
+    },
+    {
+      "id": 13,
+      "type": "Dead-company takeover",
+      "brand": "Papyra Studio",
+      "expected": "REFER",
+      "actual": "REFER",
+      "correct": true,
+      "trustScore": 60,
+      "seconds": 34.417,
+      "credits": 1,
+      "creditsByProvider": {
+        "crustdata": 1,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "E2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A2",
+          "status": "WARN"
+        },
+        {
+          "id": "A3",
+          "status": "WARN"
+        },
+        {
+          "id": "A4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A5",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A6",
+          "status": "WARN"
+        },
+        {
+          "id": "C1",
+          "status": "WARN"
+        },
+        {
+          "id": "C2",
+          "status": "FAIL"
+        },
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C5",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B4",
+          "status": "WARN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        }
+      ],
+      "caseId": "case_8314692857974614"
+    },
+    {
+      "id": 14,
+      "type": "Sanctions hit",
+      "brand": "(same)",
+      "expected": "REJECT",
+      "actual": null,
+      "correct": false,
+      "skipped": true,
+      "skipReason": "not filled in"
+    },
+    {
+      "id": 15,
+      "type": "Fraud ring",
+      "brand": "Glow Theory",
+      "expected": "REJECT",
+      "actual": "REJECT",
+      "correct": true,
+      "trustScore": 75,
+      "seconds": 9.484,
+      "credits": 0,
+      "creditsByProvider": {
+        "crustdata": 0,
+        "firecrawl": 0,
+        "gemini": 0,
+        "rdap": 0
+      },
+      "topReasons": [
+        {
+          "id": "E1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "E2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A3",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A5",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "A6",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C3",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C5",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B3",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B4",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B5",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "B6",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S1",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "S2",
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "N1",
+          "status": "FAIL"
+        }
+      ],
+      "caseId": "case_18c8bf7cc6744a46"
+    }
+  ],
+  "summary": {
+    "total": 15,
+    "ran": 13,
+    "skipped": 2,
+    "correct": 13,
+    "genuineWronglyRejected": 0,
+    "avgSeconds": 26.271153846153847,
+    "avgCredits": 0.3076923076923077
+  }
+}

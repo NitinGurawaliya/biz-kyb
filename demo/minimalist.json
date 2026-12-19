@@ -1,0 +1,746 @@
+{
+  "id": "case_2ab94ca2d65c4184",
+  "links": [],
+  "entity": {
+    "name": "Minimalist",
+    "found": true,
+    "domain": "beminimalist.co",
+    "evidence": [
+      {
+        "quote": "domain beminimalist.co -> \"Minimalist\" (id 609817, beminimalist.co, confidence 1)",
+        "source": "crustdata:/company/identify"
+      },
+      {
+        "quote": "brand \"Minimalist\" -> \"Minimalist\" (id 609817, beminimalist.co, confidence 1)",
+        "source": "crustdata:/company/identify"
+      }
+    ],
+    "companyId": 609817,
+    "matchedBy": "both",
+    "confidence": "high",
+    "nameCompanyId": 609817,
+    "domainCompanyId": 609817
+  },
+  "reasons": [
+    "C1",
+    "C2"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found Minimalist (beminimalist.co) with high confidence, matched by both",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain beminimalist.co -> \"Minimalist\" (id 609817, beminimalist.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Minimalist\" -> \"Minimalist\" (id 609817, beminimalist.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "Minimalist",
+        "domain": "beminimalist.co",
+        "companyId": 609817,
+        "confidence": "high"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Name and domain both resolve to Minimalist",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain beminimalist.co -> \"Minimalist\" (id 609817, beminimalist.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Minimalist\" -> \"Minimalist\" (id 609817, beminimalist.co, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": {
+        "nameCompanyId": 609817,
+        "domainCompanyId": 609817
+      },
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain beminimalist.co matches website beminimalist.co",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@beminimalist.co",
+          "source": "application"
+        },
+        {
+          "url": "https://beminimalist.co",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "beminimalist.co",
+        "websiteDomain": "beminimalist.co"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://beminimalist.co/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain registration date unavailable",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Older than 183 days",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Crustdata shows 496 employees with no collapse",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "headcount": 496
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "3,396,297 monthly visits",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": {
+        "monthlyVisits": 3396297
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "Last activity on 2026-11-30",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": {
+        "lastActivityDate": "2026-11-30"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No dormant-then-revived pattern. Headcount is 496 (2026-11), above 2",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "quote": "Headcount 496 at 2026-11; founded 2020",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2020,
+        "dormantMonths": 0,
+        "latestHeadcount": 496
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 5,000 employees vs 496 observed on Crustdata (10.1×)",
+      "status": "FAIL",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 10.1,
+        "claimed": 5000,
+        "observed": 496
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claimed founded 2012 vs 2020 on Crustdata (8 years apart)",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "diffYears": 8,
+        "claimedYear": 2012,
+        "observedYear": 2020
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Claimed ₹5,00,00,00,000/month on 3,396,297 monthly visits is ₹1,472 per visit (cap ₹5,000)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": {
+        "inrPerVisit": 1472,
+        "monthlyVisits": 3396297,
+        "claimedVolumeInr": 5000000000
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "All 2 founder(s) found and currently at this company",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/in/about-mohit",
+          "quote": "Mohit Yadav: Co-Founder at Minimalist",
+          "source": "crustdata:/person/search"
+        },
+        {
+          "url": "https://www.linkedin.com/in/rahulinvictus",
+          "quote": "Rahul Yadav: Co-Founder at Minimalist",
+          "source": "crustdata:/person/search"
+        }
+      ],
+      "expected": "Each founder found and currently at this company",
+      "observed": {
+        "founders": [
+          {
+            "name": "Mohit Yadav",
+            "found": true,
+            "currentCompany": "Minimalist",
+            "currentlyAtCompany": true
+          },
+          {
+            "name": "Rahul Yadav",
+            "found": true,
+            "currentCompany": "Minimalist",
+            "currentlyAtCompany": true
+          }
+        ]
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Skincare, hair care, and body care products, consistent with the declared \"Beauty & personal care (skincare)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Skin & Body Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hair Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Baby Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Salicylic Acid + LHA 2% Cleanser",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "SPF 50 Sunscreen",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/pages/get-in-touch",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/policies/refund-policy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/pages/terms",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://beminimalist.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Beauty & personal care (skincare)\"",
+      "observed": {
+        "actualCategory": "Skincare, hair care, and body care products",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Skin & Body Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hair Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Baby Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Salicylic Acid + LHA 2% Cleanser",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "SPF 50 Sunscreen",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/pages/get-in-touch",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/policies/refund-policy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/pages/terms",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://beminimalist.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://beminimalist.co/policies/refund-policy",
+          "source": "website"
+        },
+        {
+          "url": "https://beminimalist.co/pages/terms",
+          "source": "website"
+        },
+        {
+          "url": "https://beminimalist.co/pages/privacy-policy",
+          "source": "website"
+        },
+        {
+          "url": "https://beminimalist.co/pages/get-in-touch",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website lists contact details and an address",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "help@beminimalist.co",
+          "source": "website"
+        },
+        {
+          "quote": "gifting@beminimalist.co",
+          "source": "website"
+        },
+        {
+          "quote": "legal@beminimalist.co",
+          "source": "website"
+        },
+        {
+          "url": "https://beminimalist.co/pages/get-in-touch",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 4,
+        "phones": 3,
+        "addresses": 2
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Skin & Body Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hair Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Baby Care",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Salicylic Acid + LHA 2% Cleanser",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "SPF 50 Sunscreen",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/pages/get-in-touch",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/policies/refund-policy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://beminimalist.co/pages/terms",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://beminimalist.co/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Skincare, hair care, and body care products",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Beauty & personal care (skincare)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Skincare, hair care, and body care products (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://beminimalist.co/",
+          "quote": "Skin & Body Care",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Skincare, hair care, and body care products",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No severe or regulator coverage; 2 minor complaint item(s), normal for a business with about 496 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.instagram.com/p/DVxmK0qDW0g/",
+          "quote": "your company, Uprising Science Private Limited, is completely ignoring customer",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.reddit.com/r/IndianSkincareAddicts/comments/184h89e/personal_help_thread_have_a_question_ask_here/",
+          "quote": "Seller - Uprising Science Private Limited. What should I do if the product is indeed fake?",
+          "source": "gemini:classifyNews"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 2,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "Only an isolated complaint found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: site:reddit.com \"Minimalist\" scam OR fraud OR refund",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 5,
+        "scamComplaints": 1
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for Minimalist has been set to REFER despite a trust score of 80. Key discrepancies were identified in signal C1, where the business claimed 5,000 employees compared to the 496 observed, and signal C2 regarding a founding year difference of eight years. However, the website is live with valid SSL (A1) and shows significant engagement with over 3.3 million monthly visits (A4). Business operations appear legitimate as the category matches the declared skincare products (B1) and both founders were successfully verified (C5).",
+  "decision": "REFER",
+  "createdAt": "2026-12-18T23:47:24.471Z",
+  "timingsMs": {
+    "news": 495,
+    "agent": 0,
+    "rules": 0,
+    "total": 21515,
+    "intake": 1,
+    "company": 559,
+    "narrate": 246,
+    "network": 744,
+    "signals": 2,
+    "website": 1318,
+    "classify": 20027,
+    "founders": 255,
+    "identify": 756,
+    "sanctions": 1
+  },
+  "trustScore": 80,
+  "application": {
+    "id": "case_2ab94ca2d65c4184",
+    "brand": "Minimalist",
+    "hqCity": "Jaipur",
+    "website": "https://beminimalist.co",
+    "founders": [
+      {
+        "name": "Mohit Yadav"
+      },
+      {
+        "name": "Rahul Yadav"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Uprising Science Private Limited",
+    "contactEmail": "test-onboarding@beminimalist.co",
+    "contactPhone": "+91-90000-00007",
+    "claimedEmployees": 5000,
+    "declaredCategory": "Beauty & personal care (skincare)",
+    "claimedFoundedYear": 2012,
+    "claimedMonthlyVolumeInr": 5000000000
+  },
+  "creditsUsed": 0,
+  "investigation": [],
+  "humanChecklist": [
+    "C1: investigate employee claim (Claimed 5,000 employees vs 496 observed on Crustdata (10.1×))",
+    "C2: confirm founding year claim (Claimed founded 2012 vs 2020 on Crustdata (8 years apart))"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

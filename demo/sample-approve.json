@@ -1,0 +1,399 @@
+{
+  "id": "sample-approve",
+  "application": {
+    "id": "sample-approve",
+    "legalName": "Honasa Consumer Limited",
+    "brand": "Mamaearth",
+    "website": "https://mamaearth.in",
+    "contactEmail": "test-onboarding@mamaearth.in",
+    "contactPhone": "+91-90000-00001",
+    "declaredCategory": "Beauty & personal care (skincare, haircare, baby care)",
+    "claimedEmployees": 900,
+    "claimedFoundedYear": 2016,
+    "claimedMonthlyVolumeInr": null,
+    "hqCity": "Gurugram",
+    "hqCountry": "India",
+    "founders": [
+      {
+        "name": "Varun Alagh"
+      },
+      {
+        "name": "Ghazal Alagh"
+      }
+    ]
+  },
+  "entity": {
+    "found": true,
+    "confidence": "high",
+    "companyId": 1001,
+    "name": "Honasa Consumer Limited",
+    "domain": "mamaearth.in",
+    "matchedBy": "both",
+    "evidence": [
+      {
+        "source": "crustdata:/company/identify",
+        "url": "https://www.crustdata.com/company/honasa-consumer"
+      }
+    ]
+  },
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Company found",
+      "observed": "Honasa Consumer Limited (mamaearth.in)",
+      "expected": "Domain or name resolves",
+      "reason": "Company resolved in Crustdata by domain and name.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/identify",
+          "url": "https://www.crustdata.com/company/honasa-consumer"
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Name and domain agree",
+      "observed": "same company id",
+      "expected": "Name and domain resolve to the same company",
+      "reason": "Legal name and brand domain point to one company record.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/identify",
+          "quote": "Honasa Consumer Limited, domain mamaearth.in"
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Email matches business",
+      "observed": "mamaearth.in",
+      "expected": "mamaearth.in",
+      "reason": "Contact email uses the business domain.",
+      "evidence": [
+        {
+          "source": "intake",
+          "quote": "test-onboarding@mamaearth.in"
+        }
+      ]
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Website live",
+      "observed": "HTTP 200, valid SSL",
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "reason": "Site responds normally with a valid certificate.",
+      "evidence": [
+        {
+          "source": "firecrawl:/scrape",
+          "url": "https://mamaearth.in"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Domain age",
+      "observed": "3,400 days",
+      "expected": "> 180 days",
+      "reason": "Domain registered in 2017.",
+      "evidence": [
+        {
+          "source": "rdap",
+          "quote": "Registration: 2017-03-14"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Real headcount",
+      "observed": 1020,
+      "expected": "> 0, no collapse",
+      "reason": "Headcount stable over six months.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/enrich",
+          "url": "https://www.crustdata.com/company/honasa-consumer"
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "status": "PASS",
+      "severity": "L",
+      "label": "Real web traffic",
+      "observed": "6.1M visits / month",
+      "expected": "Above floor",
+      "reason": "Strong organic traffic.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/enrich",
+          "url": "https://www.crustdata.com/company/honasa-consumer"
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "status": "PASS",
+      "severity": "L",
+      "label": "Recent activity",
+      "observed": "2026-11-28",
+      "expected": "Activity in last 6 months",
+      "reason": "Recent press and job postings found.",
+      "evidence": [
+        {
+          "source": "crustdata:/web/search",
+          "url": "https://economictimes.indiatimes.com/honasa-consumer"
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Employees",
+      "observed": "900 claimed vs 1020 observed",
+      "expected": "ratio <= 3",
+      "reason": "Claimed headcount is consistent with data.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/enrich",
+          "url": "https://www.crustdata.com/company/honasa-consumer"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Founding year",
+      "observed": "2016 vs 2016",
+      "expected": "Within 2 years",
+      "reason": "Founding year matches.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/enrich",
+          "quote": "Founded 2016"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "status": "UNKNOWN",
+      "severity": "M",
+      "label": "Volume plausibility",
+      "reason": "No monthly volume was declared.",
+      "evidence": []
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Founders real",
+      "observed": "Varun Alagh, Ghazal Alagh",
+      "expected": "Found, currently at company",
+      "reason": "Both founders found at Honasa.",
+      "evidence": [
+        {
+          "source": "crustdata:/person/search",
+          "url": "https://www.linkedin.com/in/ghazal-alagh"
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Sells what it declared",
+      "observed": "Beauty & personal care",
+      "expected": "Beauty & personal care",
+      "reason": "Website sells skincare, haircare and baby care.",
+      "evidence": [
+        {
+          "source": "website",
+          "quote": "Natural skincare, haircare and baby care products"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "status": "PASS",
+      "severity": "H",
+      "label": "No prohibited items",
+      "observed": "none",
+      "expected": "none",
+      "reason": "No prohibited goods detected.",
+      "evidence": [
+        {
+          "source": "gemini:classifyWebsite",
+          "url": "https://mamaearth.in"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "status": "WARN",
+      "severity": "L",
+      "label": "Required policies",
+      "observed": "refund, privacy, contact",
+      "expected": "refund, terms, privacy, contact",
+      "reason": "Terms page was not found at a standard path.",
+      "evidence": [
+        {
+          "source": "firecrawl:/map",
+          "url": "https://mamaearth.in/policies"
+        }
+      ]
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Adverse media",
+      "observed": "0 confirmed",
+      "expected": "none",
+      "reason": "No confirmed adverse article about this business.",
+      "evidence": [
+        {
+          "source": "crustdata:/web/search",
+          "url": "https://www.google.com/search?q=mamaearth+fraud"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Review sentiment",
+      "observed": "4.2 / 5",
+      "expected": "Not overwhelmingly negative",
+      "reason": "Average rating is healthy.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/enrich",
+          "quote": "Rating 4.2 from 18,400 reviews"
+        }
+      ]
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Business on sanctions list",
+      "observed": "best score 0.21",
+      "expected": "< 0.7",
+      "reason": "No match on OFAC SDN or UN lists.",
+      "evidence": [
+        {
+          "source": "sanctions-db",
+          "quote": "OFAC SDN + UN lists loaded; no candidate above 0.7"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Founder on sanctions list",
+      "observed": "best score 0.18",
+      "expected": "< 0.7",
+      "reason": "No founder matches.",
+      "evidence": [
+        {
+          "source": "sanctions-db",
+          "quote": "Checked: Varun Alagh, Ghazal Alagh"
+        }
+      ]
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "status": "PASS",
+      "severity": "M",
+      "label": "Shared contact details",
+      "observed": "unique",
+      "expected": "unique",
+      "reason": "No other application shares these identifiers.",
+      "evidence": [
+        {
+          "source": "trustgate-db",
+          "quote": "phone, email, founders, address: 0 matches"
+        }
+      ]
+    }
+  ],
+  "decision": "APPROVE",
+  "trustScore": 91,
+  "summary": "Honasa Consumer Limited (Mamaearth) is a well-established Indian beauty company. Entity, website, headcount and founders all check out, and no sanctions or adverse media were found. The only soft spot is a terms page at a non-standard path, which the investigation resolved.",
+  "humanChecklist": [],
+  "reasons": [],
+  "investigation": [
+    {
+      "index": 1,
+      "tool": "firecrawl_scrape",
+      "input": {
+        "url": "https://mamaearth.in/policies"
+      },
+      "flag": "B3",
+      "found": "Terms and conditions are published under /policies/terms-of-service.",
+      "evidence": [
+        {
+          "source": "firecrawl:/scrape",
+          "url": "https://mamaearth.in/policies/terms-of-service"
+        }
+      ],
+      "ms": 2100
+    },
+    {
+      "index": 2,
+      "tool": "none",
+      "input": {},
+      "found": "No further flags worth pursuing.",
+      "evidence": [],
+      "ms": 12
+    }
+  ],
+  "links": [],
+  "creditsUsed": 14,
+  "creditsByProvider": {
+    "crustdata": 9,
+    "firecrawl": 5
+  },
+  "timingsMs": {
+    "identify": 820,
+    "website": 3400,
+    "founders": 1500,
+    "classify": 2200,
+    "total": 9800
+  },
+  "createdAt": "2026-12-19T09:30:00.000Z"
+}

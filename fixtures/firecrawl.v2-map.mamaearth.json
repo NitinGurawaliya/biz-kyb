@@ -1,0 +1,160 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/map",
+    "body": {
+      "url": "https://mamaearth.in",
+      "limit": 30
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 1589,
+    "creditsUsed": null,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    }
+  },
+  "response": {
+    "success": true,
+    "id": "01a28b51-277d-77bc-8b84-45e15d10fe44",
+    "links": [
+      {
+        "url": "https://mamaearth.in/products/bhringamla-hair-oil-with-bhringraj-amla-for-intense-hair-treatment-250ml",
+        "title": "Bhringraj Hair Oil with Amla for Intense Hair Treatment -...",
+        "description": "Bhringraj oil for hair growth with amla and bhringraj. Mamaearth amla bhringraj hair oil to promotes hair growth, prevents gray hair and intense hair treatme..."
+      },
+      {
+        "url": "https://mamaearth.in/pages/our-story",
+        "title": "Our Story",
+        "description": "Mamaearth Birthday Sale is live! Buy1 Get1 Free on skin, hair, baby care, and beauty care products. Grab your favorites now before this exclusive offer ends."
+      },
+      {
+        "url": "https://mamaearth.in/products/almond-hair-oil-with-cold-pressed-almond-oil-vitamin-e-for-healthy-hair-growth-150-ml",
+        "title": "Almond Oil for Hair Growth, Badam Oil with Vitamin E -150ml",
+        "description": "Almond hair oil to boosts healthy hair growth. Mamaearth best badam oil for men & women reduce your hair fall, prevents premature greying & deeply nourishes."
+      },
+      {
+        "url": "https://mamaearth.in",
+        "title": "Mamaearth Birthday Sale Live | B1G1 Free on Skin & Hair Care ...",
+        "description": "Mamaearth Birthday Sale is live! Buy1 Get1 Free on skin, hair, baby care, and beauty care products. Grab your favorites now before this exclusive offer ends."
+      },
+      {
+        "url": "https://mamaearth.in/collections/static-coupons",
+        "title": "Static Coupons",
+        "description": "Mamaearth Birthday Sale is live! Buy1 Get1 Free on skin, hair, baby care, and beauty care products. Grab your favorites now before this exclusive offer ends."
+      },
+      {
+        "url": "https://mamaearth.in/collections/baby-coupon",
+        "title": "Baby Coupon",
+        "description": "Mamaearth Birthday Sale is live! Buy1 Get1 Free on skin, hair, baby care, and beauty care products. Grab your favorites now before this exclusive offer ends."
+      },
+      {
+        "url": "https://mamaearth.in/collections/megadeal",
+        "title": "Mamaearth Buy 1 Get 1 Free + 1 FREE Gift Sale Live now ! ...",
+        "description": "Grab Mamaearth Buy 1 Get 1 Free + 1 FREE Gift deals now! Shop exclusive B1G1 sale items & unlock Mamaearth coupon codes. Download the app now to avail exciti..."
+      },
+      {
+        "url": "https://mamaearth.in/collections/omg-sale",
+        "title": "OMG-Sale",
+        "description": "Mamaearth Birthday Sale is live! Buy1 Get1 Free on skin, hair, baby care, and beauty care products. Grab your favorites now before this exclusive offer ends."
+      },
+      {
+        "url": "https://mamaearth.in/pages/terms-conditions",
+        "title": "Terms & conditions",
+        "description": "LAST REVISION: [12/11/2026] THIS DOCUMENT IS AN ELECTRONIC RECORD IN TERMS OF INFORMATION TECHNOLOGY ACT, 2000 (“IT ACT”) AND RULES ISSUED THEREUNDER, AS APP..."
+      },
+      {
+        "url": "https://mamaearth.in/pages/privacy-policy",
+        "title": "Privacy Policy",
+        "description": "OBJECTIVE, SCOPE AND APPLICABILITY Honasa Consumer Limited. (“Company”, “we”, “our”, “us”) respects an individual’s privacy and is committed to protecting th..."
+      },
+      {
+        "url": "https://mamaearth.in/products.json"
+      },
+      {
+        "url": "https://mamaearth.in/products/lemon-anti-dandruff-shampoo-with-lemon-ginger-for-up-to-100-dandruff-itch-free-scalp-250-ml.js"
+      },
+      {
+        "url": "https://mamaearth.in/products/vitamin-c-daily-glow-sunscreen-with-vitamin-c-turmeric-for-sun-protection-glow-50-g",
+        "title": "Mamaearth Vitamin C Daily Glow SPF50 PA++++ | In-Vivo Tested",
+        "description": "Mamaearth Vitamin C Daily Glow Sunscreen SPF 50 PA++++. This In-Vivo Tested (ISO 24444:2019 Certified) SPF offers sun protection with a natural glow."
+      },
+      {
+        "url": "https://mamaearth.in/products/vitamin-c-daily-glow-sunscreen-with-vitamin-c-turmeric-for-sun-protection-glow-80-g",
+        "title": "Mamaearth In-Vivo Tested SPF 50 Vitamin C Glow | ISO 2444...",
+        "description": "Mamaearth Vitamin C Glow Sunscreen SPF 50 PA++++. Buy this In-Vivo tested (ISO 24444:2019 Certified) sunscreen for skin brightening & UV, Blue-Light Protection."
+      },
+      {
+        "url": "https://mamaearth.in/products/anti-hair-fall-combo-onion-shampoo-650ml-onion-conditioner-250ml",
+        "title": "Mamaearth Anti Hair Fall Combo - Onion Shampoo 650ml + On...",
+        "description": "Mamaearth Anti Hair Fall Combo - Onion Shampoo 650ml + Onion Conditioner 250ml"
+      },
+      {
+        "url": "https://mamaearth.in/collections/hair-conditioner-for-frizzy-hair",
+        "title": "Best Conditioner for Frizzy Hair at Best Price in India",
+        "description": "The best conditioner for frizzy hair is available at Mamaearth. Men and women can choose from the largest selection of toxin-free hair care products online."
+      },
+      {
+        "url": "https://mamaearth.in/products/aqua-glow-hydrating-sunscreen-gel-with-himalayan-thermal-water-hyaluronic-acid-50-g-pack-of-3",
+        "title": "B1G1 Free Aqua Glow Sunscreen Gel with SPF 50 - 50g (Pack...",
+        "description": "Aqua glow sunscreen gel for UVA & B rays protection with the goodness of nature in Mamaearth Sunscreen Gel. It brightens skin, is for all skin types. Buy 1 G..."
+      },
+      {
+        "url": "https://mamaearth.in/products/aqua-glow-hydrating-sunscreen-gel-with-himalayan-thermal-water-hyaluronic-acid-50-g-pack-of-2",
+        "title": "B1G1 Free Aqua Glow Sunscreen Gel with SPF 50 - 50g (Pack...",
+        "description": "Aqua glow sunscreen gel for UVA & B rays protection with the goodness of nature in Mamaearth Sunscreen Gel. It brightens skin, is for all skin types. Buy 1 G..."
+      },
+      {
+        "url": "https://mamaearth.in/products/ubtan-face-wash-with-turmeric-saffron-for-tan-removal-150-ml",
+        "title": "B1G1 on Mamaearth Ubtan Face Wash for Tan Removal with Tu...",
+        "description": "Remove tan & brighten dull skin with an ubtan tan removal face wash of turmeric & saffron. Gentle daily cleanser for glowing, even-toned skin. Buy now in Bir..."
+      },
+      {
+        "url": "https://mamaearth.in/products/onion-conditioner-for-hair-growth-and-hair-fall-control-with-onion-and-coconut-400ml",
+        "title": "Mamaearth Onion Conditioner for Hair Growth -400ml",
+        "description": "Onion Conditioner for hair growth with coconut and Onion Seed Oil. Dermatologically tested conditioner hair fall control for women, men. No harmful chemicals..."
+      },
+      {
+        "url": "https://mamaearth.in/products/tea-tree-face-serum",
+        "title": "Tea Tree Serum for Face, Acne Breakouts & Pimples -30ml |...",
+        "description": "Mamaearth tea tree face serum for acne breakouts and pimples. Tea tree serum with tea tree oil & salicylic acid to reduces blackheads and regulates sebum. Bu..."
+      },
+      {
+        "url": "https://mamaearth.in/blogs/skin-care/what-is-salicylic-acid",
+        "title": "What is Salicylic Acid? Benefits, Uses & Side Effects",
+        "description": "Discover what is salicylic acid, how it fights acne, and why it’s a skincare hero. Learn its benefits, uses & safety tips in this expert guide."
+      },
+      {
+        "url": "https://mamaearth.in/products/skin-correct-face-serum-with-niacinamide-and-ginger-extract-for-acne-marks-and-scars-15-ml",
+        "title": "Acne Serum for Face Acne Marks & Scars Control -15ml | B1...",
+        "description": "Mamaearth's acne serum helps fade acne marks & scars. This skin correct serum combats excess oil, blemishes & breakouts while healing acne prone skin. Buy 1 ..."
+      },
+      {
+        "url": "https://mamaearth.in/products/vitamin-c-oil-free-moisturizer-for-face-with-vitamin-c-gotu-kola-for-skin-illumination-80-ml-pack-of-2",
+        "title": "Vitamin C Moisturizer for Face & Skin Illumination -80ml ...",
+        "description": "Vitamin c moisturizer for face gently cleansing & clears clogged pores. Mamaearth vitamin c oil-free moisturizer treats pimples, and works well on oily skin...."
+      },
+      {
+        "url": "https://mamaearth.in/products/ubtan-cleansing-milk-for-face-with-turmeric-saffron-for-gentle-cleansing-100ml",
+        "title": "Ubtan Cleansing Milk for Dirt & Makeup Removal -100ml",
+        "description": "Ubtan Cleansing milk to remove makeup, dirt, and other impurities gently. It is an extremely lightweight and non-greasy cleanser for all skin."
+      },
+      {
+        "url": "https://mamaearth.in/blogs/skin-care/prevent-pigmentation-returning-minimal-budget-routine"
+      },
+      {
+        "url": "https://mamaearth.in/blogs/sunscreen/pregnancy-first-trimester-skipped-sunscreen-dullness-recovery"
+      },
+      {
+        "url": "https://mamaearth.in/blogs/moisturizer/mixing-moisturizer-and-sunscreen-absorption-guide"
+      },
+      {
+        "url": "https://mamaearth.in/blogs/sunscreen/does-sunscreen-block-skin-healing-and-skincare-absorption"
+      },
+      {
+        "url": "https://mamaearth.in/blogs/skin-care/double-cleanse-water-resistant-high-spf-sunscreen"
+      }
+    ]
+  }
+}

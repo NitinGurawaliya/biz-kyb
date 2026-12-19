@@ -1,0 +1,818 @@
+{
+  "id": "case_e8d47a7d113243ff",
+  "links": [],
+  "entity": {
+    "name": "The Whole Truth Foods",
+    "found": true,
+    "domain": "thewholetruthfoods.com",
+    "evidence": [
+      {
+        "quote": "domain thewholetruthfoods.com -> \"The Whole Truth Foods\" (id 622950, thewholetruthfoods.com, confidence 1)",
+        "source": "crustdata:/company/identify"
+      },
+      {
+        "quote": "brand \"The Whole Truth\" -> \"The Whole Truth Foods\" (id 622950, thewholetruthfoods.com, confidence 0.8)",
+        "source": "crustdata:/company/identify"
+      }
+    ],
+    "companyId": 622950,
+    "matchedBy": "both",
+    "confidence": "high",
+    "nameCompanyId": 622950,
+    "domainCompanyId": 622950
+  },
+  "reasons": [
+    "C1",
+    "R1"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found The Whole Truth Foods (thewholetruthfoods.com) with high confidence, matched by both",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain thewholetruthfoods.com -> \"The Whole Truth Foods\" (id 622950, thewholetruthfoods.com, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"The Whole Truth\" -> \"The Whole Truth Foods\" (id 622950, thewholetruthfoods.com, confidence 0.8)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "The Whole Truth Foods",
+        "domain": "thewholetruthfoods.com",
+        "companyId": 622950,
+        "confidence": "high"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Name and domain both resolve to The Whole Truth Foods",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain thewholetruthfoods.com -> \"The Whole Truth Foods\" (id 622950, thewholetruthfoods.com, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"The Whole Truth\" -> \"The Whole Truth Foods\" (id 622950, thewholetruthfoods.com, confidence 0.8)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": {
+        "nameCompanyId": 622950,
+        "domainCompanyId": 622950
+      },
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain thewholetruthfoods.com matches website thewholetruthfoods.com",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@thewholetruthfoods.com",
+          "source": "application"
+        },
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "thewholetruthfoods.com",
+        "websiteDomain": "thewholetruthfoods.com"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://thewholetruthfoods.com/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain is 2418 days old",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/thewholetruthfoods.com",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Older than 183 days",
+      "observed": {
+        "registeredAt": "2020-05-05T10:23:02Z",
+        "domainAgeDays": 2418
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Crustdata shows 335 employees with no collapse",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "headcount": 335
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "1,430,208 monthly visits",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": {
+        "monthlyVisits": 1430208
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "Last activity on 2026-11-30",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": {
+        "lastActivityDate": "2026-11-30"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No dormant-then-revived pattern. Headcount is 335 (2026-11), above 2",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "quote": "Headcount 335 at 2026-11; founded 2019",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2019,
+        "dormantMonths": 0,
+        "latestHeadcount": 335
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 3,000 employees vs 335 observed on Crustdata (9×)",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 9,
+        "claimed": 3000,
+        "observed": 335
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claimed founded 2019 vs 2019 on Crustdata (0 years apart)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "diffYears": 0,
+        "claimedYear": 2019,
+        "observedYear": 2019
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Claimed ₹3,00,00,00,000/month on 1,430,208 monthly visits is ₹2,098 per visit (cap ₹5,000)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": {
+        "inrPerVisit": 2098,
+        "monthlyVisits": 1430208,
+        "claimedVolumeInr": 3000000000
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "All 1 founder(s) found and currently at this company",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/in/shashank-mehta-977925a",
+          "quote": "Shashank Mehta: Co Founder and CEO at The Whole Truth Foods",
+          "source": "crustdata:/person/search"
+        }
+      ],
+      "expected": "Each founder found and currently at this company",
+      "observed": {
+        "founders": [
+          {
+            "name": "Shashank Mehta",
+            "found": true,
+            "currentCompany": "The Whole Truth Foods",
+            "currentlyAtCompany": true
+          }
+        ]
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Packaged food and clean-label snacks, consistent with the declared \"Packaged food (clean-label snacks)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "We're a clean-label food brand",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Protein Bars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Energy Bars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "RETURNS AND REFUNDS POLICY",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "TERMS OF SERVICE",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "our privacy policy (“Privacy Policy”)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "partnerships@thewholetruthfoods.com",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "listen@thewholetruthfoods.com",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Packaged food (clean-label snacks)\"",
+      "observed": {
+        "actualCategory": "Packaged food and clean-label snacks",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "We're a clean-label food brand",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Protein Bars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Energy Bars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "RETURNS AND REFUNDS POLICY",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "TERMS OF SERVICE",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "our privacy policy (“Privacy Policy”)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "partnerships@thewholetruthfoods.com",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "listen@thewholetruthfoods.com",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thewholetruthfoods.com/pages/our-policies",
+          "source": "website"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/pages/terms-of-service",
+          "source": "website"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/pages/privacy-policy",
+          "source": "website"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/pages/contact-us",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website lists contact details and an address",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "partnerships@thewholetruthfoods.com",
+          "source": "website"
+        },
+        {
+          "quote": "listen@thewholetruthfoods.com",
+          "source": "website"
+        },
+        {
+          "quote": "orders@thewholetruthfoods.com",
+          "source": "website"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/pages/contact-us",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 4,
+        "phones": 3,
+        "addresses": 3
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "We're a clean-label food brand",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Protein Bars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Energy Bars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "RETURNS AND REFUNDS POLICY",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "TERMS OF SERVICE",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "our privacy policy (“Privacy Policy”)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "partnerships@thewholetruthfoods.com",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "listen@thewholetruthfoods.com",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Packaged food and clean-label snacks",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Packaged food (clean-label snacks)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Packaged food and clean-label snacks (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/",
+          "quote": "We're a clean-label food brand",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Packaged food and clean-label snacks",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "3 regulator notice(s) about its products or claims",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://www.google.com/goto?url=CAEStgEBxCJF1_w3PYuChrHrjSno2XZrdtCOO6umKe_kjFQCPe1l-kY0273yo9LeMXNLc8Xqj1UeGsM0k0A-wOH76OHq3mqsxY3_RZzorn__OX7xP3ybcsZdkDATtGut9PmO9Vq7QYSAyNrVpzwpS6jwlmlyY2QrpHdviXYf9YRSNJoz9D-oyS4i86eyn_VCxkHFkSYWbu-H5q8nxrsmpjZQoFJzuqxgKjdH8p4y1u-H-ModY87PXoB2gg&gsessionid=ThicWPLqT09fne-iSjXv14xzd_ZaRHgLjHNj_2dAhp4ySnJETSc7Pg",
+          "quote": "FSSAI issues notice on date sugar claims to The Whole Truth on rival’s complaint",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESzgEBxCJF15YE3p-amSmlC3fi4dfSkojhVIyD94dYGNwck6_wCJ8OT-eX-YR6sztfeXs9b27kRFBDgRXLDLgoJsQ0J-q5WUpdQzrb3s7_iVVahi8UY4rdd7we70DUFz7TXin7tOgYkF4H7VrjSdgg75PhvSO0lKNn5iQezdbqyOcwf8RSVRCcjOzLsPOASBjATnRGocw-MPHEc5vja1nmcaldTKrJah84CevdQBD0_PPdTPGz-sOtsV02ATcWPSBoRCcZBx6byQHqGf4bIL-2Fw&gsessionid=ThicWPLqT09fne-iSjXv14xzd_ZaRHgLjHNj_2dAhp4ySnJETSc7Pg",
+          "quote": "The Whole Truth has agreed to change the ‐No added sugar‐ label on its products to ‐Sweetened with dates‐ following a complaint raised by a",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESnQEBxCJF1x-m1as_PK0BoW9wEgurwPd5H-qpdL9LbaVZAts9VAMrwmR0pemdFCEcLx-59KIYm5TioO_db0VYet5ct3qDf-vSHjcmWVi27GNElZvzD0zFvc13KHW1r4GnP076pRP0fx64vXyx-wJDFmhcTF1KIFO3T1U1W2es2PAMHluShspxKQ3Tka-hIkfym4IxDh7tav6RoP1rMKTS&gsessionid=ThicWPLqT09fne-iSjXv14xzd_ZaRHgLjHNj_2dAhp4ySnJETSc7Pg",
+          "quote": "FSSAI intensifies scrutiny on food brands like The Whole Truth, Marico, and MasterChow for misleading claims",
+          "source": "gemini:classifyNews"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 1,
+        "severe": 0,
+        "regulatory": 3
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "2 complaint post(s) found, normal background for a business with about 335 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.reddit.com/r/Fitness_India/comments/1r0q81n/the_whole_truth_foods_scamming_ppl_in_the_name_of/",
+          "quote": "The Whole Truth Foods scamming ppl in the name of ...",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.reddit.com/r/Fitness_India/comments/1fjt516/whole_truth_whey_protein_heavy_metal_analysis/",
+          "quote": "Whole truth whey protein heavy metal analysis",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 5,
+        "headcount": 335,
+        "scamComplaints": 2
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for The Whole Truth has been assigned a decision of REFER despite a trust score of 90. Key identity signals E1, E2, and E3 confirm a high-confidence match for the business and its domain, while signal A1 shows the website is live with valid SSL. However, signal C1 indicates a significant discrepancy where the business claimed 3,000 employees compared to the 335 observed on Crustdata. Additionally, signal R1 flagged three regulator notices regarding the company's products or claims. The business category was verified as low-risk packaged food under signal B6, and contact details were confirmed via signal B4.",
+  "decision": "REFER",
+  "createdAt": "2026-12-18T23:48:25.835Z",
+  "timingsMs": {
+    "news": 252,
+    "agent": 30010,
+    "rules": 0,
+    "total": 58660,
+    "intake": 0,
+    "company": 795,
+    "narrate": 9432,
+    "network": 509,
+    "signals": 2,
+    "website": 1305,
+    "classify": 18453,
+    "founders": 492,
+    "identify": 507,
+    "sanctions": 4
+  },
+  "trustScore": 90,
+  "application": {
+    "id": "case_e8d47a7d113243ff",
+    "brand": "The Whole Truth",
+    "hqCity": "Mumbai",
+    "website": "https://thewholetruthfoods.com",
+    "founders": [
+      {
+        "name": "Shashank Mehta"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Fitshit Health Solutions Private Limited",
+    "contactEmail": "test-onboarding@thewholetruthfoods.com",
+    "contactPhone": "+91-90000-00008",
+    "claimedEmployees": 3000,
+    "declaredCategory": "Packaged food (clean-label snacks)",
+    "claimedFoundedYear": 2019,
+    "claimedMonthlyVolumeInr": 3000000000
+  },
+  "creditsUsed": 3,
+  "investigation": [
+    {
+      "ms": 5609,
+      "flag": "R1",
+      "tool": "crustdata_web_search",
+      "found": "8 result(s): FSSAI issues notice on date sugar claims to The Whole .... May 12, 2026 — India's food regulator has issued a show-cause notice to Fitshit Health S...",
+      "index": 1,
+      "input": {
+        "query": "\"The Whole Truth Foods\" OR \"Fitshit Health Solutions\" regulator notice OR FSSAI OR ASCI OR FDA"
+      },
+      "evidence": [
+        {
+          "url": "https://www.google.com/goto?url=CAESuQEBxCJF16hrQihylqJi2oGobdE9CuDhQypvwXmNFvQEVpPFwnnBUl9k5yZfCeHOchaaC5p5LsClkJqYyBahHzpYkrvoRGUrY-WhtLD-C68xrJ1HN4eDrfYyo_nLIkmAqt_5puYP70dIdIxTi3fHcaeIv6ZOzMWmhOhitsZG8WDixM0T4L0xApegejSw73SDSclD3QBKFnpmo903jQuhyVk-YszRseO4P-S9tL6V4_6sseKV2ADsKtli9w",
+          "quote": "FSSAI issues notice on date sugar claims to The Whole .... May 12, 2026 — India's food regulator has issued a show-cause notice to Fitshit Health Solutions-owned The Whole Truth over labelling that it...",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://thewholetruthfoods.com/learn/truth-be-told/the-definitive-guide-to-smart-food-shopping?srsltid=AY6E960jOGOg3CIZYZH_FjVyLHF8phsU8vXTWYoyc4tVy71mmTl-vsR3",
+          "quote": "The Definitive Guide To Smart Food Shopping. Food Safety Connect app lets users report food issues, check FBOs, and get safety updates. © 2026 Fitshit Health Solutions. All rights reserved. Product .....",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAES6wEBxCJF1yWDYIA993zZ448T9dV_RfhYUlgqasAEp4NKdYyL738Psu9j-Sk2K0cxh-AGGvtpbvDGAZ3sKf6xMwpBNVuf4Yd6-zPxzE-aTn6ahUkh9dfsq4G7CUCBcEORZwjBbCsj6Or9FQWhERQqEIZgf0_YZYxLZO-BRnisRCDxG3BoUbJ2Cf1kmZTL6RNW0OaD_hfnzLZ_YBTbPr2FdupxALHK4VQl1ebS4gMJ3JbBfk3y9AwdtudtU0rBxWlNz-FLJ6JY0PkAJHfW0TmAXlpMEUZEcczvNlJmHfujgP0b8UFB3DDPJbqPf0Cj",
+          "quote": "Food monitor pings Whole Truth over 'no added sugar'. May 13, 2026 — India's food regulator has issued a show-cause notice to Fitshit Health Solutions-owned The Whole Truth over labelling that its cho...",
+          "source": "agent:crustdata_web_search"
+        }
+      ]
+    },
+    {
+      "ms": 5334,
+      "flag": "R1",
+      "tool": "crustdata_web_search",
+      "found": "8 result(s): The Whole Truth Foods FSSAI Rule Violation. Not The Whole Truth. They said the same about their chocolates. And violated FSSAI Rule 6(1)(a)(iii), w...",
+      "index": 2,
+      "input": {
+        "query": "\"The Whole Truth\" FSSAI notice OR ASCI notice OR FDA notice"
+      },
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/posts/itsprashantdesai_the-whole-truth-activity-7454491827581313024-UTZc",
+          "quote": "The Whole Truth Foods FSSAI Rule Violation. Not The Whole Truth. They said the same about their chocolates. And violated FSSAI Rule 6(1)(a)(iii), which forbids such claims if fruit powders ...Read mor...",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESsgEBxCJF1zmQzkQmnHrEpi8IOmyj_9SCGXI6smZUd5iI5BbsZnCUAN0FIdHk9I3ig-n36dLXdjeKOEo8ApXArLtPHA4eljooMGGXHx9mkDTpQV1DTHGPVQD493pk_r_9wXJ3HmHkksYwrZnBEGYb-k5Nbqu_pipgqaH8ycNgfxTS0WlSomrerjph3M6YYAPRiVdi6CFhUuh-8tLYuj6LQwe2_d7oddpScibhOAZvd-Uejxr4",
+          "quote": "The Whole Truth drops 'No Added Sugar' claim after FSSAI .... May 25, 2026 — Clean-label startup The Whole Truth will replace “no added sugar” labels with “sweetened with dates” after regulatory scrut...",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAEScwHEIkXXHho0W-vH0_8f4u4yJsysVwWceuKwPAc4M9omaUFUrfnpwl68RyVlY8nBviujVe6olvbFIXA8IzaD70HYJAraTjjZA-ACemNYZ7g524DH-KYnJhFnVpMohJLEyyvhFYq1VZZf5EEYJF0rX36Br2Q",
+          "quote": "Whole-Truth Or Half Truth?-Poster Boy Of .... FSSAI issues notice on date sugar claims to The Whole Truth on rival's complaint India's food regulator has issued a show-cause notice to ...Read more",
+          "source": "agent:crustdata_web_search"
+        }
+      ]
+    },
+    {
+      "ms": 6395,
+      "flag": "R1",
+      "tool": "crustdata_web_search",
+      "found": "timed out",
+      "index": 3,
+      "input": {
+        "query": "\"The Whole Truth\" \"3 regulator notices\" OR \"three notices\" OR \"three regulator notices\" OR \"third notice\""
+      },
+      "evidence": []
+    }
+  ],
+  "humanChecklist": [
+    "C1: confirm employee claim (Claimed 3,000 employees vs 335 observed on Crustdata (9×))",
+    "R1: confirm adverse media (3 regulator notice(s) about its products or claims)"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 3,
+    "firecrawl": 0
+  }
+}

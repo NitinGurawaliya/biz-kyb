@@ -1,0 +1,687 @@
+{
+  "id": "case_8314692857974614",
+  "links": [],
+  "entity": {
+    "name": "Dormant Paperworks Example Pvt Ltd",
+    "found": true,
+    "domain": "dormant-example-old.example",
+    "evidence": [
+      {
+        "quote": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+        "source": "scenario"
+      },
+      {
+        "quote": "Matched \"Dormant Paperworks Example Pvt Ltd\" by legal name",
+        "source": "scenario:company"
+      }
+    ],
+    "companyId": "sim-dormant-13",
+    "matchedBy": "name",
+    "confidence": "medium",
+    "nameCompanyId": "sim-dormant-13"
+  },
+  "reasons": [
+    "C2",
+    "A2",
+    "A3",
+    "A6",
+    "C1",
+    "B4"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found Dormant Paperworks Example Pvt Ltd (dormant-example-old.example) with medium confidence, matched by name",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+          "source": "scenario"
+        },
+        {
+          "quote": "Matched \"Dormant Paperworks Example Pvt Ltd\" by legal name",
+          "source": "scenario:company"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "Dormant Paperworks Example Pvt Ltd",
+        "domain": "dormant-example-old.example",
+        "companyId": "sim-dormant-13",
+        "confidence": "medium"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Domain papyra-studio.example did not resolve to a company, so name and domain cannot be compared",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "quote": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+          "source": "scenario"
+        },
+        {
+          "quote": "Matched \"Dormant Paperworks Example Pvt Ltd\" by legal name",
+          "source": "scenario:company"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain papyra-studio.example matches website papyra-studio.example",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: onboarding@papyra-studio.example",
+          "source": "application"
+        },
+        {
+          "url": "https://papyra-studio.example",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "papyra-studio.example",
+        "websiteDomain": "papyra-studio.example"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://papyra-studio.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://papyra-studio.example/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain registered only 40 days ago (under 90)",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/papyra-studio.example",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Older than 183 days",
+      "observed": {
+        "registeredAt": "2026-11-09T00:00:00Z",
+        "domainAgeDays": 40
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Headcount fell 50% (2 on 2025-12-01 to 1) within 6 months",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "dropPct": 50,
+        "baseline": 2,
+        "headcount": 1,
+        "baselineDate": "2025-12-01"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "No web traffic data for this domain",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "No dated activity data (jobs, news or posts) available",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "Possible revived dormant company: headcount ≤2 for 48 months, domain only 40 days old; no clear category change",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "quote": "Headcount ≤2 from 2022-01 to 2025-12 (48 months)",
+          "source": "crustdata:/company/enrich"
+        },
+        {
+          "quote": "Domain papyra-studio.example registered 2026-11-09 (40 days old)",
+          "source": "rdap"
+        },
+        {
+          "quote": "Crustdata description: \"Handmade stationery, notebooks and paper crafts studio in Pune.\"",
+          "source": "crustdata:/company/enrich"
+        },
+        {
+          "url": "https://papyra-studio.example/",
+          "quote": "Website says: \"Papyra Studio: premium planners, journals and gift sets for modern creators. Order custom notebooks today.\"",
+          "source": "website"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2017,
+        "domainAgeDays": 40,
+        "dormantMonths": 48,
+        "categoryChange": false,
+        "storySimilarity": 0.29
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 10 employees vs 1 observed on Crustdata (10×)",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 10,
+        "claimed": 10,
+        "observed": 1
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claims founded in 2017 but the domain was registered only 40 days ago",
+      "status": "FAIL",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/papyra-studio.example",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "claimedYear": 2017,
+        "domainAgeDays": 40
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Applicant did not claim a monthly volume",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "No founders listed or person search unavailable",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Each founder found and currently at this company",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Stationery and paper crafts, consistent with the declared \"Stationery (notebooks, planners, paper crafts)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Papyra Studio: premium planners, journals and gift sets for modern creators. Order custom ",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://papyra-studio.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Stationery (notebooks, planners, paper crafts)\"",
+      "observed": {
+        "actualCategory": "Stationery and paper crafts",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Papyra Studio: premium planners, journals and gift sets for modern creators. Order custom ",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://papyra-studio.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://papyra-studio.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website is missing email or phone and postal address",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://papyra-studio.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 0,
+        "phones": 0,
+        "addresses": 0
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Papyra Studio: premium planners, journals and gift sets for modern creators. Order custom ",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://papyra-studio.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Stationery and paper crafts",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Stationery (notebooks, planners, paper crafts)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Stationery and paper crafts (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://papyra-studio.example/",
+          "quote": "Papyra Studio: premium planners, journals and gift sets for modern creators. Order custom ",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Stationery and paper crafts",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No adverse coverage found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: Papyra Studio fraud scam",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 0,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "No repeated scam complaints found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: Papyra Studio scam complaints reddit",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 0,
+        "scamComplaints": 0
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for Papyra Studio has been referred for further review due to several inconsistencies in its operational history. Key concerns include a possible revived dormant company status (A6) and a significant discrepancy between the claimed founding year of 2017 and a domain registered only 40 days ago (C2, A2). Additionally, the business reported 10 employees while only one was observed (C1), and the headcount has recently dropped by 50% (A3). The website also lacks essential contact information such as an email, phone number, or postal address (B4). Despite these issues, the site is live with valid SSL (A1) and the business category is considered low risk (B6).",
+  "decision": "REFER",
+  "createdAt": "2026-12-18T23:50:11.505Z",
+  "timingsMs": {
+    "news": 0,
+    "agent": 30007,
+    "rules": 0,
+    "total": 30998,
+    "intake": 0,
+    "company": 0,
+    "narrate": 486,
+    "network": 502,
+    "signals": 1,
+    "website": 0,
+    "classify": 0,
+    "founders": 0,
+    "identify": 0,
+    "sanctions": 0
+  },
+  "trustScore": 60,
+  "application": {
+    "id": "case_8314692857974614",
+    "brand": "Papyra Studio",
+    "hqCity": "Pune",
+    "website": "https://papyra-studio.example",
+    "founders": [],
+    "hqCountry": "India",
+    "legalName": "Dormant Paperworks Example Pvt Ltd",
+    "contactEmail": "onboarding@papyra-studio.example",
+    "contactPhone": "+91-90000-00013",
+    "claimedEmployees": 10,
+    "declaredCategory": "Stationery (notebooks, planners, paper crafts)",
+    "claimedFoundedYear": 2017,
+    "claimedMonthlyVolumeInr": null
+  },
+  "creditsUsed": 1,
+  "investigation": [
+    {
+      "ms": 2196,
+      "flag": "A5",
+      "tool": "crustdata_web_search",
+      "found": "5 result(s): Papyra Studio | Venetian Plaster · Microcement. Papyra Studio | Venetian Plaster · Microcement · @papyra_studio. 848 followers. 8 following. Interi...",
+      "index": 1,
+      "input": {
+        "query": "\"Dormant Paperworks Example Pvt Ltd\" OR \"Papyra Studio\""
+      },
+      "evidence": [
+        {
+          "url": "https://www.google.com/goto?url=CAESZgHEIkXXobyOAAxJU-zedf0X4hKoLAtHTY3jgxO5vTfyanZT4cRvP0faEUTs0S2joRfYKkiM_rthqNlLo2s9mTVGRWxtuSlSu4vXlReE-qEkZKDNk8eXF0R3Siz_5l1QXoLUBQCLFA",
+          "quote": "Papyra Studio | Venetian Plaster · Microcement. Papyra Studio | Venetian Plaster · Microcement · @papyra_studio. 848 followers. 8 following. Interior Design Studio. Venetian Plaster ...Read more",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://www.etsy.com/nz/shop/PapyraStudio",
+          "quote": "PapyraStudio - Etsy New Zealand. Hi, I'm Serdar. Papyra Studio makes tools for keeping life in order. Digital for now, paper eventually — the name comes from paper, after all.",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESbwHEIkXX3zCbqvE5AswBYh_p0KK8Z2T7lNXtI-C9ZOeJidUUeD-mFKuqL9edsq9J8sSGyEbMt1gHlx75JxOhJCT2F7QNU3OfAlDCSUIVuQPLlK3QeTugxaFw8s9zck-ghotN1_5dv1UC-6U8utWl7Q",
+          "quote": "Why do some rooms just feel ridiculously high-end? .... Video by Papyra Studio | Venetian Plaster · Microcement on December 09, 2026. May. Every surface has a story. Every detail makes a difference. ✨...",
+          "source": "agent:crustdata_web_search"
+        }
+      ]
+    },
+    {
+      "ms": 2195,
+      "flag": "E2",
+      "tool": "crustdata_web_search",
+      "found": "7 result(s): Our Web Design Service - Papaya Studio. We create websites that are designed to progress your organisation and the world around us. To keep it simp...",
+      "index": 2,
+      "input": {
+        "query": "\"papyra-studio.example\""
+      },
+      "evidence": [
+        {
+          "url": "https://papayastudio.co.uk/services/",
+          "quote": "Our Web Design Service - Papaya Studio. We create websites that are designed to progress your organisation and the world around us. To keep it simple, our web design services include everything you .....",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESkAEBxCJF1wyPwAZ-z3ZExQ4c8ZitZbddHqihtxH6kdh_h1udt6dBgDy6rMsc0CVj3E_IgfuToBfpSSUL_06prLzt_qX5hJDVRDdtn-W7R3pcRdmllDJgz3yy7fm36f8irwtYFhjSx85ojFJunD_I5nHUSPErBebFP_SK5lqbqCOFxE8QgI7Dx5-MT6fEQucj9PY",
+          "quote": "About PAPAYA Studio | Documentation. Nov 13, 2026 — Related pages. Installing PAPAYA StudioUsing the Studio · Examples, Welcome, What's New and AboutUsing the Studio · \"PAPAYA Studio closed itself ......",
+          "source": "agent:crustdata_web_search"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESVQHEIkXXawZtae7waxK9-XBDC02oQk7RKd5Vqw0j1A97DqakK2FMNB2ez_zYN5s03TB17hwfrzJot4YHC05eqyBXeUz-16ECaJIb2Tfm9hvlOFMBjPk",
+          "quote": "Papyrus Studio, Animation, VFX and AI production in Bangkok. Papyrus Studio is a creative production studio in Bangkok for animation, VFX, AI and hybrid production, making cinematic work and original ...",
+          "source": "agent:crustdata_web_search"
+        }
+      ]
+    },
+    {
+      "ms": 7525,
+      "flag": "C5",
+      "tool": "crustdata_web_search",
+      "found": "1 result(s): Papyra Studio | Venetian Plaster · Microcement. Papyra Studio | Venetian Plaster · Microcement · @papyra_studio. 848 followers. 8 following. Interi...",
+      "index": 3,
+      "input": {
+        "query": "\"Papyra Studio\" founder OR CEO"
+      },
+      "evidence": [
+        {
+          "url": "https://www.instagram.com/papyra_studio/",
+          "quote": "Papyra Studio | Venetian Plaster · Microcement. Papyra Studio | Venetian Plaster · Microcement · @papyra_studio. 848 followers. 8 following. Interior Design Studio. Venetian Plaster ...Read more",
+          "source": "agent:crustdata_web_search"
+        }
+      ]
+    }
+  ],
+  "humanChecklist": [
+    "C2: investigate founding year claim (Claims founded in 2017 but the domain was registered only 40 days ago)",
+    "A2: confirm domain age (Domain registered only 40 days ago (under 90))",
+    "A3: confirm headcount trend (Headcount fell 50% (2 on 2025-12-01 to 1) within 6 months)",
+    "A6: confirm dormant company takeover (Possible revived dormant company: headcount ≤2 for 48 months, domain only 40 days old; no clear category change)",
+    "C1: confirm employee claim (Claimed 10 employees vs 1 observed on Crustdata (10×))",
+    "B4: confirm contact details (Website is missing email or phone and postal address)"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 1,
+    "firecrawl": 0
+  }
+}

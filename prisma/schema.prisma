@@ -1,0 +1,139 @@
+// TrustGate schema (owner: orchestrator). DESIGN 6, 10b, 11.
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  directUrl  = env("DIRECT_URL")
+  extensions = [pg_trgm]
+}
+
+model ApiCache {
+  key         String   @id // provider:endpoint:hash
+  provider    String // crustdata | firecrawl | gemini | rdap
+  endpoint    String
+  params      Json
+  response    Json
+  status      Int
+  creditsUsed Float    @default(0)
+  fetchedAt   DateTime @default(now())
+  expiresAt   DateTime
+
+  @@index([provider, expiresAt])
+}
+
+model Application {
+  id                String        @id @default(cuid())
+  createdAt         DateTime      @default(now())
+  legalName         String
+  brand             String?
+  website           String
+  domain            String
+  contactEmail      String
+  contactPhone      String?
+  declaredCategory  String
+  claimedEmployees  Int?
+  claimedFounded    Int?
+  claimedVolumeInr  Float?
+  hqCity            String?
+  hqCountry         String?
+  address           String?
+  founders          Json // Founder[]
+  websiteText       String? // for pg_trgm text similarity (N3)
+  decision          String? // latest decision: APPROVE | REFER | REJECT
+  status            String        @default("PENDING") // PENDING | DONE | REVIEWED
+  fingerprints      Fingerprint[]
+  caseFiles         CaseFile[]
+  reviews           Review[]
+  snapshots         Snapshot[]
+  alerts            Alert[]
+
+  @@index([domain])
+  @@index([decision])
+}
+
+model Fingerprint {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  type          String // FingerprintType
+  value         String
+  createdAt     DateTime    @default(now())
+
+  @@index([type, value])
+  @@index([applicationId])
+}
+
+model CaseFile {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  createdAt     DateTime    @default(now())
+  decision      String
+  trustScore    Int
+  summary       String
+  signals       Json // Signal[]
+  entity        Json // EntityMatch
+  humanChecklist Json // string[]
+  investigation Json? // AgentStep[]
+  links         Json? // NetworkLink[]
+  creditsUsed   Float       @default(0)
+  timingsMs     Json
+  full          Json // whole CaseFile, for replay/export
+
+  @@index([applicationId, createdAt])
+  @@index([decision])
+}
+
+model Review {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  caseFileId    String?
+  reviewer      String      @default("reviewer")
+  action        String // APPROVE | REJECT | REFER (override)
+  note          String
+  createdAt     DateTime    @default(now())
+
+  @@index([applicationId])
+}
+
+model Snapshot {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  createdAt     DateTime    @default(now())
+  data          Json // headcount, website status/category, founders, news ids, sanctions
+
+  @@index([applicationId, createdAt])
+}
+
+model Alert {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  signalId      String // M1..M6
+  message       String
+  evidence      Json
+  createdAt     DateTime    @default(now())
+  acknowledged  Boolean     @default(false)
+
+  @@index([applicationId, createdAt])
+}
+
+model Sanction {
+  id       String  @id @default(cuid())
+  list     String // OFAC_SDN | UN
+  sourceId String?
+  name     String
+  type     String? // individual | entity | vessel ...
+  country  String?
+  program  String?
+
+  @@index([list])
+}
+
+// Trigram GIN indexes on Sanction.name and Application.websiteText are created in the migration SQL.

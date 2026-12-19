@@ -1,0 +1,60 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/search",
+    "body": {
+      "query": "site:reddit.com \"Mamaearth\" scam OR fraud OR refund",
+      "limit": 5
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 2282,
+    "creditsUsed": null,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    }
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "web": [
+        {
+          "url": "https://www.reddit.com/r/sharktankindia/comments/10f08g3/why_ghazal_mamaearth_is_a_scam_breaking_down/",
+          "title": "Why Ghazal & Mamaearth is a scam 💩(breaking down ...",
+          "description": "Another thing to note is that Mamaearth has hidden the back of their bottle's image from all websites including amazon so nobody can read the ...",
+          "position": 1
+        },
+        {
+          "url": "https://www.reddit.com/r/IndianSkincareAddicts/comments/12yjdwp/mama_earth_is_such_a_shady_brand_still_people_are/",
+          "title": "Mama earth is such a shady brand still people are buying ...",
+          "description": "Aggressive marketing tactics. Every 'influencer' pushed, still pushes Mamaearth products down our throats every single day. Even those who aren' ...",
+          "position": 2
+        },
+        {
+          "url": "https://www.reddit.com/r/PataHaiAajKyaHua/comments/1x9s1dy/mamaearth_is_scam/",
+          "title": "Mamaearth is SCAM : r/PataHaiAajKyaHua",
+          "description": "Pata hai aaj kya hua\n\nI bought sunscreen for the first time. Didn't knew about much options so picked this mamaearth sunscreen of Rs. 205.\n\nThese f*kers ...",
+          "position": 3
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESlgEBxCJF16ot4ZoKO48tuyecpHYsVIWtFoGseViVO5Ctefqkgx7yM7t2pyo1Sp5VApkXRI5dlC-SJ6UdE7X7Lpk7bP54qWQ2F33WZjzcfVpKVdYIkZ8FfkdUdYt8c2r86J5JTEeRBeSLQbDNmXgb6JwNOTOlebBW1oI6nDDa4zf9otvA9ZR_PVCGcNKFej2i52WuFGKhXLg&gsessionid=euNEbUu3w2wnEgLerg8L0bCKVQ3JywmZFwHswUUNsti1Jjv2wyDMeg",
+          "title": "Why does Mamaearth suck? : r/IndianSkincareAddicts",
+          "description": "Genuinely curious as I'm constantly seeing strong dislike for this brand on this sub. Never used any of their products but trying to understand ...",
+          "position": 4
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESoQEBxCJF1wUewRQn55jZJiT7uoOXcSa8Yl2JtJn_VAu1m-k8pNhCNgbMbl0o6UFUD8iQhtdGaadRND0RnK6YwJS_YPp3DWiNlEPCMoqyrq_skJKmih3LHrQJdS_qFrVg90ruE4-c7ExHkgdBqjScb11njXVnNeQjpP_Rqp8fR38hRk7_HBZrOYs7ehm1Yqp0cZmZ1LF9OGPVEZRDdBT0d9oQow&gsessionid=euNEbUu3w2wnEgLerg8L0bCKVQ3JywmZFwHswUUNsti1Jjv2wyDMeg",
+          "title": "Is mamaearth really a shitty brand? : r/IndianSkincareAddicts",
+          "description": "Mamaearth is India's open scam. All of their products are of no quality. Bad products and bad service. India should have some regulations in the ...",
+          "position": 5
+        }
+      ]
+    },
+    "id": "01a28b51-37e7-74aa-ab72-bdfc6700f68d",
+    "creditsUsed": 2,
+    "lane": "instant",
+    "maxCredits": null,
+    "maxCreditsReached": false
+  }
+}

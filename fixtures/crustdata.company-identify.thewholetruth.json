@@ -1,0 +1,61 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/company/identify",
+    "body": {
+      "domains": [
+        "thewholetruthfoods.com"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 822,
+    "creditsUsed": "0.2",
+    "headers": {
+      "x-credits-used": "0.2",
+      "x-ratelimit-limit": "5",
+      "x-ratelimit-remaining": "2",
+      "x-ratelimit-reset": "32",
+      "content-type": "application/json"
+    }
+  },
+  "response": [
+    {
+      "matched_on": "thewholetruthfoods.com",
+      "match_type": "domain",
+      "matches": [
+        {
+          "confidence_score": 1,
+          "company_data": {
+            "crustdata_company_id": 622950,
+            "basic_info": {
+              "name": "The Whole Truth Foods",
+              "crustdata_company_id": 622950,
+              "primary_domain": "thewholetruthfoods.com",
+              "all_domains": [
+                "thewholetruthfoods.com"
+              ],
+              "website": "https://thewholetruthfoods.com",
+              "professional_network_url": "https://www.linkedin.com/company/thewholetruth",
+              "professional_network_id": "30873992",
+              "profile_name": "The Whole Truth Foods",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/208fe00490d48d822a7b82fd77759159cdba2f401761e7a4a8c99403acea8ccc.jpg",
+              "description": "Good food is made of good ingredients. This is the simple philosophy with which we make our products. We believe simple, homely ingredients, minimally processed, are the secret to nutritious, tasty food. So we take premium dry fruits like cashews, almonds and dates, mix them with pure cocoa for taste, and add raw, unadulterated whey for that extra boost of protein - to make these bars. These 5-6 ingredients are, literally, the only things that go into these bars. Anything else, is a strict no.no added sugarno sugar alcoholsno artificial sweetenersno preservativesno added colorno added flavorno gluten. no soy.no false claimsno half truthsno * marksJust simple, nutritionally balanced, wholesome food - that tastes yum. and nothing else.",
+              "company_type": "Privately Held",
+              "year_founded": 2019,
+              "employee_count_range": "51-200",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Food & Beverages"
+              ]
+            },
+            "social_profiles": null
+          }
+        }
+      ]
+    }
+  ]
+}

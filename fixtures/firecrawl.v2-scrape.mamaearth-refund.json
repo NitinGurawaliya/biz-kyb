@@ -1,0 +1,27 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://mamaearth.in/policies/refund-policy",
+      "formats": [
+        "markdown"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "note": "crafted for T06 tests"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "markdown": "# Refund policy\n\nYou may return unused products within 15 days of delivery. Refunds are processed to the original payment method within 7 business days of receiving the returned item.\n",
+      "metadata": {
+        "statusCode": 200,
+        "url": "https://mamaearth.in/policies/refund-policy",
+        "sourceURL": "https://mamaearth.in/policies/refund-policy"
+      }
+    }
+  }
+}

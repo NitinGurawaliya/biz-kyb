@@ -1,0 +1,816 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/company/identify",
+    "body": {
+      "names": [
+        "Honasa Consumer Limited"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 1274,
+    "creditsUsed": "0.2",
+    "headers": {
+      "x-credits-used": "0.2",
+      "x-ratelimit-limit": "5",
+      "x-ratelimit-remaining": "3",
+      "x-ratelimit-reset": "46",
+      "content-type": "application/json"
+    }
+  },
+  "response": [
+    {
+      "matched_on": "Honasa Consumer Limited",
+      "match_type": "name",
+      "matches": [
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1132667,
+            "basic_info": {
+              "name": "Honasa Consumer Ltd.",
+              "crustdata_company_id": 1132667,
+              "primary_domain": "honasa.in",
+              "all_domains": [
+                "honasa.in"
+              ],
+              "website": "https://honasa.in/",
+              "professional_network_url": "https://www.linkedin.com/company/honasa-consumer-ltd",
+              "professional_network_id": "13242942",
+              "profile_name": "Honasa Consumer Ltd.",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/4f84505dff3098977b63f896bb1aa72f175dbdb24d55598b1be3c35fb732c6b9.jpg",
+              "description": "Honasa Consumer Limited (HCL), is a house of brands with a digital-first approach toward consumer brands creating the FMCG conglomerate of the future.  A company built on the values of Honesty, Natural ingredients, and Safe care, HCL caters to the needs of millennial consumers through innovative products, evolved propositions, direct-to-consumer marketing, and e-commerce fulfillment. Currently catering to over 500 cities in India. HCPL is building an ecosystem that helps benefit the consumers and community at large. HCL has built a portfolio of digital-first consumer brands like Mamaearth, The Derma Co., Aqualogica, Dr Sheth’s, Bblunt, Staze Beauty, and Lumineve. Backed by Sequoia Capital India, Sofina SA, Fireside Ventures, and Stellaris Venture Partners, HCL is set to become a billion-dollar FMCG conglomerate in the next 5 years — spread across the globe but connected through a digital center of excellence.",
+              "company_type": "Privately Held",
+              "year_founded": 2016,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "NSE"
+              ],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1035739,
+            "basic_info": {
+              "name": "Masan Consumer Holdings",
+              "crustdata_company_id": 1035739,
+              "primary_domain": "masanconsumer.com",
+              "all_domains": [
+                "masanconsumer.com"
+              ],
+              "website": "https://careers.masanconsumer.com/",
+              "professional_network_url": "https://www.linkedin.com/company/masan-consumer-holdings",
+              "professional_network_id": "2756725",
+              "profile_name": "Masan Consumer Holdings",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/bb1e793efeabb9fc42f9cdb88791eae17efe979b8782ad8b0875c6896415c560.jpg",
+              "description": "Masan Consumer Holdings was established to be the Group’s primary platform to further invest in branded food and beverage opportunities and related sectors. Its core holdings include Masan Consumer and Masan Brewery.Masan Consumer is a leading FMCG company in Vietnam, dedicated to fulfilling diverse needs and elevating the nation's global presence. Every day, we strive to be Vietnam’s pride by uplifting the material and spiritual lives of Vietnamese consumers. Guided by \"Doing well by doing good,\" we prioritize sustainable growth with social responsibility and cultivate innovation. Our commitment extends to creating an environment where our people are the heartbeat of every initiative. Success, to us, transcends business results; it’s about witnessing the development of our people and tangible changes in the daily lives of the Vietnamese people we serve.",
+              "company_type": "Public Company",
+              "year_founded": 1996,
+              "employee_count_range": "5001-10000",
+              "markets": [
+                "HOSE"
+              ],
+              "industries": [
+                "Food and Beverage Services",
+                "Accommodation and Food Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1716,
+            "basic_info": {
+              "name": "Godrej Consumer Products Limited",
+              "crustdata_company_id": 1716,
+              "primary_domain": "godrejcp.com",
+              "all_domains": [
+                "godrejafrica.com",
+                "godrejcp.com",
+                "godrejindustries.com",
+                "godrejlatam.com"
+              ],
+              "website": "http://www.godrejcp.com",
+              "professional_network_url": "https://www.linkedin.com/company/godrej-consumer-products-ltd",
+              "professional_network_id": "44453",
+              "profile_name": "Godrej Consumer Products Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/b2499c41a4e59112ee54856423f38aef97ee23cf0c55bf72ca1dc3f18e63a485.jpg",
+              "description": "At Godrej Consumer Products, part of the Godrej Industries Group, we craft the goodness of health and beauty for consumers in emerging markets. We serve over 1.4 billion consumers across more than 85 countries and are a leading emerging markets FMCG company. With revenues of USD ~1.6 billion and a market capitalisation of USD 11 billion as of 31 March 2026, we continue to strengthen our leadership across home, personal, and hair care.We drive category development by expanding access and addressing real consumer needs with greater relevance and reach. People and Planet are at the heart of how we operate, shaping our decisions, partnerships, and everyday actions. In 2025, we were ranked number one globally in the Personal Products category on the Dow Jones Best-in-Class Sustainability Indices, recognising our integrated and long-term approach to creating shared value.",
+              "company_type": "Public Company",
+              "year_founded": 2001,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 516,
+            "basic_info": {
+              "name": "Bajaj Consumer Care",
+              "crustdata_company_id": 516,
+              "primary_domain": "bajajconsumercare.com",
+              "all_domains": [
+                "bajajconsumercare.com"
+              ],
+              "website": "https://bajajconsumercare.com/",
+              "professional_network_url": "https://www.linkedin.com/company/bajaj-consumer-care",
+              "professional_network_id": "35588068",
+              "profile_name": "Bajaj Consumer Care",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/67c8e3548d87e06e226ad9b76e7c428686c549833731d32551191143c9f2c58e.jpg",
+              "description": "Bajaj Consumer Care Ltd. is the second largest company in the Shishir Bajaj Group of companies. The history of Bajaj Consumer Care dates back to 1953 when Mr. Kamalnayan Bajaj established Bajaj Sevashram to market and sell hair oils and other beauty products.Today, the company is one of the leading players in the Hair oil category with brands like Bajaj Almond Drops Hair Oil, 100% pure Coconut Oil, Bajaj Brahmi Amla Hair Oil, Bajaj Amla Hair oil. Our flagship Brand, Bajaj Almond Drops Hair oil is the No. 1* hair oil in Indian market with Premium positioning & high brand recall. In addition to Hair Oils, the company also diversifies in products across Hair care, Skin care, Personal care & Ethnic range segments with successful brands like Bajaj Almond Drops Hair Serum, Bajaj Gulab Jal & the entire portfolio of Bajaj No Marks range of products featuring in the list.",
+              "company_type": "Public Company",
+              "year_founded": 1940,
+              "employee_count_range": "501-1000",
+              "markets": [
+                "BSE"
+              ],
+              "industries": [
+                "Consumer Goods"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 53679,
+            "basic_info": {
+              "name": "Tata Consumer Products",
+              "crustdata_company_id": 53679,
+              "primary_domain": "tataconsumer.com",
+              "all_domains": [
+                "tataconsumer.com"
+              ],
+              "website": "http://www.tataconsumer.com",
+              "professional_network_url": "https://www.linkedin.com/company/tata-consumer-products",
+              "professional_network_id": "31239958",
+              "profile_name": "Tata Consumer Products",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/572a9bf90fc13c0b9ac7ec880855e6004244c083c5fad421f129f5faea2e7887.jpg",
+              "description": "Tata Consumer Products is an integrated Food & Beverage company. We are amongst the Top 10 Food & Beverage companies in India with a vision to become a multi-category FMCG major. Tata Consumer Products was formed when the consumer products business of Tata Chemicals Ltd. merged with Tata Global Beverages Ltd. in February 2020. As Tata Consumer Products, we stand ‘For Better’ – a reflection of our commitment to improvement by pushing boundaries and aiming for better every day for all our stakeholders. The Beverages product portfolio spans tea, coffee, water and ready-to-drink beverages. The Foods product portfolio spans, salt, pulses, spices, ready-to-cook mixes, ready-to-eat, breakfast cereals, snacks and mini-meals. Sustainability is integral to our business. As an industry leader, we are focussed on building a future-ready business that meaningfully touches the lives of people. We intend to be the consumer’s first choice in sustainable foods and beverages.Join us on our journey by following us here on LinkedIn, Twitter (@TataConsumer), Facebook (@TataConsumerProducts), Instagram (@tataconsumerproducts), and visiting our website: www.tataconsumer.com",
+              "company_type": "Public Company",
+              "year_founded": 2020,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "BSE"
+              ],
+              "industries": [
+                "Food and Beverage Services",
+                "Accommodation and Food Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 683319,
+            "basic_info": {
+              "name": "Reynolds Consumer Products",
+              "crustdata_company_id": 683319,
+              "primary_domain": "reynoldsconsumerproducts.com",
+              "all_domains": [
+                "fresh-lock.com",
+                "reynoldsconsumerproducts.com"
+              ],
+              "website": "http://www.ReynoldsConsumerProducts.com",
+              "professional_network_url": "https://www.linkedin.com/company/reynolds-consumer-products-inc",
+              "professional_network_id": "521948",
+              "profile_name": "Reynolds Consumer Products",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/011baf852dbc319dd9b15d167823adc5129f2da7e278afa7e2f9ca2e265ed969.jpg",
+              "description": "Reynolds Consumer Products, headquartered in Lake Forest, Illinois, provides quality household essentials and world-class brands. Our namesake Reynolds® products include the iconic Reynolds Wrap® aluminum foil, Reynolds Kitchens® parchment paper, plastic wrap, oven bags, and slow cooker liners. The Hefty® brand is known for strong, dependable waste bags, slider bags, plates, and cups. Our products are available in the U.S. and internationally, including the Alcan® and Diamond® brands, which are leaders in their markets.  For more information on our company and brands, go to http://www.ReynoldsConsumerProducts.com, http://www.Hefty.com, and http://www.ReynoldsKitchens.com.",
+              "company_type": "Public Company",
+              "year_founded": 2011,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "NASDAQ"
+              ],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 854463,
+            "basic_info": {
+              "name": "KIK Consumer Products",
+              "crustdata_company_id": 854463,
+              "primary_domain": "kikcorp.com",
+              "all_domains": [
+                "kikcorp.com"
+              ],
+              "website": "http://www.kikcorp.com",
+              "professional_network_url": "https://www.linkedin.com/company/kik-consumer-products",
+              "professional_network_id": "28734",
+              "profile_name": "KIK Consumer Products",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/ed04ce10fbe434bd15171d81e6350d20ecf6bf8b3d87f1edf5ef33dc70c9777a.jpg",
+              "description": "We create the products and brands that people trust to clean, sanitize, and protect their homes and pools. We are one of North America’s largest independent consumer product manufacturers with 16 North American manufacturing facilities. We also operate globally in Canada, Europe, South Africa, and Australia. We are known for our portfolio of notable brands including Spic and Span® and Comet® cleaning products, Clorox® Pool&SpaTM (under license), BioGuard®, and Natural Chemistry® pool chemicals. We are also the #1 producer in North America of store-brand bleach and a leading private-label provider of laundry detergent and additives, dishwashing products, general-purpose cleaning, and other home care products.Our global team of over 2,300 employees drives our capabilities in product development, product formulation, strategic sourcing, manufacturing, packaging design, brand marketing, project management, quality assurance, compliance, distribution, and logistics.Our organization is constantly evolving and is driven by a set of “One KIK” values – a dedication to following through on commitments in a customer-focused, profit-motivated way; while never compromising on safety, ethics, or integrity.We are known by our portfolio of over 40 brands including Spic and Span® and Comet® cleaning products, Clorox® Pool&SpaTM (under license), BioGuard®, and Natural Chemistry® pool chemicals. We are also the #1 producer in North America for store-brand (private label) bleach and a leading private label provider of general purpose cleaning, laundry detergent and additives, dishwashing and other home care products. Our global team of over 2,500 employees drive our capabilities in product development, product formulation, strategic sourcing, manufacturing, packaging design, brand & product marketing, sales, project management, quality assurance, compliance, distribution and logistics.",
+              "company_type": "Privately Held",
+              "year_founded": 1993,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 887,
+            "basic_info": {
+              "name": "Crompton Greaves Consumer Electricals Limited",
+              "crustdata_company_id": 887,
+              "primary_domain": "crompton.co.in",
+              "all_domains": [
+                "crompton.co.in"
+              ],
+              "website": "http://www.crompton.co.in",
+              "professional_network_url": "https://www.linkedin.com/company/cromptongreavesconsumerelectricalslimited",
+              "professional_network_id": "13327705",
+              "profile_name": "Crompton Greaves Consumer Electricals Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/24e3d1f1444ff5e43fa1fcd33f7d53c90d2e723714566993660cd1961871d010.jpg",
+              "description": "Crompton Greaves Consumer Electricals Ltd. manufactures & markets a wide spectrum of consumer products ranging from Fans, LED Lighting, Water Heaters, Coolers, Irons, Kitchen Appliances & Pumps.",
+              "company_type": "Public Company",
+              "year_founded": 2016,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 2202591,
+            "basic_info": {
+              "name": "Coop - Consumer Cooperative",
+              "crustdata_company_id": 2202591,
+              "primary_domain": "portalcoop.com.br",
+              "all_domains": [
+                "portalcoop.com.br"
+              ],
+              "website": "http://www.portalcoop.com.br",
+              "professional_network_url": "https://www.linkedin.com/company/portalcoop",
+              "professional_network_id": "228527",
+              "profile_name": "Coop - Consumer Cooperative",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/d1c838621185b7d9dede8ae8d241538f58b6b989e1f21f9f3cfb4adef5aecc32.jpg",
+              "description": "Coop - Consumer Cooperative is the largest consumer cooperative in Latin America with more than 1,500,000 cooperated. It has 28 distribution units and operates in the cities of Santo André, São Bernardo, São Caetano. Mauá, Diadema, Ribeirão Pires, São José dos Campos, Sorocaba, Tatuí, Piracicaba and São Vicente.",
+              "company_type": "Nonprofit",
+              "year_founded": 1954,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Non-profit Organizations",
+                "Consumer Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1149505,
+            "basic_info": {
+              "name": "Post Consumer Brands",
+              "crustdata_company_id": 1149505,
+              "primary_domain": "postconsumerbrands.com",
+              "all_domains": [
+                "postconsumerbrands.com",
+                "postholdings.com"
+              ],
+              "website": "https://www.postconsumerbrands.com/",
+              "professional_network_url": "https://www.linkedin.com/company/postconsumerbrands",
+              "professional_network_id": "25604",
+              "profile_name": "Post Consumer Brands",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0959a7d27e00140e3dff2ecf4da613bdb17114ad4142dee31fdcfa73a2247aff.jpg",
+              "description": "At Post Consumer Brands, we’ve been making breakfast cereal for more than 125 years. It’s what we’re known for best. But today, Post is so much more. From one of the most iconic peanut butter brands to several pet food brands that dogs and cats love, we’re laser-focused on the center store and growing our portfolio of shelf-stable foods that families rely on. We're looking for motivated people from all walks of life who share our purpose to make lives better by making delicious food more accessible. Join our journey to deliver delicious and bring your ideas and passion because here at Post, every employee is vital to our success. Sounds like it might be a match? Check out what Post Consumer Brands can mean for your future.",
+              "company_type": "Public Company",
+              "year_founded": 2015,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1955155,
+            "basic_info": {
+              "name": "Santander Consumer Finance",
+              "crustdata_company_id": 1955155,
+              "primary_domain": "santanderconsumer.com",
+              "all_domains": [
+                "santanderconsumer.com"
+              ],
+              "website": "http://www.santanderconsumer.com",
+              "professional_network_url": "https://www.linkedin.com/company/santander-consumer-finance",
+              "professional_network_id": "922035",
+              "profile_name": "Santander Consumer Finance",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/70171ffe8fe287ea2039503a15786bd7f2a13bed104ff04a3e3628d7f3ca57ae.jpg",
+              "description": "Santander Consumer Finance (SCF) is a leading consumer finance bank. It is present in 16 European countries, Canada and China. Its business activity is focused on supporting its customers by offering them the best banking and financial solutions, and helping its partners (OEMs, dealers and merchants) to boost their sales capacity by financing their products and developing advanced technologies to give them a competitive edge.With 14,000 professionals at the end of 2025, SCF serves 16 million customers and 130,000 point of sale partners. It is part of Santander's global business Openbank, previously known as Digital Consumer Bank, which brings together Santander's mobility finance and consumer banking operations under a single global business, supported by its global digital banking platform.",
+              "company_type": "Privately Held",
+              "year_founded": 1972,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 19537,
+            "basic_info": {
+              "name": "Indiabulls Consumer Finance Limited",
+              "crustdata_company_id": 19537,
+              "primary_domain": "indiabullsconsumerfinance.com",
+              "all_domains": [
+                "indiabullsconsumerfinance.com"
+              ],
+              "website": "https://www.indiabullsconsumerfinance.com",
+              "professional_network_url": "https://www.linkedin.com/company/indiabulls-consumer-finance-limited",
+              "professional_network_id": "14456840",
+              "profile_name": "Indiabulls Consumer Finance Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/699bd3691733365dcfc01982224a18e8261c462bd01f8144570210ec1f2dbcc2.jpg",
+              "description": "Indiabulls Consumer Finance Limited (IBCFL),formerly IVL Finance Limited is a non-deposit taking NBFC registered with the Reserve Bank of India and is a 100% subsidiary of Indiabulls Ventures Limited. As digitization transformed the banking and financial sector, the company recognized a great opportunity and ventured into the retail lending space with Indiabulls Consumer Finance Limited (IBCFL), formerly IVL Finance Limited.",
+              "company_type": "Public Company",
+              "year_founded": null,
+              "employee_count_range": "10001+",
+              "markets": [],
+              "industries": [
+                "Banking",
+                "Credit Intermediation",
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 699839,
+            "basic_info": {
+              "name": "Consumer Cellular, Inc.",
+              "crustdata_company_id": 699839,
+              "primary_domain": "consumercellular.com",
+              "all_domains": [
+                "consumercellular.com"
+              ],
+              "website": "https://www.consumercellular.com/careers",
+              "professional_network_url": "https://www.linkedin.com/company/consumer-cellular-inc-",
+              "professional_network_id": "642341",
+              "profile_name": "Consumer Cellular, Inc.",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/3b971b4d61f6bf7a2eefe9343c765c7bbcb3f7beab7ccaf4d3d0839afd25eb0b.jpg",
+              "description": "Consumer Cellular has more than four million customers nationwide and is a top-rated wireless provider that markets no-contract cellphones and service plans primarily to those 50-plus. Founded in 1995 on the belief that everyone should have affordable access to the safety and convenience of cellular service. The Scottsdale, Arizona-based company utilizes the nation’s largest voice and data network, which covers 99% of the U.S. population. Consumer Cellular’s wireless phones and plans are sold nationwide at leading retailers such as Target and Walmart, as well as direct to customers at ConsumerCellular.com. The company has been awarded the J.D. Power award for #1 in Customer Service among Wireless Value MVNOs, 15 Times in a Row and has been ranked on the Inc. 5000 list for 12 years in a row.  For cellphone tutorials, features, applications and company news, connect with Consumer Cellular on Facebook, Twitter, Instagram and YouTube.  We offer a competitive benefits package including medical, dental, 401(k) match, life and accident insurance, disability insurance, paid vacation and holidays, wellness program, etc. Consumer Cellular is an Equal Opportunity Employer and is committed to diversity in its workforce.",
+              "company_type": "Privately Held",
+              "year_founded": 1995,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Telecommunications",
+                "Media and Telecommunications",
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 3204614,
+            "basic_info": {
+              "name": "Multipro Consumer Products Limited",
+              "crustdata_company_id": 3204614,
+              "primary_domain": "mcpl.com.ng",
+              "all_domains": [
+                "mcpl.com.ng"
+              ],
+              "website": "http://mcpl.com.ng/",
+              "professional_network_url": "https://www.linkedin.com/company/multipro-consumer-products-ltd",
+              "professional_network_id": "69201680",
+              "profile_name": "Multipro Consumer Products Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/3c27e61aeca0ee2842207c686b5f5b3bf3ab1f54e036f52d2612850c09f7b596.jpg",
+              "description": "Multipro Consumer Products Limited is one of the largest company in Nigeria, with major interests in Sales and Distribution, Haulage and Logistics services. MCPL was founded in 1996. MCPL is now a Kellogg Tolaram Company. In 2015 Kellogg’s Company invested in MCPL owning a 50% stake. The first product sold by MCPL in 1996 was Indomie and since then it has played a seminal role in making Indomie a household brand in Nigeria. MCPL over the years has grown adding 13 brands in various categories comprising of Noodle, Snacks, Milk, Cereal, Oil, Homecare and Personal Hygiene. The Joint Venture between Tolaram Group (parent company of MCPL) and Kellogg’s Company has set its foot beyond the Nigeria borders. Countries currently present include the Democratic Republic of the Congo, Ivory Coast, Benin, Cameroon, South Africa, Egypt, Ghana, and Nigeria. MCPL aims to achieve highest standards of quality and excellence in whatever we do. As Nigeria’s premier sales and distribution company, our aim is to succeed with our customers through offering valuable solutions, truly global operations and organisational excellence.",
+              "company_type": "Privately Held",
+              "year_founded": 1996,
+              "employee_count_range": "501-1000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Food Production"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 6271030,
+            "basic_info": {
+              "name": "Cooper Consumer Health",
+              "crustdata_company_id": 6271030,
+              "primary_domain": "cooperconsumerhealth.com",
+              "all_domains": [
+                "cooperconsumerhealth.eu",
+                "cooperconsumerhealth.nl",
+                "cooperconsumerhealth.com"
+              ],
+              "website": "https://www.cooperconsumerhealth.com/",
+              "professional_network_url": "https://www.linkedin.com/company/cooper-consumer-health",
+              "professional_network_id": "25700287",
+              "profile_name": "Cooper Consumer Health",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a4b819eeb9f8569e5a71f7bc916d09555f6b92175da7fe4df8ddfa55feb8729b.jpg",
+              "description": "Cooper Consumer Health has grown into Europe's largest independent pure-play selfcare platform, serving millions of people. We develops, manufactures and distributes a broad portfolio of self-care brands and serves more than 100,000 pharmacies and drugstores across Europe and beyond. With an extensive commercial footprint, proven operational capabilities and dedicated local teams, Cooper Consumer Health help people take charge of people's health with effective, trusted solutions; guided by the belief that brighter health leads to a stronger you.",
+              "company_type": "Privately Held",
+              "year_founded": 1907,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Pharmaceutical Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 7671194,
+            "basic_info": {
+              "name": "Reliance Consumer Products Limited",
+              "crustdata_company_id": 7671194,
+              "primary_domain": "relianceretail.com",
+              "all_domains": [
+                "relianceretail.com"
+              ],
+              "website": "https://relianceretail.com/reliance-consumer-brands.html",
+              "professional_network_url": "https://www.linkedin.com/company/reliance-consumer-products-limited",
+              "professional_network_id": "104856349",
+              "profile_name": "Reliance Consumer Products Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0f97c1884a116528a1062fb5f1bb1c6e0d1412598fa0801c5fc52a84eaaf986a.jpg",
+              "description": "At RCPL, we believe in building brands with purpose. Our mission is to create India's largest and most valued consumer brands organization. We're committed to delivering products that are affordable, accessible, and bring delight to every Indian household. From Campa in Beverages to Independence in Staples and Maliban in Foods, our brands are redefining the consumer experience by blending local insights with global aspirations. What makes RCPL special? If you’re driven by the idea of being part of something bigger—where risk-taking, innovation, and impact go hand in hand—then RCPL is your destination. It’s our entrepreneurial spirit and culture of ownership, where individuals are empowered to make a difference. Here, you’ll find high visibility, direct access to leadership, and the opportunity to work on projects with immediate, tangible impact. Whether it’s vertical growth or cross-functional exposure, RCPL offers a platform for fast-paced professional development. We’re not just growing brands; we’re creating a movement. Join us in shaping the future of FMCG in India, one breakthrough at a time.",
+              "company_type": "Privately Held",
+              "year_founded": 2022,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Food and Beverage Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1101535,
+            "basic_info": {
+              "name": "Consumer Financial Protection Bureau",
+              "crustdata_company_id": 1101535,
+              "primary_domain": "consumerfinance.gov",
+              "all_domains": [
+                "cfpb.gov",
+                "consumerfinance.gov"
+              ],
+              "website": "http://www.cfpb.gov",
+              "professional_network_url": "https://www.linkedin.com/company/consumer-financial-protection-bureau",
+              "professional_network_id": "2463373",
+              "profile_name": "Consumer Financial Protection Bureau",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/158cd4aa4f573e8ae0df29ac0c35153f4c340da939981422ad2b31969db59d53.jpg",
+              "description": "The Consumer Financial Protection Bureau is a 21st century agency that implements and enforces Federal consumer financial law and ensures that markets for consumer financial products are transparent, fair, and competitive.Privacy Act Statement5 U.S.C. 552(a)(e)(3)The information you provide may be used by the Consumer Financial Protection Bureau to send you information about the Bureau, its work, and other information related to potential job openings.Personally identifiable information that is included in the resume that you submit when expressing interest in potential job openings may be shared with individuals who may be involved in the hiring process.Information collected on behalf of the CFPB is treated in accordance with the System of Records Notice (“SORN”), CFPB.013 -CFPB External Contact Database, https://www.federalregister.gov/articles/2012/09/27/2012-23756/privacy-act-of-1974-as-amended. This information may be shared with contractors, agents, and others authorized by the CFPB to receive this information in order to provide you updates, and so that we may contact you to send you information, clarify your communication with us, and ask questions.This collection of information is authorized by Pub. L. No. 111-203, Title X, Sections 1013 and 1022, codified at 12 U.S.C. §§ 5493 and 5512.You are voluntarily providing this information to the CFPB, and may withdraw your subscription at any time.",
+              "company_type": "Government Agency",
+              "year_founded": null,
+              "employee_count_range": "501-1000",
+              "markets": [],
+              "industries": [
+                "Government Administration"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1522967,
+            "basic_info": {
+              "name": "Huawei Consumer Business Group",
+              "crustdata_company_id": 1522967,
+              "primary_domain": "linkedin.com",
+              "all_domains": [
+                "huawei.com",
+                "linkedin.com"
+              ],
+              "website": "http://consumer.Huawei.com/",
+              "professional_network_url": "https://www.linkedin.com/company/huawei-consumer-business-group",
+              "professional_network_id": "10617746",
+              "profile_name": "Huawei Consumer Business Group",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/e79fa6291b9d2028a831c13359b89aba78f965acb858c7f409f729fd6b1a3886.jpg",
+              "description": "Huawei Technologies Co. offers products and services in more than 170 countries, serving a third of the world’s population. As one of Huawei’s three primary business units, Huawei Consumer Business Group became the world’s third-biggest smartphone maker in 2015, delivering a superior user experience on its world-class lineup of smartphones, PC and tablets, wearables and cloud services, etc. With 16 R&D centers in the United States, Germany, Sweden, Russia, India, and China, Huawei opens up new possibilities for consumers through innovations in mobility, built on more than 20 years of industry leadership in the global telecommunications market.Find our privacy statement here: https://consumer.huawei.com/en/privacy/privacy-policy/",
+              "company_type": "Privately Held",
+              "year_founded": 2003,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Computers and Electronics Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1111319,
+            "basic_info": {
+              "name": "Consumer Direct Care Network",
+              "crustdata_company_id": 1111319,
+              "primary_domain": "consumerdirectwa.com",
+              "all_domains": [
+                "consumerdirectak.com",
+                "consumerdirectaz.com",
+                "consumerdirectcare.com",
+                "consumerdirectid.com",
+                "consumerdirectnm.com",
+                "consumerdirecttx.com",
+                "consumerdirectwa.com",
+                "consumerdirectwi.com"
+              ],
+              "website": "http://www.ConsumerDirectCare.com",
+              "professional_network_url": "https://www.linkedin.com/company/consumer-direct",
+              "professional_network_id": "2341258",
+              "profile_name": "Consumer Direct Care Network",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/3709550fcbcebd3f84703bf2e3fc43e7f26ed618ef597b015e8c0eb871e77624.jpg",
+              "description": "Founded in 1990, Consumer Direct Care Network (CDCN) assists people who self-direct their in-home personal care. Self-direction empowers people to manage their own services and supports, so they have more choice and control over how their care is delivered. CDCN provides quality care and support to families and people of all ages, including older adults, children, and individuals with physical, intellectual, or developmental disabilities and veterans, so they can remain safe, healthy, and independent in their homes and communities. • Our Mission is to provide care and support for people in their homes and communities. • Our Vision is to help people live the life they want. • Our Values are Respect, Integrity, Service, and Excellence.At CDCN, you will be a valued member of a team that prioritizes collaboration and compassion in the community. We support individual growth and helping people build their careers in the home-care industry.CDCN has embraced a hybrid workplace structure. We employ 1,400+ administrative personnel. We work with Medicaid programs across the United States and are responsible for paying more than 138,000 caregivers who provide supports for more than 104,000 care recipients.We are proud of the longevity and loyalty of our employees. Their commitment to doing great work is what makes us a leader in the home-care industry.",
+              "company_type": "Privately Held",
+              "year_founded": 1990,
+              "employee_count_range": "10001+",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Home Health Care Services",
+                "Medical Practices",
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 6110594,
+            "basic_info": {
+              "name": "GSK Consumer Healthcare India",
+              "crustdata_company_id": 6110594,
+              "primary_domain": "gsk.com",
+              "all_domains": [
+                "gsk.com"
+              ],
+              "website": "https://india-consumer.gsk.com/en-in/",
+              "professional_network_url": "https://www.linkedin.com/company/gsk_consumer_healthcare_india",
+              "professional_network_id": "9399590",
+              "profile_name": "GSK Consumer Healthcare India",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/f3801cc0599b23433aec58ba2b13830beb313f1200862c6603c739907ab26253.jpg",
+              "description": "GSK Consumer Healthcare globally owns some of the world’s best loved healthcare brands, successful in over 100 countries. Our Consumer Healthcare business is focused on five key areas: Pain Relief, Respiratory, Oral Healthcare, Nutrition/ Gastro intestinal and Skin Healthcare. Our portfolio of products include some of world’s most trusted & best selling brands which includes Sensodyne, Voltaren, Theraflu, Paradontax, Panadol, Polident, Otrivin and PhysiogelOur goal is to build a global, growing business dedicated to everyday healthcare with a genuine consumer understanding that the modern world expects.GSK also markets and distributes a range of everyday health products such as Eno, Crocin, Iodex and Sensodyne, t-minic, sendocal & Ostocal.Our mission is to help people Do More, Feel Better, Live Longer.The business is focused around the delivery of three strategic priorities which aim to increase growth, reduce risk and improve our long-term financial performance. These priorities are: grow a balanced global business, deliver more products of value, and simplify the operating model. Operating responsibly and ensuring our values are embedded in our culture and decision-making helps us better meet the expectations of society.",
+              "company_type": "Public Company",
+              "year_founded": 1958,
+              "employee_count_range": "501-1000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 6076616,
+            "basic_info": {
+              "name": "TELUS Agriculture & Consumer Goods",
+              "crustdata_company_id": 6076616,
+              "primary_domain": "telus.com",
+              "all_domains": [
+                "telus.com"
+              ],
+              "website": "http://telus.com/agcg",
+              "professional_network_url": "https://www.linkedin.com/company/telus-agcg",
+              "professional_network_id": "69660209",
+              "profile_name": "TELUS Agriculture & Consumer Goods",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/98165a7ad33c7cb6d239203398b3fa612ec6d2ad94c8fcb1969abc7c760657a6.jpg",
+              "description": "We help you make the right call, at the right time, every time.All backed by purpose-built products, actionable data and decades of industry expertise to help you drive unbeatable growth.",
+              "company_type": "Privately Held",
+              "year_founded": 2020,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Software Development",
+                "Technology, Information and Internet",
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 2136725,
+            "basic_info": {
+              "name": "Santander Consumer Bank SA",
+              "crustdata_company_id": 2136725,
+              "primary_domain": "santanderconsumer.pl",
+              "all_domains": [
+                "santanderconsumer.pl"
+              ],
+              "website": "http://www.santanderconsumer.pl",
+              "professional_network_url": "https://www.linkedin.com/company/santander-consumer-bank-sa",
+              "professional_network_id": "2206905",
+              "profile_name": "Santander Consumer Bank SA",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/372cba5d0e6a334bbad62f94cccd61163f02ad10ebc7cba5af04c9ec6c9e5471.jpg",
+              "description": "We are a leader of the consumer finance market in Poland. We offer installment and cash loans, credit cards, various forms of car purchase financing and term deposits for both individual and institutional customers. In addition, we have a wide range of insurance products and business loans prepared for car dealers and used-car-lots. We are a part of the Spanish Santander Group, for which Poland is one of the key markets.Santander Consumer Bank S.A. is also an attractive workplace. Our team consists both of people just starting their professional career, as well as specialists or managers with many years of experience. In 2018, we obtained the prestigious Top Employer title awarded by the Top Employers Institute and the Service Quality Star awarded by the VSC Group based on the opinions of Polish consumers.",
+              "company_type": "Public Company",
+              "year_founded": 2006,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Banking",
+                "Credit Intermediation",
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 4024,
+            "basic_info": {
+              "name": "Reliance Industries Limited",
+              "crustdata_company_id": 4024,
+              "primary_domain": "ril.com",
+              "all_domains": [
+                "ril.com"
+              ],
+              "website": "http://www.ril.com",
+              "professional_network_url": "https://www.linkedin.com/company/reliance",
+              "professional_network_id": "2378",
+              "profile_name": "Reliance Industries Limited",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/730d3ed8d1a648e06d465a213cb7483ae1c9b0a8217f1f0871aeb515049b9c44.jpg",
+              "description": "Our motto “Growth is Life” aptly captures the ever-evolving spirit of Reliance. Our activities span hydrocarbon exploration and production, petroleum refining and marketing, petrochemicals, retail, and telecommunications. In each of these areas, we are committed to innovation-led, exponential growth. Our vision has pushed us to achieve global leadership in many of our businesses – including our position as the largest polyester yarn and fiber producer in the world. Reliance Industries Limited is a Fortune 500 company and the largest private sector corporation in India.As Reliance sets sights on even more ambitious goals, we remain inspired and guided by the story and philosophy of our founder chairman Dhirubhai Ambani. Hailing from modest means, he followed his dream to create India's largest company. Reliance as an organization has adopted this ethos of converting adversity into opportunity and making the impossible possible by challenging conventional wisdom.Our ultimate aim has always been – and will always be – to touch the lives of people in a positive way",
+              "company_type": "Public Company",
+              "year_founded": 1957,
+              "employee_count_range": "10001+",
+              "markets": [
+                "BSE"
+              ],
+              "industries": [
+                "Oil and Gas",
+                "Oil, Gas, and Mining"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 17382,
+            "basic_info": {
+              "name": "Esme Consumer",
+              "crustdata_company_id": 17382,
+              "primary_domain": "esmeconsumer.in",
+              "all_domains": [
+                "samaracapital.com",
+                "esmeconsumer.in"
+              ],
+              "website": "http://www.esmeconsumer.in",
+              "professional_network_url": "https://www.linkedin.com/company/esme-consumer",
+              "professional_network_id": "1905693",
+              "profile_name": "Esme Consumer",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/527c5da21bd90de45de78f06bc9bf21baac5b26bf4a5d65bcefee3c800e6f62b.jpg",
+              "description": "At Esme, we are committed to making highly innovative beauty and personal care products accessible and affordable to masses.Our journey began in 2019 when SAMARA CAPITAL (a PE fund with a portfolio of 20+ companies) acquired two small Delhi based FMCG companies - Blue Heaven Cosmetics Pvt Ltd and Nature’s Essence Pvt Ltd with the objective of building a large scale personal care platform serving mass India (Bharat). Blue Heaven is one of the most loved Indian cosmetic brands with a rich legacy of more than 50 years. The brand is known for crafting superior quality, innovative colour cosmetic products and selling those at affordable prices. This has been made possible by keeping all manufacturing and product development in-house. Nature’s Essence started its journey more than 20 years back by educating small to mid-size salons about beauty treatments and manufacturing affordable personal care products for those treatments. Nature’s Essence is currently amongst the top brands in the Facial Kit and Bleach segments. The equity built in salons has enabled the company to expand to retail categories like Face wash, Scrubs, Masks, Gels and Lotions.",
+              "company_type": "Privately Held",
+              "year_founded": 2019,
+              "employee_count_range": "1001-5000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1072881,
+            "basic_info": {
+              "name": "Consumer Reports",
+              "crustdata_company_id": 1072881,
+              "primary_domain": "consumerreports.org",
+              "all_domains": [
+                "consumerreports.org"
+              ],
+              "website": "http://www.consumerreports.org",
+              "professional_network_url": "https://www.linkedin.com/company/consumer-reports",
+              "professional_network_id": "8930",
+              "profile_name": "Consumer Reports",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/59659371f52323764c79dc1aed780d9fcdd8aa5a4d9ab5391f58f23ebc0e93f2.jpg",
+              "description": "We are an independent, nonprofit organization that works side by side with consumers to create a fairer, safer, and healthier world.  We do it by fighting to put consumers’ needs first in the marketplace and by empowering them with the trusted knowledge they depend on to make better, more informed choices. Our objective is simple: for all employees to feel supported so that they’re set up for success.",
+              "company_type": "Nonprofit",
+              "year_founded": 1936,
+              "employee_count_range": "501-1000",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        }
+      ]
+    }
+  ]
+}

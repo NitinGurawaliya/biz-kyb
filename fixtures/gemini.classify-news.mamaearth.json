@@ -1,0 +1,16 @@
+{
+  "_request": {
+    "inputHash": "93e0a4bafb052eb8bd6258a1b330cad467fe7ce49d0ef1a2bff0b2ae11167e18",
+    "model": "gemini-3-flash-preview",
+    "schema": "newsclassification.v1"
+  },
+  "_meta": {
+    "status": 200
+  },
+  "response": {
+    "aboutThisBusiness": true,
+    "adverse": true,
+    "severity": "minor",
+    "quote": "Why Ghazal & Mamaearth is a scam"
+  }
+}

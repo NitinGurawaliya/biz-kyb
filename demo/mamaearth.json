@@ -1,0 +1,743 @@
+{
+  "id": "case_3b332981d7de4160",
+  "links": [],
+  "entity": {
+    "name": "Mamaearth",
+    "found": true,
+    "domain": "mamaearth.in",
+    "evidence": [
+      {
+        "quote": "domain mamaearth.in -> \"Mamaearth\" (id 5844, mamaearth.in, confidence 1)",
+        "source": "crustdata:/company/identify"
+      },
+      {
+        "quote": "brand \"Mamaearth\" -> \"Mamaearth\" (id 5844, mamaearth.in, confidence 1)",
+        "source": "crustdata:/company/identify"
+      }
+    ],
+    "companyId": 5844,
+    "matchedBy": "both",
+    "confidence": "high",
+    "nameCompanyId": 5844,
+    "domainCompanyId": 5844
+  },
+  "reasons": [],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found Mamaearth (mamaearth.in) with high confidence, matched by both",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain mamaearth.in -> \"Mamaearth\" (id 5844, mamaearth.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Mamaearth\" -> \"Mamaearth\" (id 5844, mamaearth.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "Mamaearth",
+        "domain": "mamaearth.in",
+        "companyId": 5844,
+        "confidence": "high"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Name and domain both resolve to Mamaearth",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain mamaearth.in -> \"Mamaearth\" (id 5844, mamaearth.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"Mamaearth\" -> \"Mamaearth\" (id 5844, mamaearth.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": {
+        "nameCompanyId": 5844,
+        "domainCompanyId": 5844
+      },
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain mamaearth.in matches website mamaearth.in",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@mamaearth.in",
+          "source": "application"
+        },
+        {
+          "url": "https://mamaearth.in",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "mamaearth.in",
+        "websiteDomain": "mamaearth.in"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://mamaearth.in/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain is 3803 days old",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/mamaearth.in",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Older than 183 days",
+      "observed": {
+        "registeredAt": "2016-07-20T08:28:45.690Z",
+        "domainAgeDays": 3803
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Crustdata shows 921 employees with no collapse",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "headcount": 921
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "1,802,006 monthly visits",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": {
+        "monthlyVisits": 1802006
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "Last activity on 2026-12-08",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": {
+        "lastActivityDate": "2026-12-08"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No dormant-then-revived pattern. Headcount is 921 (2026-11), above 2",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in",
+          "quote": "Headcount 921 at 2026-11; founded 2016",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2016,
+        "dormantMonths": 0,
+        "latestHeadcount": 921
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 900 employees vs 921 observed on Crustdata (1×)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 1,
+        "claimed": 900,
+        "observed": 921
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claimed founded 2016 vs 2016 on Crustdata (0 years apart)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "diffYears": 0,
+        "claimedYear": 2016,
+        "observedYear": 2016
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Applicant did not claim a monthly volume",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "All 2 founder(s) found and currently at this company",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/in/varunalagh84",
+          "quote": "Varun Alagh: Co-Founder, Chief Dad and CEO at Honasa Consumer Ltd.",
+          "source": "crustdata:/person/search"
+        },
+        {
+          "url": "https://www.linkedin.com/in/ghazal-alagh-9755a0128",
+          "quote": "Ghazal Alagh: Co founder, President & Chief Innovation Officer at Honasa Consumer Ltd.",
+          "source": "crustdata:/person/search"
+        }
+      ],
+      "expected": "Each founder found and currently at this company",
+      "observed": {
+        "founders": [
+          {
+            "name": "Varun Alagh",
+            "found": true,
+            "currentCompany": "Honasa Consumer Ltd.",
+            "currentlyAtCompany": true
+          },
+          {
+            "name": "Ghazal Alagh",
+            "found": true,
+            "currentCompany": "Honasa Consumer Ltd.",
+            "currentlyAtCompany": true
+          }
+        ]
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Beauty and personal care products including skincare, haircare, makeup, and baby care., consistent with the declared \"Beauty & personal care (skincare, haircare, baby care)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Face Wash",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hair shampoo",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Baby Shampoo",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Lipsticks",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "care@mamaearth.in",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://mamaearth.in/pages/return-policy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://mamaearth.in/pages/terms-conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://mamaearth.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Beauty & personal care (skincare, haircare, baby care)\"",
+      "observed": {
+        "actualCategory": "Beauty and personal care products including skincare, haircare, makeup, and baby care.",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Face Wash",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hair shampoo",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Baby Shampoo",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Lipsticks",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "care@mamaearth.in",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://mamaearth.in/pages/return-policy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://mamaearth.in/pages/terms-conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://mamaearth.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://mamaearth.in/pages/return-policy",
+          "source": "website"
+        },
+        {
+          "url": "https://mamaearth.in/pages/terms-conditions",
+          "source": "website"
+        },
+        {
+          "url": "https://mamaearth.in/pages/privacy-policy",
+          "source": "website"
+        },
+        {
+          "url": "https://support.mamaearth.in/support/home",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website lists contact details and an address",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "care@mamaearth.in",
+          "source": "website"
+        },
+        {
+          "quote": "_care@mamaearth.in",
+          "source": "website"
+        },
+        {
+          "quote": "nodal@mamaearth.in",
+          "source": "website"
+        },
+        {
+          "url": "https://support.mamaearth.in/support/home",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 4,
+        "phones": 2,
+        "addresses": 3
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Face Wash",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Hair shampoo",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Baby Shampoo",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Lipsticks",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "care@mamaearth.in",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://mamaearth.in/pages/return-policy",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "https://mamaearth.in/pages/terms-conditions",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://mamaearth.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Beauty and personal care products including skincare, haircare, makeup, and baby care.",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Beauty & personal care (skincare, haircare, baby care)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Beauty and personal care products including skincare, haircare, makeup, and baby care. (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://mamaearth.in/",
+          "quote": "Face Wash",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Beauty and personal care products including skincare, haircare, makeup, and baby care.",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No adverse coverage found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: \"Honasa Consumer Limited\" fraud OR scam",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "quote": "search: \"Mamaearth\" complaint OR \"refund not received\"",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "quote": "search: \"Honasa Consumer Limited\" lawsuit OR court OR penalty OR regulator",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "quote": "search: \"Varun Alagh\" \"Mamaearth\"",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 0,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "3 complaint post(s) found, normal background for a business with about 921 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.reddit.com/r/sharktankindia/comments/10f08g3/why_ghazal_mamaearth_is_a_scam_breaking_down/",
+          "quote": "Why Ghazal & Mamaearth is a scam 💩(breaking down ...",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.reddit.com/r/PataHaiAajKyaHua/comments/1x9s1dy/mamaearth_is_scam/",
+          "quote": "Mamaearth is SCAM : r/PataHaiAajKyaHua",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESoQEBxCJF1wUewRQn55jZJiT7uoOXcSa8Yl2JtJn_VAu1m-k8pNhCNgbMbl0o6UFUD8iQhtdGaadRND0RnK6YwJS_YPp3DWiNlEPCMoqyrq_skJKmih3LHrQJdS_qFrVg90ruE4-c7ExHkgdBqjScb11njXVnNeQjpP_Rqp8fR38hRk7_HBZrOYs7ehm1Yqp0cZmZ1LF9OGPVEZRDdBT0d9oQow&gsessionid=euNEbUu3w2wnEgLerg8L0bCKVQ3JywmZFwHswUUNsti1Jjv2wyDMeg",
+          "quote": "Is mamaearth really a shitty brand? : r/IndianSkincareAddicts",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 5,
+        "headcount": 921,
+        "scamComplaints": 3
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for Mamaearth is approved following a high-confidence identity match and a trust score of 100 (E1, E2). The business shows strong operational signals, including a headcount of 921 employees (A3) and over 1.8 million monthly visits (A4). Verification confirmed the founders are currently at the company (C5) and the website category matches the declaration (B1). Additionally, the site is technically sound with a valid SSL (A1) and contains all necessary policy and contact information (B3, B4).",
+  "decision": "APPROVE",
+  "createdAt": "2026-12-18T23:45:05.905Z",
+  "timingsMs": {
+    "news": 4688,
+    "rules": 0,
+    "total": 23028,
+    "intake": 1,
+    "company": 1089,
+    "narrate": 244,
+    "network": 1219,
+    "signals": 17,
+    "website": 6309,
+    "classify": 16855,
+    "founders": 498,
+    "identify": 5212,
+    "sanctions": 2224
+  },
+  "trustScore": 100,
+  "application": {
+    "id": "case_3b332981d7de4160",
+    "brand": "Mamaearth",
+    "hqCity": "Gurugram",
+    "website": "https://mamaearth.in",
+    "founders": [
+      {
+        "name": "Varun Alagh"
+      },
+      {
+        "name": "Ghazal Alagh"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Honasa Consumer Limited",
+    "contactEmail": "test-onboarding@mamaearth.in",
+    "contactPhone": "+91-90000-00001",
+    "claimedEmployees": 900,
+    "declaredCategory": "Beauty & personal care (skincare, haircare, baby care)",
+    "claimedFoundedYear": 2016,
+    "claimedMonthlyVolumeInr": null
+  },
+  "creditsUsed": 0,
+  "humanChecklist": [],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

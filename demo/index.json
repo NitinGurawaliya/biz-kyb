@@ -1,0 +1,132 @@
+[
+  {
+    "id": "case_3b332981d7de4160",
+    "file": "mamaearth.json",
+    "legalName": "Honasa Consumer Limited",
+    "brand": "Mamaearth",
+    "domain": "mamaearth.in",
+    "decision": "APPROVE",
+    "trustScore": 100,
+    "createdAt": "2026-12-18T23:45:05.905Z"
+  },
+  {
+    "id": "case_4a109b00840e4d93",
+    "file": "the-sleep-company.json",
+    "legalName": "Comfort Grid Technologies Private Limited",
+    "brand": "The Sleep Company",
+    "domain": "thesleepcompany.in",
+    "decision": "APPROVE",
+    "trustScore": 100,
+    "createdAt": "2026-12-18T23:45:35.528Z"
+  },
+  {
+    "id": "case_4f7681576c634a38",
+    "file": "wakefit.json",
+    "legalName": "Wakefit",
+    "brand": "Wakefit",
+    "domain": "wakefit.co",
+    "decision": "APPROVE",
+    "trustScore": 95,
+    "createdAt": "2026-12-18T23:45:54.212Z"
+  },
+  {
+    "id": "case_356aac400ef747fc",
+    "file": "sugar-cosmetics.json",
+    "legalName": "Vellvette Lifestyle Private Limited",
+    "brand": "SUGAR Cosmetics",
+    "domain": "sugarcosmetics.com",
+    "decision": "APPROVE",
+    "trustScore": 95,
+    "createdAt": "2026-12-18T23:46:14.315Z"
+  },
+  {
+    "id": "case_9738f7b6bf3c4aac",
+    "file": "boat.json",
+    "legalName": "Imagine Marketing Limited",
+    "brand": "boAt",
+    "domain": "boat-lifestyle.com",
+    "decision": "APPROVE",
+    "trustScore": 95,
+    "createdAt": "2026-12-18T23:46:41.360Z"
+  },
+  {
+    "id": "case_8f2b0f6e297e4d2c",
+    "file": "bombay-shaving-company.json",
+    "legalName": "Bombay Shaving Company",
+    "brand": "Bombay Shaving Company",
+    "domain": "bombayshavingcompany.com",
+    "decision": "APPROVE",
+    "trustScore": 100,
+    "createdAt": "2026-12-18T23:47:00.238Z"
+  },
+  {
+    "id": "case_2ab94ca2d65c4184",
+    "file": "minimalist.json",
+    "legalName": "Uprising Science Private Limited",
+    "brand": "Minimalist",
+    "domain": "beminimalist.co",
+    "decision": "REFER",
+    "trustScore": 80,
+    "createdAt": "2026-12-18T23:47:24.471Z"
+  },
+  {
+    "id": "case_e8d47a7d113243ff",
+    "file": "the-whole-truth.json",
+    "legalName": "Fitshit Health Solutions Private Limited",
+    "brand": "The Whole Truth",
+    "domain": "thewholetruthfoods.com",
+    "decision": "REFER",
+    "trustScore": 90,
+    "createdAt": "2026-12-18T23:48:25.835Z"
+  },
+  {
+    "id": "case_e91b1f4636d14c4e",
+    "file": "bewakoof.json",
+    "legalName": "Bewakoof Brands Private Limited",
+    "brand": "Bewakoof",
+    "domain": "bewakoof.com",
+    "decision": "REJECT",
+    "trustScore": 70,
+    "createdAt": "2026-12-18T23:48:52.274Z"
+  },
+  {
+    "id": "case_4c48fae306ac45f6",
+    "file": "lenskart.json",
+    "legalName": "Lenskart",
+    "brand": "Lenskart",
+    "domain": "lenskart.com",
+    "decision": "REJECT",
+    "trustScore": 65,
+    "createdAt": "2026-12-18T23:49:35.336Z"
+  },
+  {
+    "id": "case_f0e54e2b82214c54",
+    "file": "voltix-gadgets.json",
+    "legalName": "Dormant Example Pvt Ltd",
+    "brand": "Voltix Gadgets",
+    "domain": "voltix-gadgets.example",
+    "decision": "REJECT",
+    "trustScore": 30,
+    "createdAt": "2026-12-18T23:49:38.552Z"
+  },
+  {
+    "id": "case_8314692857974614",
+    "file": "papyra-studio.json",
+    "legalName": "Dormant Paperworks Example Pvt Ltd",
+    "brand": "Papyra Studio",
+    "domain": "papyra-studio.example",
+    "decision": "REFER",
+    "trustScore": 60,
+    "createdAt": "2026-12-18T23:50:11.505Z"
+  },
+  {
+    "id": "case_18c8bf7cc6744a46",
+    "file": "glow-theory.json",
+    "legalName": "Glow Theory Labs Private Limited",
+    "brand": "Glow Theory",
+    "domain": "glowtheory.example",
+    "decision": "REJECT",
+    "trustScore": 75,
+    "createdAt": "2026-12-18T23:50:22.213Z"
+  }
+]

@@ -1,0 +1,749 @@
+{
+  "id": "case_4a109b00840e4d93",
+  "links": [],
+  "entity": {
+    "name": "The Sleep Company",
+    "found": true,
+    "domain": "thesleepcompany.in",
+    "evidence": [
+      {
+        "quote": "domain thesleepcompany.in -> \"The Sleep Company\" (id 609438, thesleepcompany.in, confidence 1)",
+        "source": "crustdata:/company/identify"
+      },
+      {
+        "quote": "brand \"The Sleep Company\" -> \"The Sleep Company\" (id 609438, thesleepcompany.in, confidence 1)",
+        "source": "crustdata:/company/identify"
+      }
+    ],
+    "companyId": 609438,
+    "matchedBy": "both",
+    "confidence": "high",
+    "nameCompanyId": 609438,
+    "domainCompanyId": 609438
+  },
+  "reasons": [],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found The Sleep Company (thesleepcompany.in) with high confidence, matched by both",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain thesleepcompany.in -> \"The Sleep Company\" (id 609438, thesleepcompany.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"The Sleep Company\" -> \"The Sleep Company\" (id 609438, thesleepcompany.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "The Sleep Company",
+        "domain": "thesleepcompany.in",
+        "companyId": 609438,
+        "confidence": "high"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Name and domain both resolve to The Sleep Company",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain thesleepcompany.in -> \"The Sleep Company\" (id 609438, thesleepcompany.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"The Sleep Company\" -> \"The Sleep Company\" (id 609438, thesleepcompany.in, confidence 1)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": {
+        "nameCompanyId": 609438,
+        "domainCompanyId": 609438
+      },
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain thesleepcompany.in matches website thesleepcompany.in",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@thesleepcompany.in",
+          "source": "application"
+        },
+        {
+          "url": "https://thesleepcompany.in",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "thesleepcompany.in",
+        "websiteDomain": "thesleepcompany.in"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thesleepcompany.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://thesleepcompany.in/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain is 2941 days old",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/thesleepcompany.in",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Older than 183 days",
+      "observed": {
+        "registeredAt": "2018-11-29T05:13:59.272Z",
+        "domainAgeDays": 2941
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Crustdata shows 1018 employees with no collapse",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "headcount": 1018
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "2,181,696 monthly visits",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": {
+        "monthlyVisits": 2181696
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "Last activity on 2026-11-30",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": {
+        "lastActivityDate": "2026-11-30"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No dormant-then-revived pattern. Headcount is 1018 (2026-11), above 2",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "quote": "Headcount 1018 at 2026-11; founded 2019",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2019,
+        "dormantMonths": 0,
+        "latestHeadcount": 1018
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 1,000 employees vs 1,018 observed on Crustdata (1×)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 1,
+        "claimed": 1000,
+        "observed": 1018
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claimed founded 2019 vs 2019 on Crustdata (0 years apart)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "diffYears": 0,
+        "claimedYear": 2019,
+        "observedYear": 2019
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Claimed ₹40,00,00,000/month on 2,181,696 monthly visits is ₹183 per visit (cap ₹5,000)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.thesleepcompany.in/",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": {
+        "inrPerVisit": 183,
+        "monthlyVisits": 2181696,
+        "claimedVolumeInr": 400000000
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "All 2 founder(s) found and currently at this company",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/in/priyanka-salot",
+          "quote": "Priyanka Salot: Co-Founder at The Sleep Company",
+          "source": "crustdata:/person/search"
+        },
+        {
+          "url": "https://www.linkedin.com/in/harshil-salot-7421a16",
+          "quote": "Harshil Salot: Co Founder at The Sleep Company",
+          "source": "crustdata:/person/search"
+        }
+      ],
+      "expected": "Each founder found and currently at this company",
+      "observed": {
+        "founders": [
+          {
+            "name": "Priyanka Salot",
+            "found": true,
+            "currentCompany": "The Sleep Company",
+            "currentlyAtCompany": true
+          },
+          {
+            "name": "Harshil Salot",
+            "found": true,
+            "currentCompany": "The Sleep Company",
+            "currentlyAtCompany": true
+          }
+        ]
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Mattresses, ergonomic chairs, recliner sofas, and home furniture, consistent with the declared \"Home & furniture (mattresses, ergonomic chairs)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Mattress",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Recliner Sofa",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Chair",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Desk",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Stylux Ergonomic Office Chair",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Call Us",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "+919811981911",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "100 Nights Free Trial",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thesleepcompany.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Home & furniture (mattresses, ergonomic chairs)\"",
+      "observed": {
+        "actualCategory": "Mattresses, ergonomic chairs, recliner sofas, and home furniture",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Mattress",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Recliner Sofa",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Chair",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Desk",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Stylux Ergonomic Office Chair",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Call Us",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "+919811981911",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "100 Nights Free Trial",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thesleepcompany.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://thesleepcompany.in/policies/refund-policy",
+          "source": "website"
+        },
+        {
+          "url": "https://thesleepcompany.in/pages/terms-conditions",
+          "source": "website"
+        },
+        {
+          "url": "https://thesleepcompany.in/pages/privacy-policy",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website lists contact details and an address",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "care@thesleepcompany.in",
+          "source": "website"
+        },
+        {
+          "quote": "+919811981911",
+          "source": "website"
+        },
+        {
+          "quote": "+919152131284",
+          "source": "website"
+        },
+        {
+          "url": "https://thesleepcompany.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 1,
+        "phones": 4,
+        "addresses": 1
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Mattress",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Recliner Sofa",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Chair",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Desk",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Stylux Ergonomic Office Chair",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Call Us",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "+919811981911",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "100 Nights Free Trial",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thesleepcompany.in/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Mattresses, ergonomic chairs, recliner sofas, and home furniture",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Home & furniture (mattresses, ergonomic chairs)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Mattresses, ergonomic chairs, recliner sofas, and home furniture (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://thesleepcompany.in/",
+          "quote": "Mattress",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Mattresses, ergonomic chairs, recliner sofas, and home furniture",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No severe or regulator coverage; 2 minor complaint item(s), normal for a business with about 1018 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.consumercomplaints.in/bycompany/the-sleep-company-a639377.html",
+          "quote": "Fraud. Address: The Sleep Company Comfort Grid Technologies Pvt Ltd",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESkQEBxCJF12d6gMRvgjRT4Lh59DEwAKFclDRv7tHHdC8vGFs5q0DH1mm7UP4vMVL0-RvAeOuDym_PQnlrWkM72Aa2X7zqoFCZxUzfZvyEbn4fR_Iq6TWR89YvXTLiv9gpBmz_Bs-jEY21BhTS5sMZOpGPtUcgQIZnfDdLVaQ6YilEcNB-6sQNZXPd7Rf45HES2Dxl",
+          "quote": "Comfort Grid Technologies Private Limited Mumbai ... Mattress Scam",
+          "source": "gemini:classifyNews"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 2,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "2 complaint post(s) found, normal background for a business with about 1018 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.reddit.com/r/india/comments/1v8vd40/the_sleep_company_scam/",
+          "quote": "The sleep company scam. : r/india",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAEShwEBxCJF1_blPGHNeMKAljk-CotjoZvnoO2Gs5NlSX4LBU0xxDZJyaj6n3GmjHUWUOLA8375GwbLz1DDS2yTdemjSuFKEB8ygbVJOSlr37M4_ntVIpZep57I6CIZ170l0FTC17_BDdgxTV3Ui_jPICFK2OnIT1dk1euG4feRXU00GkQXivEGOEw&gsessionid=q0P7j9upSDmXUsM7gTcCbOO9OT8rCXo0y8v91OOc7pxTuHxT4sduMw",
+          "quote": "The Sleep company scam? : r/Chennai",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 5,
+        "headcount": 1018,
+        "scamComplaints": 2
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for The Sleep Company is approved with a trust score of 100, as the business category matches the observed website content (B1, B6). The company shows strong operational signals, including a live website with valid SSL (A1), a domain age of 2941 days (A2), and over 2 million monthly visits (A4). Verification checks confirm 1,018 employees (A3) and match the claimed founding year of 2019 (C2), with both founders currently active at the firm (C5). Contact details and required policy pages are present (B3, B4), and the minor complaint volume is considered normal for a business of this scale (R1, R3).",
+  "decision": "APPROVE",
+  "createdAt": "2026-12-18T23:45:35.528Z",
+  "timingsMs": {
+    "news": 973,
+    "rules": 0,
+    "total": 24742,
+    "intake": 0,
+    "company": 1347,
+    "narrate": 7013,
+    "network": 1237,
+    "signals": 2,
+    "website": 2824,
+    "classify": 15516,
+    "founders": 486,
+    "identify": 1474,
+    "sanctions": 3
+  },
+  "trustScore": 100,
+  "application": {
+    "id": "case_4a109b00840e4d93",
+    "brand": "The Sleep Company",
+    "hqCity": "Mumbai",
+    "website": "https://thesleepcompany.in",
+    "founders": [
+      {
+        "name": "Priyanka Salot"
+      },
+      {
+        "name": "Harshil Salot"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Comfort Grid Technologies Private Limited",
+    "contactEmail": "test-onboarding@thesleepcompany.in",
+    "contactPhone": "+91-90000-00002",
+    "claimedEmployees": 1000,
+    "declaredCategory": "Home & furniture (mattresses, ergonomic chairs)",
+    "claimedFoundedYear": 2019,
+    "claimedMonthlyVolumeInr": 400000000
+  },
+  "creditsUsed": 0,
+  "humanChecklist": [],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

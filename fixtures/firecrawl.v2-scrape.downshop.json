@@ -1,0 +1,23 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://downshop.in"
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "note": "crafted: 503"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "markdown": "Service unavailable",
+      "metadata": {
+        "statusCode": 503,
+        "url": "https://downshop.in/"
+      }
+    }
+  }
+}

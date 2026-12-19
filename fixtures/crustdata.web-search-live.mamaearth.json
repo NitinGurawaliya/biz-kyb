@@ -1,0 +1,163 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/web/search/live",
+    "body": {
+      "query": "\"Mamaearth\" fraud OR scam",
+      "sources": [
+        "news",
+        "web"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 6636,
+    "creditsUsed": "2",
+    "headers": {
+      "x-credits-used": "2",
+      "x-ratelimit-limit": "10",
+      "x-ratelimit-remaining": "9",
+      "x-ratelimit-reset": "60",
+      "content-type": "application/json"
+    }
+  },
+  "response": {
+    "metadata": {
+      "empty_pages": [],
+      "failed_pages": [],
+      "total_results": 18
+    },
+    "query": "\"Mamaearth\" fraud OR scam",
+    "results": [
+      {
+        "position": 1,
+        "snippet": "Another thing to note is that Mamaearth has hidden the back of their bottle's image from all websites including amazon so nobody can read the ...Read more",
+        "source": "web",
+        "title": "Why Ghazal & Mamaearth is a scam 💩(breaking down ...",
+        "url": "https://www.reddit.com/r/sharktankindia/comments/10f08g3/why_ghazal_mamaearth_is_a_scam_breaking_down/"
+      },
+      {
+        "position": 2,
+        "snippet": "... scam people. Recently, One of my close relatives got a call from somebody claiming themselves to be from Mamaearth and they prepared the ...Read more",
+        "source": "web",
+        "title": "#mamaearth #scams #caution #beware | Pranjul Chauhan",
+        "url": "https://www.linkedin.com/posts/pranjulchauhan_mamaearth-scams-caution-activity-6882056848577503233-pvel"
+      },
+      {
+        "position": 3,
+        "snippet": "Nov 21, 2024 — Mamaearth's parent company, Honasa Consumer, is facing allegations of unsold inventory burdening distributors with losses. Honasa refutes the ...Read more",
+        "source": "web",
+        "title": "The 'Rs 300 crore unsold inventory charge' that Mamaearth ...",
+        "url": "https://www.google.com/goto?url=CAES1QEBxCJF1xXwYlaUW9CWuogBiAKr9tE-9EBkisG4T16BfCJYK6uzlE9JkJhRChmv79j0-rrPu8Nhcwxe7R_J5dkuTOENUW93Hj-9qb2bW8bp2zXuOB8IgHk8mT6LjyqhuMDya3sYDlkQdLzxsDXutwn2OLxjM4jy5Kq856x4g9xw8jauOuZ63l1Cjq61-Y-fkUK38FM3aQSeNTaaYzlcuQky_D6rrAd8wTpRZ1cJ7w5GFmD-x3D7h6ylGvMG8qdgUursl0hKp-0aFKfZUK3kZj7RdrGDEJs"
+      },
+      {
+        "position": 4,
+        "snippet": "You can verify an authentic Mamaearth purchase by buying only from the brand's mentioned platforms or stores, because purchases elsewhere are ...Read more",
+        "source": "web",
+        "title": "Mamaearth fraud alert on fake free gift offers",
+        "url": "https://www.google.com/goto?url=CAESzwEBxCJF1xsf_qRei7_w4Qm9tnmQDIYpDFAECL0RNNxBLypD03a1cqak4tLoMvWEawOdzg4OLLybM_29DoNNW4XiAYGKLnW43gnxQmP7iTt20f0r4zTns7ze0Aq_KG3NX1tURMDZzVFbafipnpYwa4FrdDCAnMsuiC5giVGDraGaZtuONhsH_IAOiS3IHi-h1I53fTzuBTZQqgqRsAs-ClQcj6pcCPkOj59bIH5C2hrL5tXFFwchhZNr0x-j82VONwXsV0n90mgczW37Jd7KNE0"
+      },
+      {
+        "position": 5,
+        "snippet": "“Unpacking Mamaearth's IPO Chaos: Allegations, Ad Wars, and The Price of Broken Trust” (Management Analysis #3).Read more",
+        "source": "web",
+        "title": "What Mamaearth Teaches Us About Growth, Trust & Survival”",
+        "url": "https://www.google.com/goto?url=CAESygEBxCJF16j650RQOuSKmqliPq5gRQIKVgLO-d_ThxTEMSflH_xwQE6wb8fyUbV36sTZMdhiXKoaDxy_U7xMxUIBvMVFfS0YW8ffMeoPPLL0xQa-1ACWE1cNqfWh0gKeg3MFehIdM9BXtZTe3Gb1Ozg_grEpUZae72eC69sTAgFSC7ZOSG_pfanc1jTiCKw1SiXPwiWNLfd2yOJpqPCr4oRuE_DYJ4cPE8xqIXVgD42LeXsXdV2mdqIWflYeD1ExMSX3EBpZ6c_z614X"
+      },
+      {
+        "position": 6,
+        "snippet": "mamaearth IPO | Biggest IPO SCAM | The Dark Side Of Indian Startup: The Realities of IPOs Uncovered. Upvote ·. 91. About the Author.Read more",
+        "source": "web",
+        "title": "mamaearth IPO | Biggest IPO SCAM | The Dark Side Of Indian ...",
+        "url": "https://www.google.com/goto?url=CAESuwEBxCJF112ors5k0lb5FgGG0KOt_MVWGYet0TTsXCk-W-9yE26bMmkYEnd04vlSZgBip_JHs932muHiqq394N8bxdBcLrQok_RJJ-8WoJDle0gq-K0uCvnjNKe9-K7f3MG6_jdIICFnCd4C7NGIuF3wzjpTB6nS1iWfJGo99PVDO0ig7Ap7mU1ZwyKYbDCL_M-0TEoyk-ixDjECSkSw2TUG5hLy1C8BXDEOdWED27L-sV9k0icLEfhSD8GC"
+      },
+      {
+        "position": 7,
+        "snippet": "Jan 15, 2022 — Gurugram, January 14 Cosmetic and skincare product manufacturer Mamaearth moved the Gurugram police against unidentified fraudsters for ...",
+        "source": "web",
+        "title": "FIR against fraudsters after complaint from skincare firm",
+        "url": "https://www.google.com/goto?url=CAESsgEBxCJF11KUabG63T63UuqORidCNW4F_8atMx-zb3rvKkQ2XLBhJTgJkPbujmXSlyx7BCTIL6Iowmdm4JrRM2kbKtZWXOPf0hvf00KJkWThJgoUeLdEIIIu9IHmyQVEs1XOSacyBK2PiaWraFRKh3oMWj5qGqXWStcjvTqctX7bQwm8wl-y6CMzNN1SF-VizRUoiTH1KcpRlSIrDpSg0ITAhxiE3CZ9MD_jnQxxX6Zi5gMp"
+      },
+      {
+        "position": 8,
+        "snippet": "Mamaearth has warned customers about fake products and fraud calls impersonating the brand. Honasa Consumer Ltd filed a complaint with Gurugram Police after ...",
+        "source": "web",
+        "title": "Mamaearth Fake Products",
+        "url": "https://www.google.com/goto?url=CAESeAHEIkXXQ0JHMYta_kx1n18oCJmODdhfse6OGrazo5PixRkazLA-vpt4-CRbVzNZwXU6r6H9SCtqmUUKuZI3L36ocY3DSHQDHr1hfh_qzkszE5W7clk7UFRHfH6akfdL5dUr5sB9zYsc_MOpbtbyi8sDNY34WMl5sw"
+      },
+      {
+        "position": 1,
+        "snippet": "Honasa Consumer, the parent company of Mamaearth, registered an 87% YoY rise in net profit for Q2FY27, while revenue rose 36%.",
+        "source": "news",
+        "title": "Mamaearth parent’s profit surges 87%; Goyal defends Temple amid backlash",
+        "url": "https://yourstory.com/2026/11/mamaearth-parent-profit-surges-goyal-defends-temple-amid-backlash"
+      },
+      {
+        "position": 2,
+        "snippet": "",
+        "source": "news",
+        "title": "Premium kids lifestyle brand Rosada has secured a strategic investment from actor and entrepreneur Shilpa Shetty Kundra, marking the start of a partnership aimed at accelerating the company’s growth in India’s premium children’s products market. Founded",
+        "url": "https://www.google.com/goto?url=CAESYwHEIkXXPdD1C4Y3LxnoLxbBF26drCzyXr3WebPxKyBdSoj_ZJ9ODZyaIuJl3Ea2YWwo1B6aVEqD5l8smrbN7W33ERc_761FF9uVYZfgvnilKR9eilRn2fsPE69dxqjhHF-g8Q&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      },
+      {
+        "position": 3,
+        "snippet": "Tech News : Mamaearth's parent company, Honasa Consumer, is facing allegations of unsold inventory burdening distributors with losses.",
+        "source": "news",
+        "title": "The 'Rs 300 crore unsold inventory charge' that Mamaearth has 'trashed'",
+        "url": "https://www.google.com/goto?url=CAES0gEBxCJF105m3XRYmEQHHLN2W0vciBRdb3FakbJepzjXMjh95HTJLleNlwkIVxvxvwcF3qR_t3q6-zyyhBl9YbqFn6eMWQWrrXYNiT5UXWfyv7FOXrEGdfm-6yPIXjLhX56HC1XeFjMjTBK3gyLBcA-MNfzzo2HAH4yGtohfxTY83nu7WSNYYcekQVlfJxJV_RbbZA1c6-DRqjo05Igyb8Snq2c5oqoXpJLqqT0BUINRv_YCEm_vdHvpvowKTRjeI2Vmx-F4el2iqQwWsABl5eKDq3E&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      },
+      {
+        "position": 4,
+        "snippet": "Mamaearth's parent company, Honasa Consumer, refuted claims of excessive unsold inventory, stating their total inventory is significantly...",
+        "source": "news",
+        "title": "Mamaearth parent dismisses distributors’ claim of Rs 300 crore unsold inventory as ‘misinformation’",
+        "url": "https://www.google.com/goto?url=CAESygEBxCJF131kAczhFehJF5y7ZO-lRtXS_BfbNiyzu8SCwfKchedJDU_JJSl3201arxOTwOiaNyUTr6tNFaD2UxUIMAOH-QDt6C8gY34OQPgYFe-4UtpnreZ651oBo2xIfX_VzHspaVZgTljON6McgxOExjJU36NGqdg5XNYn4g36pYAJYPwzhGYlbNF2Fl5NXERYDimfye3bwe1IqFneByrDNpVZvbKVVmUM5JESrNMSlAyFdnrCWB3E2LHHlXLo-mXAkhUWrwtV-ws_&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      },
+      {
+        "position": 5,
+        "snippet": "While the Supreme Court grilled the Union government on why it asked AYUSH authorities in states and Union territories (UTs) not to take any...",
+        "source": "news",
+        "title": "Mamaearth Parent Honasa Consumer Biggest Violator of Ads in FY23-24, Followed by WinDaddy and Fun88 India: ASCI",
+        "url": "https://www.moneylife.in/article/mamaearth-parent-honasa-consumer-biggest-violator-of-ads-in-fy2324-followed-by-windaddy-and-fun88-india-asci/74219.html"
+      },
+      {
+        "position": 6,
+        "snippet": "The Peak XV Partners managing director says governance is not even negotiable. It is equal to reputation and good reputation translates to...",
+        "source": "news",
+        "title": "Founders who cross the line on governance should face jail time: Mohit Bhatnagar of Peak XV Partners",
+        "url": "https://www.google.com/goto?url=CAES2QEBxCJF16dLA8VBlUXHMhUXzMnrYAl-PgphjmCRGNWRFeDyczNchLR1jaZ-Qpoxp0Uoal9VLeBUbaNDX5kUmzhm-pL2EDzvXV5b_2YCIXLcbkmaGH89149iIakm32S_L8b8lrA5cnoYh3wU9wq0xsQT6Eyn2DIAIuUQEVkIu1wVeZHH0QxZCDMS50MqF638XP-OEbC2v9yFqEkcswHuhBO0PxIcFWJgTxaUFHTmMpmHVgs7IGPgYEY9WvBN_MEQA3J6YBgBfGdNVH5ZcHIG7CqtZeFfpn1mozLG&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      },
+      {
+        "position": 7,
+        "snippet": "According to a complaint, the general manager (legal) of Honasa Consumer Pvt Ltd, which runs Mamaearth, the company has received complaints...",
+        "source": "news",
+        "title": "Fake Personal Care Brand Executives Dupe Over 400 In Gurgaon, Case Filed",
+        "url": "https://www.google.com/goto?url=CAESxgEBxCJF12l32IZ2tERL_8g0I-xyyVXEpPpqfqpUC4JZjyXsAeeNiGt23Zr3i40z8iRNYBJEtz5ZNO92sLXSpmI-4pzg_6LK7yrt61iVBCDvicmMboHRfNKU8Ixy5-grJVJvgL1ja-3489-_6BhAKhVRaQtGfzsuj76cT3ZF6MnLTQN2sBuWQgXDEeYZ0F6dpBb8ULmJfFiSqtgLz_R-7rKaCiLyzqVdK2makZgny3ASUeQimyBfBEBOvOSVjHu68PGWcU-ymx0&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      },
+      {
+        "position": 8,
+        "snippet": "The round also saw participation from prominent angel investors including Varun Alagh, co-founder of Mamaearth, and Abhishek Goyal,...",
+        "source": "news",
+        "title": "Raghu Reddy-led Circuit House Technologies raises $4.3 mn in seed funding",
+        "url": "https://www.google.com/goto?url=CAESyQEBxCJF116Kemc38lbzxxo1TncLDKLe1LvlnmdtqA0I-IUXqmse57nImhO7C9dHUHoqOVJ6a7_6r2-PlNsJvmEnwN48sZ8JAt_y-GNgopRz0ddRbVVDuXYTMADjH4hcje3e3r2-XC3t-lBGLYxj9eMsUqu5FX50t8rFqTBlngVKu-quSUr5dq1t48hBeeNlwy6IdWMdzaoC1ZuyxafBfp2Y9LJGC52DkJTHpHWiTnwWPBs2OnkQMimXHGymxS6uj90kBu24JZ25aVE&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      },
+      {
+        "position": 9,
+        "snippet": "Mamaearth's co-founder and CEO Ghazal Alagh responded to a viral post asking people to trash the company's products.",
+        "source": "news",
+        "title": "Woman asks people to throw Mamaearth products in dustbin, CEO Ghazal Alagh responds: ‘Woke up with a lot of hate’",
+        "url": "https://www.google.com/goto?url=CAESsgEBxCJF14-hWDaus9Is9rveCBKHVC6KK4SPTnkxNZRiIhFDKDd6VLFlwUEHCO_MlMtsQEhuEJ1vHrTVHYV2bRccxB7E8_xdaV8hQxQ4wbUu5pJ2TljtpFRPc9Jpc1PJYkTt8yDjnP2IH0fdfMa_Yq29xPeP3iut--BRoQnA4hMksJK9weVGx-NnegtapIiLzcZDDrb99Iwmy18zQrzTPgv3HY0dY0AeMqoyhAFoGuWpBhWs&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      },
+      {
+        "position": 10,
+        "snippet": "“Motivation doesn't guarantee you success, discipline does,” Mamaearth co-founder Ghazal Alagh said in a post on LinkedIn while sharing...",
+        "source": "news",
+        "title": "Mamaearth's Ghazal Alagh shares 4 'truths' that help her focus in chaotic times",
+        "url": "https://www.google.com/goto?url=CAESyAEBxCJF1z4ATc2dnAepu8XdbDu0_DmWyt5lsd1SsGIQCdhtqBQKhKx72KyV4pi1QXRwxS4YNFZeAQcszpF0GJpYpxDK_fK51GijSqDspG80lPGFAW49uBtv-b_9R8d3hHvPA5Jb5nf-K744mtnDz6XOj5Iw23dPO-ih6HA3jJcM2nacvdvv1qNoOB_K_4YBD6yIRX1e2J6dcQKp6Z57vEaVIaJkWw7toYmTeIKd1YU7pbyhdGrmgK2NXY_Q9NJ2A-PF0KM4sZwqow&gsessionid=84MEKxZflqUhD8FJ_8WzXMfW5yFwtshMi3MazS4tG9jzWcpLVpebDg"
+      }
+    ],
+    "success": true,
+    "timestamp": 1797633657049
+  }
+}

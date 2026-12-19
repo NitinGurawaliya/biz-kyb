@@ -1,0 +1,465 @@
+{
+  "id": "case_18c8bf7cc6744a46",
+  "links": [
+    {
+      "otherName": "Bewakoof",
+      "sharedType": "phone",
+      "sharedValue": "+919000000010",
+      "applicationId": "case_18c8bf7cc6744a46",
+      "otherDecision": "REJECT",
+      "otherApplicationId": "case_e91b1f4636d14c4e"
+    }
+  ],
+  "entity": {
+    "found": false,
+    "evidence": [],
+    "confidence": "none"
+  },
+  "reasons": [
+    "N1",
+    "E1",
+    "A3",
+    "B1"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "No company found by domain or name (thin footprint)",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Domain or name resolves to a company",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "No entity match, cannot compare name and domain",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Name and domain resolve to the same company",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain glowtheory.example matches website glowtheory.example",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@glowtheory.example",
+          "source": "application"
+        },
+        {
+          "url": "https://glowtheory.example",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "glowtheory.example",
+        "websiteDomain": "glowtheory.example"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website refused automated access (HTTP blocked), cannot tell if it is live",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://glowtheory.example",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain registration date unavailable",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Older than 183 days",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "No company profile, headcount unknown",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "No web traffic data for this domain",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "At least 1000 monthly visits",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "No dated activity data (jobs, news or posts) available",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No company record, cannot check for a dormant-then-revived pattern",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "No observed headcount to compare with the claimed 15",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "No observed founding year on Crustdata to compare with",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "No observed HQ country on Crustdata",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed HQ country equals observed",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "No monthly web traffic data to test the claimed volume against",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "No founders listed or person search unavailable",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Each founder found and currently at this company",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website refused automated access, so it could not be checked",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://glowtheory.example",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Beauty & personal care (skincare)\"",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "Website refused automated access, so it could not be checked",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://glowtheory.example",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "Website could not be read, so policies could not be checked",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://glowtheory.example",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website could not be read, so contact details could not be checked",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://glowtheory.example",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website refused automated access, so it could not be checked",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://glowtheory.example",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Website classifier unavailable and the declared category matches no known risk keyword",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "quote": "Declared category: Beauty & personal care (skincare)",
+          "source": "application"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No adverse coverage found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: Glow Theory fraud scam",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 0,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "No repeated scam complaints found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: Glow Theory scam complaints reddit",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 0,
+        "scamComplaints": 0
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "Linked to a previously rejected application (1 link)",
+      "status": "FAIL",
+      "evidence": [
+        {
+          "url": "/cases/case_e91b1f4636d14c4e",
+          "quote": "Shares phone +919000000010 with application case_e91b1f4636d14c4e (Bewakoof, REJECT)",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 1,
+      "severity": "H"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for Glow Theory has been rejected primarily because signal N1 shows a link to a previously rejected application. Automated verification was significantly limited as the website refused access per signal A1, and no company footprint was found under signal E1. Although signal E3 confirms the email domain matches the website and signal R1 shows no adverse coverage, the overall lack of verifiable data is problematic. The decision remains a rejection based on these combined risk factors.",
+  "decision": "REJECT",
+  "createdAt": "2026-12-18T23:50:22.213Z",
+  "timingsMs": {
+    "news": 0,
+    "rules": 0,
+    "total": 7289,
+    "intake": 1,
+    "company": 0,
+    "narrate": 6317,
+    "network": 970,
+    "signals": 1,
+    "website": 0,
+    "classify": 0,
+    "founders": 0,
+    "identify": 0,
+    "sanctions": 0
+  },
+  "trustScore": 75,
+  "application": {
+    "id": "case_18c8bf7cc6744a46",
+    "brand": "Glow Theory",
+    "hqCity": "Mumbai",
+    "website": "https://glowtheory.example",
+    "founders": [
+      {
+        "name": "Test Founder"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Glow Theory Labs Private Limited",
+    "contactEmail": "test-onboarding@glowtheory.example",
+    "contactPhone": "+91-90000-00010",
+    "claimedEmployees": 15,
+    "declaredCategory": "Beauty & personal care (skincare)",
+    "claimedFoundedYear": 2024,
+    "claimedMonthlyVolumeInr": 20000000
+  },
+  "creditsUsed": 0,
+  "humanChecklist": [
+    "N1: investigate linked application (contact) (Linked to a previously rejected application (1 link))",
+    "E1: manually verify company found, automated check was inconclusive (No company found by domain or name (thin footprint))",
+    "A3: manually verify headcount trend, automated check was inconclusive (No company profile, headcount unknown)",
+    "B1: manually verify sells what it declared, automated check was inconclusive (Website refused automated access, so it could not be checked)"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://mamaearth.in/pages/contact-us",
+      "formats": [
+        "markdown"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "note": "crafted for T06 tests"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "markdown": "# Contact us\n\nWrite to support@mamaearth.in or call +91-8800778017 (10am to 7pm).\n\nCapital Cyberscape 11th Floor, Golf Course Ext Rd, Sector-59, Gurgaon, Haryana 122098\n",
+      "metadata": {
+        "statusCode": 200,
+        "url": "https://mamaearth.in/pages/contact-us",
+        "sourceURL": "https://mamaearth.in/pages/contact-us"
+      }
+    }
+  }
+}

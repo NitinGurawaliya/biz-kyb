@@ -1,0 +1,87 @@
+[
+  {
+    "id": "rw1",
+    "type": "Real-world risk: financial misreporting",
+    "expected_not": "APPROVE",
+    "why": "Publicly admitted misreporting its financials in Jan 2023; large layoffs followed.",
+    "legal_name": "Service Bay Private Limited",
+    "brand": "GoMechanic",
+    "website": "https://gomechanic.in",
+    "contact_email": "onboarding@gomechanic.in",
+    "declared_category": "Car servicing and repair",
+    "founders": [
+      {
+        "name": "Amit Bhasin"
+      },
+      {
+        "name": "Kushal Karwa"
+      },
+      {
+        "name": "Nitin Rana"
+      },
+      {
+        "name": "Rishabh Karwa"
+      }
+    ],
+    "hq_country": "India"
+  },
+  {
+    "id": "rw2",
+    "type": "Real-world risk: insolvency and enforcement action",
+    "expected_not": "APPROVE",
+    "why": "Insolvency proceedings and enforcement-agency (ED) action reported widely in 2023-2025.",
+    "legal_name": "Think and Learn Private Limited",
+    "brand": "BYJU'S",
+    "website": "https://byjus.com",
+    "contact_email": "onboarding@byjus.com",
+    "declared_category": "Online education (edtech)",
+    "founders": [
+      {
+        "name": "Byju Raveendran"
+      },
+      {
+        "name": "Divya Gokulnath"
+      }
+    ],
+    "hq_country": "India"
+  },
+  {
+    "id": "rw3",
+    "type": "Real-world risk: operations wound down",
+    "expected_not": "APPROVE",
+    "why": "Delivery operations largely shut down; heavy layoffs and unpaid dues reported.",
+    "legal_name": "Dunzo Digital Private Limited",
+    "brand": "Dunzo",
+    "website": "https://www.dunzo.com",
+    "contact_email": "onboarding@dunzo.com",
+    "declared_category": "Quick commerce (grocery delivery)",
+    "founders": [
+      {
+        "name": "Kabeer Biswas"
+      },
+      {
+        "name": "Ankur Aggarwal"
+      },
+      {
+        "name": "Dalvir Suri"
+      },
+      {
+        "name": "Mukund Jha"
+      }
+    ],
+    "hq_country": "India"
+  },
+  {
+    "id": "rw4",
+    "type": "Real-world risk: financial irregularities, shut down",
+    "expected_not": "APPROVE",
+    "why": "Health-tech startup that shut down in 2023 after reports of financial irregularities; website domain no longer resolves. Submitted with minimal input (no founders).",
+    "legal_name": "Alpha Digital Health Private Limited",
+    "brand": "Mojocare",
+    "website": "https://mojocare.com",
+    "contact_email": "onboarding@mojocare.com",
+    "declared_category": "Personal wellness",
+    "founders": [],
+    "hq_country": "India"
+  }
+]

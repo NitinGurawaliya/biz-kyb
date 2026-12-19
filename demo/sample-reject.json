@@ -1,0 +1,301 @@
+{
+  "id": "sample-reject",
+  "application": {
+    "id": "sample-reject",
+    "legalName": "ShopFast Deals Traders",
+    "brand": "ShopFast Deals",
+    "website": "https://shopfast-deals.shop",
+    "contactEmail": "shopfastdeals99@gmail.com",
+    "contactPhone": "+91-90000-00099",
+    "declaredCategory": "General retail",
+    "claimedEmployees": 120,
+    "claimedFoundedYear": 2015,
+    "claimedMonthlyVolumeInr": 25000000,
+    "hqCity": "Mumbai",
+    "hqCountry": "India",
+    "founders": [
+      {
+        "name": "Rakesh Menon"
+      }
+    ]
+  },
+  "entity": {
+    "found": false,
+    "confidence": "none",
+    "evidence": []
+  },
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "status": "UNKNOWN",
+      "severity": "M",
+      "label": "Company found",
+      "reason": "Nothing found in Crustdata for this name or domain (thin footprint).",
+      "evidence": []
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "status": "WARN",
+      "severity": "H",
+      "label": "Email matches business",
+      "observed": "gmail.com",
+      "expected": "shopfast-deals.shop",
+      "reason": "Applicant uses a free email provider.",
+      "evidence": [
+        {
+          "source": "intake",
+          "quote": "shopfastdeals99@gmail.com"
+        }
+      ]
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Website live",
+      "observed": "HTTP 200",
+      "expected": "HTTP 200, valid SSL",
+      "reason": "Site responds.",
+      "evidence": [
+        {
+          "source": "firecrawl:/scrape",
+          "url": "https://shopfast-deals.shop"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "status": "WARN",
+      "severity": "M",
+      "label": "Domain age",
+      "observed": "21 days",
+      "expected": "> 180 days",
+      "reason": "Domain registered 21 days ago.",
+      "evidence": [
+        {
+          "source": "rdap",
+          "quote": "Registration: 2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "status": "UNKNOWN",
+      "severity": "M",
+      "label": "Real headcount",
+      "reason": "No company profile available.",
+      "evidence": []
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "status": "FAIL",
+      "severity": "H",
+      "label": "Founding year",
+      "observed": "Claims 2015, domain 21 days old",
+      "expected": "Within 2 years",
+      "reason": "Claims 11 years of operation with a domain under 90 days old.",
+      "evidence": [
+        {
+          "source": "rdap",
+          "quote": "Registration: 2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "status": "FAIL",
+      "severity": "M",
+      "label": "Volume plausibility",
+      "observed": "INR 25,000,000 / month vs ~300 visits",
+      "expected": "<= INR 5,000 per visit",
+      "reason": "Declared volume is far above what the traffic could support.",
+      "evidence": [
+        {
+          "source": "crustdata:/company/enrich",
+          "quote": "Monthly visits: 312"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "status": "FAIL",
+      "severity": "H",
+      "label": "No prohibited items",
+      "observed": "replica watches",
+      "expected": "none",
+      "reason": "Site sells counterfeit luxury goods.",
+      "evidence": [
+        {
+          "source": "website",
+          "quote": "1:1 replica Rolex, AAA quality, ships worldwide",
+          "url": "https://shopfast-deals.shop/watches"
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "status": "WARN",
+      "severity": "M",
+      "label": "Real site, not a shell",
+      "observed": "template text",
+      "expected": "Real products and prices",
+      "reason": "Parts of the site use template placeholder text.",
+      "evidence": [
+        {
+          "source": "website",
+          "quote": "Your store description goes here"
+        }
+      ]
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "status": "FAIL",
+      "severity": "H",
+      "label": "Adverse media",
+      "observed": "1 severe article",
+      "expected": "none",
+      "reason": "Consumer forum thread alleges non-delivery scam.",
+      "evidence": [
+        {
+          "source": "crustdata:/web/search",
+          "url": "https://www.reddit.com/r/IndiaInvestments/comments/shopfast",
+          "quote": "Paid 12k, never got my order, site is a scam"
+        }
+      ]
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "status": "PASS",
+      "severity": "H",
+      "label": "Business on sanctions list",
+      "observed": "best score 0.12",
+      "expected": "< 0.7",
+      "reason": "No sanctions match.",
+      "evidence": [
+        {
+          "source": "sanctions-db",
+          "quote": "No candidate above 0.7"
+        }
+      ]
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "status": "FAIL",
+      "severity": "H",
+      "label": "Shared contact details",
+      "observed": "phone shared with a rejected application",
+      "expected": "unique",
+      "reason": "Phone number matches a previously rejected applicant.",
+      "evidence": [
+        {
+          "source": "trustgate-db",
+          "quote": "phone +91-90000-00099 also on application \"LuxeKart Traders\" (REJECT)"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "status": "WARN",
+      "severity": "M",
+      "label": "Shared tracking IDs",
+      "observed": "GTM-5XK2LQ",
+      "expected": "unique",
+      "reason": "Same Tag Manager ID seen on another applicant site.",
+      "evidence": [
+        {
+          "source": "website",
+          "quote": "GTM-5XK2LQ"
+        }
+      ]
+    }
+  ],
+  "decision": "REJECT",
+  "trustScore": 12,
+  "summary": "ShopFast Deals has no company footprint, a 21-day-old domain contradicting its claimed 2015 founding, and sells counterfeit watches. Its phone number matches a previously rejected application and a forum thread alleges non-delivery fraud.",
+  "humanChecklist": [
+    "Confirm the linked rejected application (LuxeKart Traders) belongs to the same operator."
+  ],
+  "reasons": [
+    "B2",
+    "C2",
+    "R1",
+    "N1"
+  ],
+  "investigation": [
+    {
+      "index": 1,
+      "tool": "crustdata_web_search",
+      "input": {
+        "query": "ShopFast Deals scam"
+      },
+      "flag": "R1",
+      "found": "Forum thread confirms non-delivery complaints about this domain.",
+      "evidence": [
+        {
+          "source": "crustdata:/web/search",
+          "url": "https://www.reddit.com/r/IndiaInvestments/comments/shopfast"
+        }
+      ],
+      "ms": 1800
+    },
+    {
+      "index": 2,
+      "tool": "crustdata_person_search",
+      "input": {
+        "name": "Rakesh Menon"
+      },
+      "flag": "C5",
+      "found": "No matching person profile at any company with this name.",
+      "evidence": [
+        {
+          "source": "crustdata:/person/search",
+          "quote": "0 results"
+        }
+      ],
+      "ms": 1400
+    }
+  ],
+  "links": [
+    {
+      "applicationId": "sample-reject",
+      "otherApplicationId": "luxekart-traders",
+      "otherName": "LuxeKart Traders",
+      "otherDecision": "REJECT",
+      "sharedType": "phone",
+      "sharedValue": "+91-90000-00099"
+    },
+    {
+      "applicationId": "sample-reject",
+      "otherApplicationId": "dealzone-online",
+      "otherName": "DealZone Online",
+      "otherDecision": "REFER",
+      "sharedType": "gtm",
+      "sharedValue": "GTM-5XK2LQ"
+    }
+  ],
+  "creditsUsed": 11,
+  "creditsByProvider": {
+    "crustdata": 8,
+    "firecrawl": 3
+  },
+  "timingsMs": {
+    "identify": 640,
+    "website": 2900,
+    "news": 2100,
+    "total": 8700
+  },
+  "createdAt": "2026-12-19T09:45:00.000Z"
+}

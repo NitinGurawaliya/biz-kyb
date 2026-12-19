@@ -1,0 +1,771 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/company/identify",
+    "body": {
+      "names": [
+        "The Whole Truth Foods"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 1164,
+    "creditsUsed": "0.2",
+    "headers": {
+      "x-credits-used": "0.2",
+      "x-ratelimit-limit": "5",
+      "x-ratelimit-remaining": "3",
+      "x-ratelimit-reset": "46",
+      "content-type": "application/json"
+    }
+  },
+  "response": [
+    {
+      "matched_on": "The Whole Truth Foods",
+      "match_type": "name",
+      "matches": [
+        {
+          "confidence_score": 1,
+          "company_data": {
+            "crustdata_company_id": 622950,
+            "basic_info": {
+              "name": "The Whole Truth Foods",
+              "crustdata_company_id": 622950,
+              "primary_domain": "thewholetruthfoods.com",
+              "all_domains": [
+                "thewholetruthfoods.com"
+              ],
+              "website": "https://thewholetruthfoods.com",
+              "professional_network_url": "https://www.linkedin.com/company/thewholetruth",
+              "professional_network_id": "30873992",
+              "profile_name": "The Whole Truth Foods",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/208fe00490d48d822a7b82fd77759159cdba2f401761e7a4a8c99403acea8ccc.jpg",
+              "description": "Good food is made of good ingredients. This is the simple philosophy with which we make our products. We believe simple, homely ingredients, minimally processed, are the secret to nutritious, tasty food. So we take premium dry fruits like cashews, almonds and dates, mix them with pure cocoa for taste, and add raw, unadulterated whey for that extra boost of protein - to make these bars. These 5-6 ingredients are, literally, the only things that go into these bars. Anything else, is a strict no.no added sugarno sugar alcoholsno artificial sweetenersno preservativesno added colorno added flavorno gluten. no soy.no false claimsno half truthsno * marksJust simple, nutritionally balanced, wholesome food - that tastes yum. and nothing else.",
+              "company_type": "Privately Held",
+              "year_founded": 2019,
+              "employee_count_range": "51-200",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Food & Beverages"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 5008553,
+            "basic_info": {
+              "name": "Whole Truth Ministries",
+              "crustdata_company_id": 5008553,
+              "primary_domain": "wholetruthministries.org",
+              "all_domains": [
+                "wholetruthministries.org"
+              ],
+              "website": "https://wholetruthministries.org/",
+              "professional_network_url": "https://www.linkedin.com/company/whole-truth-ministries",
+              "professional_network_id": "11696715",
+              "profile_name": "Whole Truth Ministries",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/5aa22623a26370c8c72929641824f0788db9a3e7d86ab04da572900fe09f3ace.jpg",
+              "description": "Whole Truth Ministries' mission is to take a holistic approach to recovery providing housing and services for those who suffer from addiction. We believe every aspect of recovery is important to personal growth and to successfully transition back into society as a productive member.Our vision is that one day, every addict will have a safe space to live, fellowship and work toward recovery while learning new personal and professional skills to take with them to successfully re-enter society.Located near Dayton, Ohio, Whole Truth Ministries provides housing and recovery services to those suffering from addiction. The Whole Truth approach is a holistic one. We believe every area is important to growth and to be successful in transitioning back into society as a productive member. We require all residents to attend in-house and out-of-house Narcotics Anonymous, Alcoholics Anonymous, and/or Celebrate Recovery group meetings on a daily basis. This is a faith based program and teaching residents about the importance of a higher power in their lives restores hope for their future. Our Recovery Model focuses on three important steps: 1) Introduction to the 12-step recovery program, 2) Skills training including workforce re-entry, personal finance and education, and 3) Parenting and relationship mentoring focused on rebuilding and nurturing personal relationships. We agree with Charles Eames who once said, \"We believe addiction affects not only the addict, but the entire family\".",
+              "company_type": "Nonprofit",
+              "year_founded": 2015,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Non-profit Organizations",
+                "Consumer Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 64909931,
+            "basic_info": {
+              "name": "Whole Truth Church",
+              "crustdata_company_id": 64909931,
+              "primary_domain": "wholetruthchurch.com",
+              "all_domains": [
+                "wholetruthchurch.com"
+              ],
+              "website": "http://wholetruthchurch.com",
+              "professional_network_url": "https://www.linkedin.com/company/whole-truth-church",
+              "professional_network_id": "4744455",
+              "profile_name": "Whole Truth Church",
+              "logo_permalink": null,
+              "description": "Whole Truth Church is a food production company based out of 815 Little York Rd, Houston, Texas, United States.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Food and Beverage Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 19810141,
+            "basic_info": {
+              "name": "Whole Truth Media",
+              "crustdata_company_id": 19810141,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "https://wa.link/8etugk",
+              "professional_network_url": "https://www.linkedin.com/company/wholetruthmedia",
+              "professional_network_id": "99980191",
+              "profile_name": "Whole Truth Media",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/a1ef334aaf1ea338f875553a3ea5c348e1ebdbbaaae0cb0d9a371da3d3d111bb.jpg",
+              "description": "\"Welcome to BOMBAY FILMS, where creativity takes flight and stories come alive through the magic of visual narrative. We're more than a video production company—we're curators of captivating tales, weaving emotions into every frame.Here, we craft experiences that transcend screens, breathing life into visions and transforming concepts into cinematic realities. Our passion fuels innovation, merging cutting-edge technology with artistic finesse to craft compelling visual journeys.From ideation to execution, we're your partners in bringing ideas to life. Our collaborative approach blends expertise with imagination, ensuring each project bears the hallmark of excellence and authenticity.We have worked on various genres like ADs, BTS, Corporate Films, DVCs, Music Videos, Music Festivals, Fashion, Fitness and many more.If you have something in mind, we would love to discuss it over a coffee with you.",
+              "company_type": "Sole Proprietorship",
+              "year_founded": 2024,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Media Production",
+                "Movies, Videos, and Sound",
+                "Media and Telecommunications",
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 27186453,
+            "basic_info": {
+              "name": "Whole Truth Temple",
+              "crustdata_company_id": 27186453,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/whole-truth-temple",
+              "professional_network_id": "8473437",
+              "profile_name": "Whole Truth Temple",
+              "logo_permalink": null,
+              "description": "Whole Truth Temple is a human resources company based out of 8 Norfolk St, Springfield, Massachusetts, United States.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Human Resources Services",
+                "Business Consulting and Services",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1898720,
+            "basic_info": {
+              "name": "The Whole Person",
+              "crustdata_company_id": 1898720,
+              "primary_domain": "thewholeperson.org",
+              "all_domains": [
+                "thewholeperson.org"
+              ],
+              "website": "http://www.thewholeperson.org",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-person",
+              "professional_network_id": "683242",
+              "profile_name": "The Whole Person",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/49e739b87a93f10a8b10dc998f9ece97a651c60270add770c0c84388e71f6793.jpg",
+              "description": "MissionThe Whole Person connects people with disabilities to the resources they need by supporting independent choice and advocating for positive change in the community.Vision StatementThe Whole Person envisions a fully accessible community where opportunities and choices are not limited by disability.DescriptionThe Whole Person is a Center for Independent Living Founded in 1978. We are a private, non-residential, nonprofit corporation providing a full range of community-based services for people with disabilities in the Kansas City Metro Area.Accreditation 2017-2020:The Whole Person, Inc., has been accredited by CARF International for a period of three years. CARF shared with us, \"This achievement is an indication of your organization’s dedication and commitment to improving the quality of the lives of the persons served. Services, personnel, and documentation clearly indicate an established pattern of practice excellence. Your organization should take pride in achieving this high level of accreditation.\" CARF International is an independent, nonprofit accreditor of health and human services. www.carf.orgSocial Media:Facebook at  https://www.facebook.com/TheWholePersonTwitter:  WholePersonKC",
+              "company_type": "Nonprofit",
+              "year_founded": 1978,
+              "employee_count_range": "51-200",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Non-profit Organizations",
+                "Consumer Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 12690031,
+            "basic_info": {
+              "name": "Whole Truth Gospel Church",
+              "crustdata_company_id": 12690031,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/whole-truth-gospel-church",
+              "professional_network_id": "8004502",
+              "profile_name": "Whole Truth Gospel Church",
+              "logo_permalink": null,
+              "description": "Whole Truth Gospel Church is a higher education company based out of 524 2nd St, Earle, Arkansas, United States.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Higher Education",
+                "Education"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 12489393,
+            "basic_info": {
+              "name": "The Whole",
+              "crustdata_company_id": 12489393,
+              "primary_domain": "thewhole.io",
+              "all_domains": [
+                "thewhole.io"
+              ],
+              "website": "https://www.thewhole.io",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole",
+              "professional_network_id": "73407071",
+              "profile_name": "The Whole",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/f0b8b0c2eae386467209afe6936b92e5d32ea3f1cfc25612914b9f77f29f5aff.jpg",
+              "description": "Social Engineering Research & Awareness Development by Social Engineer James Linton.",
+              "company_type": "Privately Held",
+              "year_founded": 2021,
+              "employee_count_range": "2-10",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "E-Learning Providers",
+                "Education"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 74454092,
+            "basic_info": {
+              "name": "Whole Truth Communications, LLC",
+              "crustdata_company_id": 74454092,
+              "primary_domain": "wholetruthcommunications.com",
+              "all_domains": [
+                "wholetruthcommunications.com"
+              ],
+              "website": "https://wholetruthcommunications.com/",
+              "professional_network_url": "https://www.linkedin.com/company/whole-truth-communications-llc",
+              "professional_network_id": "129494092",
+              "profile_name": "Whole Truth Communications, LLC",
+              "logo_permalink": null,
+              "description": "You are a treasure within your community, and once people discover what you offer, they truly fall in love and eagerly share their experiences with others.Yet, you aspire for greater visibility. You understand that for your vision to flourish, it’s crucial not only to create delightful experiences for others to enjoy their lives, but also to consistently communicate your message with a strategy. By delivering an outstanding experience, you establish a strong foundation for building audience loyalty and supporting their growth in ameaningful and ongoing way. When paired with authentic promotion, you recognize that you could have the secret formula for aligned expansion of your brand - and that is worldly impact one step at a time.",
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Marketing Services",
+                "Business Consulting and Services",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 29062663,
+            "basic_info": {
+              "name": "Whole Truth Gospel Ministry",
+              "crustdata_company_id": 29062663,
+              "primary_domain": "wholegospelministries.com",
+              "all_domains": [
+                "wholegospelministries.com"
+              ],
+              "website": "http://wholegospelministries.com/",
+              "professional_network_url": "https://www.linkedin.com/company/whole-truth-gospel-ministry",
+              "professional_network_id": "8367334",
+              "profile_name": "Whole Truth Gospel Ministry",
+              "logo_permalink": null,
+              "description": "Whole Truth Gospel Ministry is a religious institutions company based out of 415 W Torrance Blvd, Carson, CA, United States.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Religious Institutions",
+                "Consumer Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 25418127,
+            "basic_info": {
+              "name": "The Whole Point",
+              "crustdata_company_id": 25418127,
+              "primary_domain": "thewholepoint.co.uk",
+              "all_domains": [
+                "thewholepoint.co.uk"
+              ],
+              "website": "http://www.thewholepoint.co.uk",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-point-uk",
+              "professional_network_id": "110137049",
+              "profile_name": "The Whole Point",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/cf71bf64b69cbdceeee0d87e933414f737a12dbf55ea91bea959d8b2dab4b56f.jpg",
+              "description": "The Whole Point is a government aligned initiative to increase funding to women-led businesses. Backed by data, our transparent and connected ecosystem of support intends to prove that when you back women, the whole economy grows. Working across 5 cities, unlocking innovation, sharing prosperity and making inclusion so normal it stops needing a label.",
+              "company_type": "Nonprofit",
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Non-profit Organizations",
+                "Consumer Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 1304835,
+            "basic_info": {
+              "name": "The Whole Group",
+              "crustdata_company_id": 1304835,
+              "primary_domain": "thewholegroup.com",
+              "all_domains": [
+                "thewholegroup.com"
+              ],
+              "website": "http://www.thewholegroup.com",
+              "professional_network_url": "https://www.linkedin.com/company/thewholegroup",
+              "professional_network_id": "94246811",
+              "profile_name": "The Whole Group",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/d94d7d5d4eaddf895781e1a5e7123ed005f2ba430023604eccb436d81259965c.jpg",
+              "description": "The Whole Group is your path to AI-powered business transformation.Transform your business into an AI-powered competitive advantage in just 90 days. While others debate AI strategy, we build working agentic solutions that deliver measurable results fast.We help global enterprises reimagine growth, revenue, and service by deploying agentic workflows that deliver outcomes in weeks, not years. Our focus goes beyond automation, we design frameworks and solutions that anticipate, optimize, and scale operations across the customer, revenue, and finance lifecycle. With AI as the driver and ServiceNow as a key platform, we enable enterprises to unlock new business models and stay ahead of change.What We DoWe provide AI frameworks, workflows, and consulting services to rapidly deploy agentic CRM, Lead-to-Cash, and Business Services. Our proven approach doesn’t just automate, it anticipates, optimizes, and scales operations.At the core is DeployNow, our composable deployment framework that ensures rapid adoption, minimal technical debt, and a clear path to measurable ROI.Our AdvantageLightning-fast execution: 90-day deployments vs. 12–18 month traditional timelinesAgentic business models: Proprietary AI capabilities competitors cannot replicateEnterprise-grade reliability: Built on Anthropic AI and ServiceNow platformsGuaranteed ROI: Real results, not just incremental improvementsWith global hubs in the US and Europe and a culture built around continuous growth, The Whole Group is scaling the next generation of AI-first consultants and builders. We are here to help you transform your business into an AI-powered competitive advantage.",
+              "company_type": "Privately Held",
+              "year_founded": 2022,
+              "employee_count_range": "51-200",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Business Consulting and Services",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 5692027,
+            "basic_info": {
+              "name": "The Whole Digidoodle",
+              "crustdata_company_id": 5692027,
+              "primary_domain": "thewholedigidoodle.com",
+              "all_domains": [
+                "thewholedigidoodle.com"
+              ],
+              "website": "https://www.thewholedigidoodle.com/",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-digidoodle",
+              "professional_network_id": "13253185",
+              "profile_name": "The Whole Digidoodle",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0a49ebd53cf25624c76cdd2c92f36dfc4e84f047d15ea5d4f288dbcc9a2fa966.jpg",
+              "description": "🚀 The Whole Digidoodle | Driving Digital Success with AI & MLThe Whole Digidoodle, we are redefining digital innovation with the power of Artificial Intelligence (AI) and Machine Learning (ML). As a forward-thinking technology partner, we help start-ups, SMEs, and enterprises build future-ready applications that drive growth, efficiency, and customer engagement. 💡 What We Do:      * Web & Mobile App Development      * Custom Software Solutions      * AI & ML-Powered Applications      * Digital Marketing & SEO      * CMS & API Development🌍 With 25+ skilled professionals and a track record of delivering 100+ successful projects, we combine creativity, technology, and strategy to craft smart, scalable, and cost-effective solutions. 🤝 Our mission is simple: to empower businesses with technology that not only solves today’s challenges but also prepares them for tomorrow. 📩 Let’s connect and explore how we can transform your ideas into intelligent digital experiences!",
+              "company_type": "Partnership",
+              "year_founded": 2013,
+              "employee_count_range": "11-50",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "IT Services and IT Consulting",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 73624899,
+            "basic_info": {
+              "name": "The Whole",
+              "crustdata_company_id": 73624899,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/thewh0le",
+              "professional_network_id": "94814188",
+              "profile_name": "The Whole",
+              "logo_permalink": null,
+              "description": null,
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Information Services",
+                "Technology, Information and Internet",
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 956553,
+            "basic_info": {
+              "name": "The Whole Caboodle",
+              "crustdata_company_id": 956553,
+              "primary_domain": "thewholecaboodle.com",
+              "all_domains": [
+                "thewholecaboodle.com"
+              ],
+              "website": "http://www.thewholecaboodle.com",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-caboodle",
+              "professional_network_id": "2343952",
+              "profile_name": "The Whole Caboodle",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/987044b9216e84853e16f16e8a0332088a04fad0e84bedfca5c24279aef1adc6.jpg",
+              "description": "The Whole Caboodle | Automotive Digital Marketing AgencyEst. 1994 | Harrogate, North YorkshireWe are a full-service digital marketing agency specialising in the automotive sector - and we have been since day one. Over 30 years of automotive focus means we understand your world: manufacturer requirements, live stock feeds, finance integration, aftersales, Motability, and the relentless drive to move metal.What We DoAI-Powered Websites  - Our flagship CaboodleCode platform delivers dynamic, personalised car dealer websites powered by machine learning. Real-time content personalisation, automated offer updates, on-site remarketing, and lead identification, built mobile-first for today's car buyer.Online Events - New car, used car, aftersales and Motability online events that generate serious, measurable returns. First launched in 2013 and refined ever since to create the most powerful online event platform on the market.AI Agents - Inbound and outbound AI voice agents and web-based assistants that handle enquiries, personalise outreach, and guide customers to conversion. Your brand, working around the clock.Autometrica & Stock Portal - Smart data and stock management solutions designed specifically for dealerships.Media - Precision digital marketing and PPC with expert management across Google Ads, Meta, Microsoft and Reddit, alongside traditional media and the latest OOH innovations, that put your brand in front of the right audience at the right moment.Complete Marketing Agency - Design, email, SMS, SEO, campaign management and strategy. Everything under one roof and provided by automotive specialists.Whether you're a single-site dealer or a large multi-franchise group, we tailor every solution to your specific needs. We don't just work for our clients, we work with them, as a true extension of their team.",
+              "company_type": "Privately Held",
+              "year_founded": 1994,
+              "employee_count_range": "11-50",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Advertising Services",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 12574920,
+            "basic_info": {
+              "name": "The Whole Physician",
+              "crustdata_company_id": 12574920,
+              "primary_domain": "thewholephysician.com",
+              "all_domains": [
+                "thewholephysician.com"
+              ],
+              "website": "http://www.thewholephysician.com",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-physician",
+              "professional_network_id": "80492147",
+              "profile_name": "The Whole Physician",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0312ade8200920bce7ae49d742ec20f8bf41806da8df14f72f00b91e2d2ebca4.jpg",
+              "description": "We are 3 Board Certified Emergency Medicine physicians who have gained certifications in physician health and wellness coaching.  The training we have obtained changed our lives and we are so excited to share it with our colleagues to improve work, home and life balance to fight back against burnout! We are getting our happy back and we want you to as well!!",
+              "company_type": "Partnership",
+              "year_founded": 2021,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Wellness and Fitness Services",
+                "Recreational Facilities",
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 12797775,
+            "basic_info": {
+              "name": "The Whole Nine",
+              "crustdata_company_id": 12797775,
+              "primary_domain": "thewholenine.co.uk",
+              "all_domains": [
+                "thewholenine.co.uk"
+              ],
+              "website": "http://www.thewholenine.co.uk",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-nine",
+              "professional_network_id": "99499982",
+              "profile_name": "The Whole Nine",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/31fdf4c91538e992c1ef5f0172e8ea90514794ba87915250981d52b939aef162.jpg",
+              "description": "The Whole Nine helps construction, FM and built-environment businesses win more of the right work: sharper strategy, stronger bids, better presentations, and bid teams that perform.We look across the entire work-winning continuum, treating it as nine distinct stages, and work across as many of them as each client needs. The best outcomes come from addressing both the symptoms and the causes: improving the bid in front of you, and the way your business wins work.Nine disciplines. One continuum.Branding and Identity: a public face that wins trustOffering: value propositions and win themes that make clients want to know moreAudience and Market: sector strategy, market intelligence and new-sector entryCommunication Strategy and Channels: the right voice, in the right placesMarketing Tech Stack: tools and AI-enabled workflows that save timeGrowth Strategy, Sales Enablement and Lead Generation: a pipeline worth bidding forPursuit: early engagement and capture planning, because most bids are won or lost before the tender arrivesWork Winning and Bids: bid strategy, writing, reviews and full bid management for frameworks and single projects, public and private, plus interview coaching and bid designAfter Sales and Continuous Improvement: debriefs, maturity benchmarking and building bid teams that performWho we work withTier 1 and regional contractors; specialist, fit-out, M&E and modular contractors; FM providers; built-environment consultancies; and businesses selling into construction.Track recordOver £5 billion in successful bids and pitches across construction, fit-out, data centres and high tech, public sector frameworks, education, professional services, real estate development, creative industries and major infrastructure.How to startMany clients start with a fixed-scope piece of work, such as a Bid Maturity Benchmark, tender review or interview coaching day. Get in touch to talk about your next opportunity.",
+              "company_type": "Privately Held",
+              "year_founded": 2023,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Business Consulting and Services",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 65771376,
+            "basic_info": {
+              "name": "The Whole Point",
+              "crustdata_company_id": 65771376,
+              "primary_domain": "thewholepoint.org",
+              "all_domains": [
+                "thewholepoint.org"
+              ],
+              "website": "http://www.thewholepoint.org",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-point",
+              "professional_network_id": "107863129",
+              "profile_name": "The Whole Point",
+              "logo_permalink": null,
+              "description": "The Whole Point is India’s trusted and standardised mental health clinic network delivering consistent, high-quality care across every touchpoint.One Protocol. One Standard. Delivered Everywhere.Our approach is built on clinical rigour: therapists trained and supervised until they're practice-ready, clients matched through qualified psychologist’s clinical judgment (not algorithms), and a standard of care that remains consistent whether in-clinic or online. Backed by AI-powered platforms that streamline care delivery, we're scaling access without compromising clinical excellence as we grow.We offer individual counselling rooted in evidence-based practice, corporate wellness programmes for organisations building resilient teams, psychometric assessments conducted by clinical psychologists, and professional training that equips practitioners at every career stage with real-world clinical skills..From first sessions to long-term therapeutic relationships, we support individuals, organisations, universities, and mental health practitioners through every stage of their journey — whether that's accessing care, building workplace resilience, training the next generation of professionals, or advancing clinical practice.We're building what mental healthcare in India deserves — a system built on trust, consistency, and clinical excellence.",
+              "company_type": "Privately Held",
+              "year_founded": 2021,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Mental Health Care",
+                "Medical Practices",
+                "Hospitals and Health Care"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 71615691,
+            "basic_info": {
+              "name": "The Whole Veterinarian",
+              "crustdata_company_id": 71615691,
+              "primary_domain": "thewholeveterinarian.com",
+              "all_domains": [
+                "thewholeveterinarian.com"
+              ],
+              "website": "http://www.thewholeveterinarian.com",
+              "professional_network_url": "https://www.linkedin.com/company/thewholeveterinarian",
+              "professional_network_id": "69464488",
+              "profile_name": "The Whole Veterinarian",
+              "logo_permalink": null,
+              "description": "A podcast that aims to guide veterinarians to discover new ideas in personal development and finance. I want to help other vets find more joy in their day-to-day lives through self-education!",
+              "company_type": "Self-Employed",
+              "year_founded": 2020,
+              "employee_count_range": "myself only",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Online Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 8023300,
+            "basic_info": {
+              "name": "The Whole Purpose",
+              "crustdata_company_id": 8023300,
+              "primary_domain": "thewholepurpose.com",
+              "all_domains": [
+                "thewholepurpose.com"
+              ],
+              "website": "http://thewholepurpose.com",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-purpose",
+              "professional_network_id": "5235009",
+              "profile_name": "The Whole Purpose",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/25c92f180c86278974d0ebd1d3b6f2a8800cfa499251409780f0645e11148781.jpg",
+              "description": "The Whole Purpose builds customized, high-impact and integrative programs for individuals and corporations that provide a comprehensive approach to Mindful Wellness through a balanced lifestyle based on nutrition, fitness, emotional well-being and conscious communication.Mindful Wellness supports optimal well-being through nutrition, fitness and stress-reduction, resulting in a balanced and healthy lifestyle.Conscious Communication is the ability to clearly and effectively communicate ideas and needs, establish and maintain healthy relationships, develop active listening skills, turn conflict into cooperation — improving the quality of professional and personal relationships.The integration of these two highly effective systems produces sustainable solutions by creating a pathway of enhanced well-being, increased productivity and a healthier and happier quality of life.",
+              "company_type": "Public Company",
+              "year_founded": 2012,
+              "employee_count_range": "2-10",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Wellness and Fitness Services",
+                "Recreational Facilities",
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 14028118,
+            "basic_info": {
+              "name": "WHOLE TRUTH APOSTOLIC FAITH ASSEMBLY",
+              "crustdata_company_id": 14028118,
+              "primary_domain": "wholetruthchurch.com",
+              "all_domains": [
+                "wholetruthchurch.com"
+              ],
+              "website": "http://wholetruthchurch.com",
+              "professional_network_url": "https://www.linkedin.com/company/whole-truth-apostolic-faith-assembly",
+              "professional_network_id": "15476492",
+              "profile_name": "WHOLE TRUTH APOSTOLIC FAITH ASSEMBLY",
+              "logo_permalink": null,
+              "description": "WHOLE TRUTH APOSTOLIC FAITH ASSEMBLY is a company based out of 901 S 19TH ST, LAFAYETTE, Indiana, United States.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 4140108,
+            "basic_info": {
+              "name": "The Whole Spiel",
+              "crustdata_company_id": 4140108,
+              "primary_domain": "wholespiel.com",
+              "all_domains": [
+                "wholespiel.com"
+              ],
+              "website": "http://www.wholespiel.com",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-spiel",
+              "professional_network_id": "76566333",
+              "profile_name": "The Whole Spiel",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c8feeef99d0e34a3173ae4a771746f753549e51eb37db0ab5e1e4761118b8409.jpg",
+              "description": "The Whole Spiel is an Entertainment, Media and Technology Company headquartered in Berlin and Los Angeles.",
+              "company_type": "Public Company",
+              "year_founded": 2021,
+              "employee_count_range": "2-10",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 8227780,
+            "basic_info": {
+              "name": "The Whole You",
+              "crustdata_company_id": 8227780,
+              "primary_domain": "the-whole-you.com",
+              "all_domains": [
+                "the-whole-you.com"
+              ],
+              "website": "http://the-whole-you.com",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-you-journey",
+              "professional_network_id": "104029944",
+              "profile_name": "The Whole You",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/33b155fa3bfe8240a09274cfaa9a0b50b129e8ea5c7f3cd0137fb4d3b86b900d.jpg",
+              "description": "The Whole You is an inspiring personal enrichment program and community that makes it easy to discover and live your most purposeful life.💫 Coaching & Community to Catalyze Meaning💡 Pave Your Path of Purpose Now!",
+              "company_type": "Privately Held",
+              "year_founded": 2023,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Professional Training and Coaching",
+                "Education"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 4610590,
+            "basic_info": {
+              "name": "The Whole Thread",
+              "crustdata_company_id": 4610590,
+              "primary_domain": "thewholethread.com",
+              "all_domains": [
+                "thewholethread.com"
+              ],
+              "website": "https://www.thewholethread.com",
+              "professional_network_url": "https://www.linkedin.com/company/thewholethread",
+              "professional_network_id": "72716330",
+              "profile_name": "The Whole Thread",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/bef9a722ad9dcc01512402cfeb465b08d5e14468c415eabaa0ac0de3fcd83dfc.jpg",
+              "description": "The Whole Thread is an upcoming business accumulating artists from all around the world to showcase their products for the people. From distinct designs to finely-tailor made apparel, we promise you great quality and service.We at The Whole Thread have the sole philosophy of connecting the creator to the enthusiasts. We cater you with the products which are par excellence, and are also obliged not just to keep you trendy but also make you a trendsetter. We allow you to conveniently shop from the safety of your house and enjoy the luxury of best quality and astounding designs. The Whole Thread believes in giving back to the society and community we live in. As the current situation goes on we sworn to give all our proceedings to the charity and help in making the underprivileged experience all the privileges in our due capacity.",
+              "company_type": "Partnership",
+              "year_founded": 2021,
+              "employee_count_range": "11-50",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Retail Apparel and Fashion",
+                "Retail"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 14893680,
+            "basic_info": {
+              "name": "The Whole Kitchen",
+              "crustdata_company_id": 14893680,
+              "primary_domain": "thewholekitchen.com.sg",
+              "all_domains": [
+                "thewholekitchen.com.sg"
+              ],
+              "website": "http://www.thewholekitchen.com.sg",
+              "professional_network_url": "https://www.linkedin.com/company/the-whole-kitchen-pte.-ltd.",
+              "professional_network_id": "13188276",
+              "profile_name": "The Whole Kitchen",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/4c4ae790f4d6765d30af4bbb8de1fb142a35dbc3c3d6fb9281448221a71fbfaa.jpg",
+              "description": "Gourmet, wholesome, healthy food made fresh in Singapore from premium whole food ingredients. Always gluten free, refined sugar free, low sugar, nutritious, free from additives & preservatives and delicious!",
+              "company_type": "Privately Held",
+              "year_founded": 2015,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Food & Beverages"
+              ]
+            },
+            "social_profiles": null
+          }
+        }
+      ]
+    }
+  ]
+}

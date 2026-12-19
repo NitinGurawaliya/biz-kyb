@@ -1,0 +1,50 @@
+{
+  "_request": {
+    "label": "default (project+location)",
+    "settings": {
+      "project": "<env>",
+      "location": "global",
+      "baseURL": "<default>"
+    },
+    "model": "gemini-3-flash-preview"
+  },
+  "_meta": {
+    "elapsedMs": 3911,
+    "usage": {
+      "inputTokens": 99,
+      "inputTokenDetails": {
+        "noCacheTokens": 99,
+        "cacheReadTokens": 0
+      },
+      "outputTokens": 326,
+      "outputTokenDetails": {
+        "textTokens": 13,
+        "reasoningTokens": 313
+      },
+      "totalTokens": 425,
+      "raw": {
+        "thoughtsTokenCount": 313,
+        "promptTokenCount": 99,
+        "candidatesTokenCount": 13,
+        "totalTokenCount": 425,
+        "trafficType": "ON_DEMAND",
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 99
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13
+          }
+        ]
+      }
+    }
+  },
+  "response": {
+    "category": "Personal Care",
+    "isEcommerce": true
+  }
+}

@@ -1,0 +1,759 @@
+{
+  "id": "case_9738f7b6bf3c4aac",
+  "links": [],
+  "entity": {
+    "name": "boAt Lifestyle",
+    "found": true,
+    "domain": "boat-lifestyle.com",
+    "evidence": [
+      {
+        "quote": "domain boat-lifestyle.com -> \"boAt Lifestyle\" (id 628835, boat-lifestyle.com, confidence 1)",
+        "source": "crustdata:/company/identify"
+      },
+      {
+        "quote": "brand \"boAt\" -> \"boAt Lifestyle\" (id 628835, boat-lifestyle.com, confidence 0.8)",
+        "source": "crustdata:/company/identify"
+      }
+    ],
+    "companyId": 628835,
+    "matchedBy": "both",
+    "confidence": "high",
+    "nameCompanyId": 628835,
+    "domainCompanyId": 628835
+  },
+  "reasons": [
+    "B3"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found boAt Lifestyle (boat-lifestyle.com) with high confidence, matched by both",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain boat-lifestyle.com -> \"boAt Lifestyle\" (id 628835, boat-lifestyle.com, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"boAt\" -> \"boAt Lifestyle\" (id 628835, boat-lifestyle.com, confidence 0.8)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "boAt Lifestyle",
+        "domain": "boat-lifestyle.com",
+        "companyId": 628835,
+        "confidence": "high"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Name and domain both resolve to boAt Lifestyle",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "domain boat-lifestyle.com -> \"boAt Lifestyle\" (id 628835, boat-lifestyle.com, confidence 1)",
+          "source": "crustdata:/company/identify"
+        },
+        {
+          "quote": "brand \"boAt\" -> \"boAt Lifestyle\" (id 628835, boat-lifestyle.com, confidence 0.8)",
+          "source": "crustdata:/company/identify"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": {
+        "nameCompanyId": 628835,
+        "domainCompanyId": 628835
+      },
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain boat-lifestyle.com matches website boat-lifestyle.com",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: test-onboarding@boat-lifestyle.com",
+          "source": "application"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "boat-lifestyle.com",
+        "websiteDomain": "boat-lifestyle.com"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.boat-lifestyle.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://www.boat-lifestyle.com/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain is 4583 days old",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/boat-lifestyle.com",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Older than 183 days",
+      "observed": {
+        "registeredAt": "2014-06-01T07:06:56Z",
+        "domainAgeDays": 4583
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Crustdata shows 1766 employees with no collapse",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.boAt-lifestyle.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "headcount": 1766
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "7,890,565 monthly visits",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.boAt-lifestyle.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": {
+        "monthlyVisits": 7890565
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "Last activity on 2026-12-01",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.boAt-lifestyle.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": {
+        "lastActivityDate": "2026-12-01"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "No dormant-then-revived pattern. Headcount is 1766 (2026-11), above 2",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.boAt-lifestyle.com",
+          "quote": "Headcount 1766 at 2026-11; founded 2016",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2016,
+        "dormantMonths": 0,
+        "latestHeadcount": 1766
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 1,200 employees vs 1,766 observed on Crustdata (0.7×)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.boAt-lifestyle.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 0.7,
+        "claimed": 1200,
+        "observed": 1766
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claimed founded 2016 vs 2016 on Crustdata (0 years apart)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.boAt-lifestyle.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "diffYears": 0,
+        "claimedYear": 2016,
+        "observedYear": 2016
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "http://www.boAt-lifestyle.com",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Applicant did not claim a monthly volume",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "All 2 founder(s) found and currently at this company",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.linkedin.com/in/aman-gupta-7217a515",
+          "quote": "Aman Gupta: Co-Founder, Promoter and Director at boAt Lifestyle",
+          "source": "crustdata:/person/search"
+        },
+        {
+          "url": "https://www.linkedin.com/in/sameer-mehta-16233318",
+          "quote": "Sameer Mehta: Co-Founder & Chief product officer at boAt",
+          "source": "crustdata:/person/search"
+        }
+      ],
+      "expected": "Each founder found and currently at this company",
+      "observed": {
+        "founders": [
+          {
+            "name": "Aman Gupta",
+            "found": true,
+            "currentCompany": "boAt Lifestyle",
+            "currentlyAtCompany": true
+          },
+          {
+            "name": "Sameer Mehta",
+            "found": true,
+            "currentCompany": "boAt",
+            "currentlyAtCompany": true
+          }
+        ]
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Consumer electronics including audio devices, smartwatches, and personal care appliances, consistent with the declared \"Consumer electronics (audio, wearables)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "True Wireless Earbuds",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Smart Watches",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Wireless Speakers",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Soundbars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Power Banks",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Dashcams",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Projectors",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Trimmers",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Consumer electronics (audio, wearables)\"",
+      "observed": {
+        "actualCategory": "Consumer electronics including audio devices, smartwatches, and personal care appliances",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "True Wireless Earbuds",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Smart Watches",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Wireless Speakers",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Soundbars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Power Banks",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Dashcams",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Projectors",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Trimmers",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "Missing policy pages: contact",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://www.boat-lifestyle.com/pages/return-policy",
+          "source": "website"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com/pages/terms-of-use",
+          "source": "website"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com/pages/privacy-policy",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": false,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website lists contact details and an address",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "careers@imaginemarketingindia.com",
+          "source": "website"
+        },
+        {
+          "quote": "info@imaginemarketingindia.com",
+          "source": "website"
+        },
+        {
+          "quote": "grievance.officer@imaginemarketingindia.com",
+          "source": "website"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 3,
+        "phones": 1,
+        "addresses": 3
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "True Wireless Earbuds",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Smart Watches",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Wireless Speakers",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Soundbars",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Power Banks",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Dashcams",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Projectors",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "quote": "Trimmers",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Consumer electronics including audio devices, smartwatches, and personal care appliances",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Consumer electronics (audio, wearables)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Consumer electronics including audio devices, smartwatches, and personal care appliances (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://www.boat-lifestyle.com/",
+          "quote": "True Wireless Earbuds",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Consumer electronics including audio devices, smartwatches, and personal care appliances",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No severe or regulator coverage; 2 minor complaint item(s), normal for a business with about 1766 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.google.com/goto?url=CAESvAEBxCJF16P3uuDDBG8NPSB1o-OR0f5d1-Iu6uohGdr4NFO5V8Jv-8u-GDYX9rchJdNlmFjBXG-PQ0dvDp4bov3_hftjOwZlXiHrCn3-DfQL4NJaZ9herc7RmNZavoNFdtbWmqNHkeW1BYXrPGO1VK14b5stWC4bHNsee-p38BvYhUM8FsJtnvz2WGYPeBP42pF9khwW4WrRzvGV8ZbdYcmZ8JTqkEZECG8j5PBAsDl5VD8wYHiBi977YbemZw",
+          "quote": "boAt Customer Service Failure: 42+ Days of Refund Delay",
+          "source": "gemini:classifyNews"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESqAEBxCJF14233GZn6SldA22waKeHv_wtJX8NSlbt-KNz6-uCjB__XGeM66jTS9QvnfCtAwP-H6X6PiVY_4gewvsBTSvLieGKa1xGv7uBzYVD58Rz6KqhJvC--M7vTfc6jTKXSgWkn8Meol_uSKz4vjb6QNFUnk-6140bx7DmtYRvsuje4G5HcKt4CoJPdtqqAC_HzW9K27R8ybyoQV966GSp-N1fmD1xbHk",
+          "quote": "Seller on invoice: Imagine Marketing Limited – D2C. Existing boAt complaint reference: 70293955. NCH grievance: Registered",
+          "source": "gemini:classifyNews"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 2,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "5 complaint post(s) found, normal background for a business with about 1766 staff",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://www.reddit.com/r/boating/comments/1j5s0eu/is_this_buyer_trying_to_scam_me/",
+          "quote": "Is this buyer trying to scam me? : r/boating",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.reddit.com/r/IsThisAScamIndia/comments/1x9uh2d/is_this_a_scam_not_real_boat/",
+          "quote": "Is this a scam? Not real boat : r/IsThisAScamIndia",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.reddit.com/r/Scams/comments/1ssvddg/ca_certified_check_offered_to_pay_for_a_boat/",
+          "quote": "[CA] \"Certified check\" offered to pay for a boat",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESnQEBxCJF10wqDb26FXhaI1G6-Up6mM1qFlUUrjMLf4rHNzfMjfXRIk0pENosEXfIxJOA7OM6Is_In1w1onF3Ijb5wpKjuk9MIG1_13bpIdS8WHtIuEk3uIB3k61AaD1VH6OWkWT4BkiV8ginWb0KTChPrm9bgQzF2odEEi9eye71MWuWWY_2bhv6CyHF8R7RUtasjyNyoGgICSgkfzWd&gsessionid=0fW5rxEI380GzA6sZ-FPBayCptn3Usciq8p2ssPrugzVjp6IgUD3IA",
+          "quote": "Selling a Boat? Be skeptical! The scams are wild these days..",
+          "source": "crustdata:/web/search/live"
+        },
+        {
+          "url": "https://www.google.com/goto?url=CAESmAEBxCJF1xoSI0UukAno00EBGaCPc8uZJONXQDdJt84gljjm5oKcU_XHs_7Z6ZHjGGXy5GX3xnLAbjXqmy1iswEmOYX67HlAoJg49CwuWIn5uqzKuG-dG9gEAngUuAh1G6RRYpIEmcmzTe2B0EGNP6BrOcEotwurJt3Vfr0yXz-GNk1-tHEzvDEckDHVVRw7Oo2a3jkg1f4YPg&gsessionid=0fW5rxEI380GzA6sZ-FPBayCptn3Usciq8p2ssPrugzVjp6IgUD3IA",
+          "quote": "HELP! Boat purchase help possibly a scam : r/boating",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 5,
+        "headcount": 1766,
+        "scamComplaints": 5
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for boAt is approved with a trust score of 95, as the business was identified with high confidence as boAt Lifestyle (E1, E2). The website is live with a valid SSL (A1) and shows significant scale with over 7.8 million monthly visits (A4) and 1,766 employees (A3). Observed data for the headquarters, founders, and founding year aligns with the applicant's claims (C2, C3, C5). While the business category is low-risk (B6), a warning was issued for a missing contact policy page (B3). Risk signals are normal for a company of this size, with no severe or regulatory issues found (R1, R3).",
+  "decision": "APPROVE",
+  "createdAt": "2026-12-18T23:46:41.360Z",
+  "timingsMs": {
+    "news": 750,
+    "rules": 1,
+    "total": 22395,
+    "intake": 0,
+    "company": 1150,
+    "narrate": 248,
+    "network": 1008,
+    "signals": 2,
+    "website": 2410,
+    "classify": 20385,
+    "founders": 758,
+    "identify": 1256,
+    "sanctions": 2
+  },
+  "trustScore": 95,
+  "application": {
+    "id": "case_9738f7b6bf3c4aac",
+    "brand": "boAt",
+    "hqCity": "Mumbai",
+    "website": "https://www.boat-lifestyle.com",
+    "founders": [
+      {
+        "name": "Aman Gupta"
+      },
+      {
+        "name": "Sameer Mehta"
+      }
+    ],
+    "hqCountry": "India",
+    "legalName": "Imagine Marketing Limited",
+    "contactEmail": "test-onboarding@boat-lifestyle.com",
+    "contactPhone": "+91-90000-00005",
+    "claimedEmployees": 1200,
+    "declaredCategory": "Consumer electronics (audio, wearables)",
+    "claimedFoundedYear": 2016,
+    "claimedMonthlyVolumeInr": null
+  },
+  "creditsUsed": 0,
+  "humanChecklist": [
+    "B3: confirm required policies (Missing policy pages: contact)"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

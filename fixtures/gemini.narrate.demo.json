@@ -1,0 +1,13 @@
+{
+  "_request": {
+    "inputHash": "84a1d8bac845d3407e805eb0b98a9150bfc060bde1fc04824cdb437ee95c023e",
+    "model": "gemini-3-flash-preview",
+    "schema": "narrative.v1"
+  },
+  "_meta": {
+    "status": 200
+  },
+  "response": {
+    "summary": "The business Demo, operating in the electronics category, has received a decision of REFER with a trust score of 48. While signal E1 confirms the company has a matching domain, other findings raise concerns. Specifically, signal B3 indicates that no refund policy was found on the site. Most critically, signal R1 highlights an article alleging the non-delivery of customer orders. Reviewers should follow the checklist to confirm the refund policy and investigate the non-delivery allegations."
+  }
+}

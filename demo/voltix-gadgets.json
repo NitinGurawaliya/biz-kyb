@@ -1,0 +1,619 @@
+{
+  "id": "case_f0e54e2b82214c54",
+  "links": [],
+  "entity": {
+    "name": "Dormant Example Pvt Ltd",
+    "found": true,
+    "domain": "dormant-example-old.example",
+    "evidence": [
+      {
+        "quote": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+        "source": "scenario"
+      },
+      {
+        "quote": "Matched \"Dormant Example Pvt Ltd\" by legal name",
+        "source": "scenario:company"
+      }
+    ],
+    "companyId": "sim-dormant-12",
+    "matchedBy": "name",
+    "confidence": "medium",
+    "nameCompanyId": "sim-dormant-12"
+  },
+  "reasons": [
+    "A6",
+    "C1",
+    "C2",
+    "A2",
+    "A3",
+    "B4"
+  ],
+  "signals": [
+    {
+      "id": "E1",
+      "group": "E",
+      "label": "Company found",
+      "reason": "Found Dormant Example Pvt Ltd (dormant-example-old.example) with medium confidence, matched by name",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+          "source": "scenario"
+        },
+        {
+          "quote": "Matched \"Dormant Example Pvt Ltd\" by legal name",
+          "source": "scenario:company"
+        }
+      ],
+      "expected": "Domain or name resolves to a company",
+      "observed": {
+        "name": "Dormant Example Pvt Ltd",
+        "domain": "dormant-example-old.example",
+        "companyId": "sim-dormant-12",
+        "confidence": "medium"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "E2",
+      "group": "E",
+      "label": "Name and domain agree",
+      "reason": "Domain voltix-gadgets.example did not resolve to a company, so name and domain cannot be compared",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "quote": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+          "source": "scenario"
+        },
+        {
+          "quote": "Matched \"Dormant Example Pvt Ltd\" by legal name",
+          "source": "scenario:company"
+        }
+      ],
+      "expected": "Name and domain resolve to the same company",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "E3",
+      "group": "E",
+      "label": "Email matches business",
+      "reason": "Email domain voltix-gadgets.example matches website voltix-gadgets.example",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Contact email: onboarding@voltix-gadgets.example",
+          "source": "application"
+        },
+        {
+          "url": "https://voltix-gadgets.example",
+          "source": "application"
+        }
+      ],
+      "expected": "Email domain equals the website domain",
+      "observed": {
+        "emailDomain": "voltix-gadgets.example",
+        "websiteDomain": "voltix-gadgets.example"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A1",
+      "group": "A",
+      "label": "Website live",
+      "reason": "Website is live (HTTP 200) with valid SSL",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://voltix-gadgets.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "HTTP 200, valid SSL, no off-site redirect",
+      "observed": {
+        "finalUrl": "https://voltix-gadgets.example/",
+        "sslValid": true,
+        "statusCode": 200,
+        "offsiteRedirect": false
+      },
+      "severity": "H"
+    },
+    {
+      "id": "A2",
+      "group": "A",
+      "label": "Domain age",
+      "reason": "Domain registered only 40 days ago (under 90)",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/voltix-gadgets.example",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Older than 183 days",
+      "observed": {
+        "registeredAt": "2026-11-09T00:00:00Z",
+        "domainAgeDays": 40
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A3",
+      "group": "A",
+      "label": "Real headcount",
+      "reason": "Headcount fell 50% (2 on 2025-12-01 to 1) within 6 months",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Headcount above 0, no drop over 30% in 6 months",
+      "observed": {
+        "dropPct": 50,
+        "baseline": 2,
+        "headcount": 1,
+        "baselineDate": "2025-12-01"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "A4",
+      "group": "A",
+      "label": "Real web traffic",
+      "reason": "No web traffic data for this domain",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "At least 1000 monthly visits",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A5",
+      "group": "A",
+      "label": "Recent activity",
+      "reason": "No dated activity data (jobs, news or posts) available",
+      "status": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Jobs, news or posts in the last 6 months",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "A6",
+      "group": "A",
+      "label": "Dead-company takeover",
+      "reason": "Likely dead-company takeover: dormant 48 months, domain only 40 days old and website story differs from Crustdata's description (word overlap 0.00), and the business category changed from \"Paper products & stationery\" to \"Consumer electronics (earbuds, chargers, smartwatches)\"",
+      "status": "FAIL",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "quote": "Headcount ≤2 from 2022-01 to 2025-12 (48 months)",
+          "source": "crustdata:/company/enrich"
+        },
+        {
+          "quote": "Domain voltix-gadgets.example registered 2026-11-09 (40 days old)",
+          "source": "rdap"
+        },
+        {
+          "quote": "Crustdata description: \"Handmade stationery, notebooks and paper crafts studio in Pune.\"",
+          "source": "crustdata:/company/enrich"
+        },
+        {
+          "url": "https://voltix-gadgets.example/",
+          "quote": "Website says: \"Voltix Gadgets: the latest earbuds, fast chargers and smartwatches at unbeatable prices. Free shipping across India.\"",
+          "source": "website"
+        },
+        {
+          "quote": "Website category: Consumer electronics (earbuds, chargers, smartwatches); Crustdata industry: Paper products & stationery",
+          "source": "gemini:classifyWebsite"
+        }
+      ],
+      "expected": "Not (company 3+ years old, headcount <= 2 for 12+ months, then a new domain or new story)",
+      "observed": {
+        "foundedYear": 2016,
+        "domainAgeDays": 40,
+        "dormantMonths": 48,
+        "categoryChange": true,
+        "storySimilarity": 0,
+        "websiteCategory": "Consumer electronics (earbuds, chargers, smartwatches)",
+        "crustdataIndustry": "Paper products & stationery"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "C1",
+      "group": "C",
+      "label": "Employees",
+      "reason": "Claimed 25 employees vs 1 observed on Crustdata (25×)",
+      "status": "FAIL",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed ÷ observed at most 3×",
+      "observed": {
+        "ratio": 25,
+        "claimed": 25,
+        "observed": 1
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C2",
+      "group": "C",
+      "label": "Founding year",
+      "reason": "Claims founded in 2018 but the domain was registered only 40 days ago",
+      "status": "FAIL",
+      "evidence": [
+        {
+          "url": "https://rdap.org/domain/voltix-gadgets.example",
+          "source": "rdap"
+        }
+      ],
+      "expected": "Claimed year within 2 years of observed",
+      "observed": {
+        "claimedYear": 2018,
+        "domainAgeDays": 40
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C3",
+      "group": "C",
+      "label": "Location",
+      "reason": "HQ country India matches Crustdata (India)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://dormant-example-old.example",
+          "source": "crustdata:/company/enrich"
+        }
+      ],
+      "expected": "Claimed HQ country equals observed",
+      "observed": {
+        "claimed": "India",
+        "observed": "India"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "C4",
+      "group": "C",
+      "label": "Volume plausibility",
+      "reason": "Applicant did not claim a monthly volume",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Claimed monthly volume ÷ monthly visits at most ₹5,000",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "C5",
+      "group": "C",
+      "label": "Founders real",
+      "reason": "No founders listed or person search unavailable",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Each founder found and currently at this company",
+      "observed": null,
+      "severity": "M"
+    },
+    {
+      "id": "B1",
+      "group": "B",
+      "label": "Sells what it declared",
+      "reason": "Website sells Consumer electronics (earbuds, chargers, smartwatches), consistent with the declared \"Consumer electronics (earbuds, chargers, smartwatches)\"",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Voltix Gadgets: the latest earbuds, fast chargers and smartwatches at unbeatable prices. F",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://voltix-gadgets.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "Website matches declared category \"Consumer electronics (earbuds, chargers, smartwatches)\"",
+      "observed": {
+        "actualCategory": "Consumer electronics (earbuds, chargers, smartwatches)",
+        "matchesDeclared": "yes"
+      },
+      "severity": "H"
+    },
+    {
+      "id": "B2",
+      "group": "B",
+      "label": "No prohibited items",
+      "reason": "No prohibited items found on the website",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Voltix Gadgets: the latest earbuds, fast chargers and smartwatches at unbeatable prices. F",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://voltix-gadgets.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "No prohibited goods or services on the website",
+      "observed": [],
+      "severity": "H"
+    },
+    {
+      "id": "B3",
+      "group": "B",
+      "label": "Required policies",
+      "reason": "All required policy pages are present",
+      "status": "PASS",
+      "evidence": [
+        {
+          "url": "https://voltix-gadgets.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "Refund, terms, privacy and contact pages all present",
+      "observed": {
+        "terms": true,
+        "refund": true,
+        "contact": true,
+        "privacy": true
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B4",
+      "group": "B",
+      "label": "Contact details",
+      "reason": "Website is missing email or phone and postal address",
+      "status": "WARN",
+      "evidence": [
+        {
+          "url": "https://voltix-gadgets.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "Email or phone, plus a postal address, on the website",
+      "observed": {
+        "emails": 0,
+        "phones": 0,
+        "addresses": 0
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B5",
+      "group": "B",
+      "label": "Real site, not a shell",
+      "reason": "Website has real content",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Voltix Gadgets: the latest earbuds, fast chargers and smartwatches at unbeatable prices. F",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://voltix-gadgets.example/",
+          "source": "website"
+        }
+      ],
+      "expected": "A working site with real content",
+      "observed": {
+        "isPlaceholder": false
+      },
+      "severity": "M"
+    },
+    {
+      "id": "B6",
+      "group": "B",
+      "label": "Industry risk tier",
+      "reason": "Low-risk category: Consumer electronics (earbuds, chargers, smartwatches)",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "Declared category: Consumer electronics (earbuds, chargers, smartwatches)",
+          "source": "application"
+        },
+        {
+          "quote": "Website category: Consumer electronics (earbuds, chargers, smartwatches) (risk tier low)",
+          "source": "gemini:classifyWebsite"
+        },
+        {
+          "url": "https://voltix-gadgets.example/",
+          "quote": "Voltix Gadgets: the latest earbuds, fast chargers and smartwatches at unbeatable prices. F",
+          "source": "website"
+        }
+      ],
+      "expected": "Low-risk category",
+      "observed": {
+        "category": "Consumer electronics (earbuds, chargers, smartwatches)",
+        "riskTier": "low"
+      },
+      "severity": "M"
+    },
+    {
+      "id": "R1",
+      "group": "R",
+      "label": "Adverse media",
+      "reason": "No adverse coverage found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: Voltix Gadgets fraud scam",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "No severe adverse coverage about this business",
+      "observed": {
+        "minor": 0,
+        "severe": 0,
+        "regulatory": 0
+      },
+      "severity": "H"
+    },
+    {
+      "id": "R2",
+      "group": "R",
+      "label": "Review sentiment",
+      "reason": "Not enough review data to judge sentiment",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "Rating at least 2.5/5 and no non-delivery complaints",
+      "observed": null,
+      "severity": "L"
+    },
+    {
+      "id": "R3",
+      "group": "R",
+      "label": "Complaint pattern",
+      "reason": "No repeated scam complaints found",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "search: Voltix Gadgets scam complaints reddit",
+          "source": "crustdata:/web/search/live"
+        }
+      ],
+      "expected": "Fewer than 2 scam complaints naming the brand",
+      "observed": {
+        "searched": 0,
+        "scamComplaints": 0
+      },
+      "severity": "M"
+    },
+    {
+      "id": "S1",
+      "group": "S",
+      "label": "Business not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "S2",
+      "group": "S",
+      "label": "Founders not on sanctions lists",
+      "reason": "Sanctions lists not loaded",
+      "status": "UNKNOWN",
+      "evidence": [],
+      "expected": "No match at or above 0.7 in OFAC SDN / UN lists",
+      "observed": null,
+      "severity": "H"
+    },
+    {
+      "id": "N1",
+      "group": "N",
+      "label": "Shared contact details",
+      "reason": "No other application shares this phone, email, founder, address or email domain",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this phone, email, founder, address or email domain",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N2",
+      "group": "N",
+      "label": "Shared tracking IDs",
+      "reason": "No other application shares these analytics or pixel IDs",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares these analytics or pixel IDs",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    },
+    {
+      "id": "N3",
+      "group": "N",
+      "label": "Copy-paste website",
+      "reason": "No other application shares this website text",
+      "status": "PASS",
+      "evidence": [
+        {
+          "quote": "No other application shares this website text",
+          "source": "trustgate:network"
+        }
+      ],
+      "expected": "No other application shares these identifiers",
+      "observed": 0,
+      "severity": "M"
+    }
+  ],
+  "summary": "The application for Voltix Gadgets was rejected due to a low trust score of 30 and evidence of a dead-company takeover. Signal A6 indicates the business was dormant for 48 months and recently changed its category from paper products to consumer electronics, while signal C2 highlights a discrepancy between the claimed 2018 founding year and a domain registered only 40 days ago. Further concerns include signal C1, where the applicant claimed 25 employees despite only one being observed, and signal A3, which shows a 50% headcount drop. Additionally, signal B4 notes that the website lacks essential contact information such as an email, phone number, or postal address.",
+  "decision": "REJECT",
+  "createdAt": "2026-12-18T23:49:38.552Z",
+  "timingsMs": {
+    "news": 1,
+    "rules": 0,
+    "total": 989,
+    "intake": 0,
+    "company": 0,
+    "narrate": 244,
+    "network": 740,
+    "signals": 3,
+    "website": 1,
+    "classify": 0,
+    "founders": 0,
+    "identify": 1,
+    "sanctions": 1
+  },
+  "trustScore": 30,
+  "application": {
+    "id": "case_f0e54e2b82214c54",
+    "brand": "Voltix Gadgets",
+    "hqCity": "Pune",
+    "website": "https://voltix-gadgets.example",
+    "founders": [],
+    "hqCountry": "India",
+    "legalName": "Dormant Example Pvt Ltd",
+    "contactEmail": "onboarding@voltix-gadgets.example",
+    "contactPhone": "+91-90000-00012",
+    "claimedEmployees": 25,
+    "declaredCategory": "Consumer electronics (earbuds, chargers, smartwatches)",
+    "claimedFoundedYear": 2018,
+    "claimedMonthlyVolumeInr": null
+  },
+  "creditsUsed": 0,
+  "humanChecklist": [
+    "A6: investigate dormant company takeover (Likely dead-company takeover: dormant 48 months, domain only 40 days old and website story differs from Crustdata's description (word overlap 0.00), and the business category changed from \"Paper products & stationery\" to \"Consumer electronics (earbuds, chargers, smartwatches)\")",
+    "C1: investigate employee claim (Claimed 25 employees vs 1 observed on Crustdata (25×))",
+    "C2: investigate founding year claim (Claims founded in 2018 but the domain was registered only 40 days ago)",
+    "A2: confirm domain age (Domain registered only 40 days ago (under 90))",
+    "A3: confirm headcount trend (Headcount fell 50% (2 on 2025-12-01 to 1) within 6 months)",
+    "B4: confirm contact details (Website is missing email or phone and postal address)"
+  ],
+  "creditsByProvider": {
+    "rdap": 0,
+    "gemini": 0,
+    "crustdata": 0,
+    "firecrawl": 0
+  }
+}

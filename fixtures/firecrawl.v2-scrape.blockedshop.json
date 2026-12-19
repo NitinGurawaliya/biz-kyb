@@ -1,0 +1,17 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://blockedshop.in"
+    }
+  },
+  "_meta": {
+    "status": 403,
+    "note": "crafted: bot wall"
+  },
+  "response": {
+    "success": false,
+    "error": "Forbidden"
+  }
+}

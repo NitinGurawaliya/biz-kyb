@@ -1,0 +1,38 @@
+[
+ {
+  "id": 12,
+  "type": "Dead-company takeover",
+  "legal_name": "Dormant Example Pvt Ltd",
+  "brand": "Voltix Gadgets",
+  "website": "https://voltix-gadgets.example",
+  "contact_email": "onboarding@voltix-gadgets.example",
+  "contact_phone": "+91-90000-00012",
+  "declared_category": "Consumer electronics (earbuds, chargers, smartwatches)",
+  "claimed_employees": 25,
+  "claimed_founded_year": 2018,
+  "claimed_monthly_volume_inr": null,
+  "hq_city": "Pune",
+  "hq_country": "India",
+  "founders": [],
+  "expected": "REJECT",
+  "notes": "SIMULATED SCENARIO, fixture-only (fixtures/scenarios/dormant-takeover.json, case 12). Founded 2016, headcount <=2 for 48 months, 40-day-old domain, stationery -> electronics. Expect A6 FAIL(H)."
+ },
+ {
+  "id": 13,
+  "type": "Dead-company takeover",
+  "legal_name": "Dormant Paperworks Example Pvt Ltd",
+  "brand": "Papyra Studio",
+  "website": "https://papyra-studio.example",
+  "contact_email": "onboarding@papyra-studio.example",
+  "contact_phone": "+91-90000-00013",
+  "declared_category": "Stationery (notebooks, planners, paper crafts)",
+  "claimed_employees": 10,
+  "claimed_founded_year": 2017,
+  "claimed_monthly_volume_inr": null,
+  "hq_city": "Pune",
+  "hq_country": "India",
+  "founders": [],
+  "expected": "REFER",
+  "notes": "SIMULATED SCENARIO, fixture-only (case 13). Dormant pattern + 40-day-old domain, same stationery category. Expect A6 WARN, not FAIL."
+ }
+]

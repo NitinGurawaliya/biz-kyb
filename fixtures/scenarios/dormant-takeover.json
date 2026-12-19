@@ -1,0 +1,546 @@
+{
+ "scenarios": [
+  {
+   "_label": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+   "case": 12,
+   "company": {
+    "companyId": "sim-dormant-12",
+    "name": "Dormant Example Pvt Ltd",
+    "domain": "dormant-example-old.example",
+    "description": "Handmade stationery, notebooks and paper crafts studio in Pune.",
+    "industry": "Paper products & stationery",
+    "foundedYear": 2016,
+    "hqCountry": "India",
+    "hqCity": "Pune",
+    "headcount": 1,
+    "headcountHistory": [
+     {
+      "date": "2020-06-01",
+      "count": 14
+     },
+     {
+      "date": "2021-06-01",
+      "count": 9
+     },
+     {
+      "date": "2021-12-01",
+      "count": 4
+     },
+     {
+      "date": "2022-01-01",
+      "count": 1
+     },
+     {
+      "date": "2022-02-01",
+      "count": 1
+     },
+     {
+      "date": "2022-03-01",
+      "count": 2
+     },
+     {
+      "date": "2022-04-01",
+      "count": 1
+     },
+     {
+      "date": "2022-05-01",
+      "count": 1
+     },
+     {
+      "date": "2022-06-01",
+      "count": 2
+     },
+     {
+      "date": "2022-07-01",
+      "count": 1
+     },
+     {
+      "date": "2022-08-01",
+      "count": 1
+     },
+     {
+      "date": "2022-09-01",
+      "count": 2
+     },
+     {
+      "date": "2022-10-01",
+      "count": 1
+     },
+     {
+      "date": "2022-11-01",
+      "count": 1
+     },
+     {
+      "date": "2022-12-01",
+      "count": 2
+     },
+     {
+      "date": "2023-01-01",
+      "count": 1
+     },
+     {
+      "date": "2023-02-01",
+      "count": 2
+     },
+     {
+      "date": "2023-03-01",
+      "count": 1
+     },
+     {
+      "date": "2023-04-01",
+      "count": 1
+     },
+     {
+      "date": "2023-05-01",
+      "count": 2
+     },
+     {
+      "date": "2023-06-01",
+      "count": 1
+     },
+     {
+      "date": "2023-07-01",
+      "count": 1
+     },
+     {
+      "date": "2023-08-01",
+      "count": 2
+     },
+     {
+      "date": "2023-09-01",
+      "count": 1
+     },
+     {
+      "date": "2023-10-01",
+      "count": 1
+     },
+     {
+      "date": "2023-11-01",
+      "count": 2
+     },
+     {
+      "date": "2023-12-01",
+      "count": 1
+     },
+     {
+      "date": "2024-01-01",
+      "count": 2
+     },
+     {
+      "date": "2024-02-01",
+      "count": 1
+     },
+     {
+      "date": "2024-03-01",
+      "count": 1
+     },
+     {
+      "date": "2024-04-01",
+      "count": 2
+     },
+     {
+      "date": "2024-05-01",
+      "count": 1
+     },
+     {
+      "date": "2024-06-01",
+      "count": 1
+     },
+     {
+      "date": "2024-07-01",
+      "count": 2
+     },
+     {
+      "date": "2024-08-01",
+      "count": 1
+     },
+     {
+      "date": "2024-09-01",
+      "count": 1
+     },
+     {
+      "date": "2024-10-01",
+      "count": 2
+     },
+     {
+      "date": "2024-11-01",
+      "count": 1
+     },
+     {
+      "date": "2024-12-01",
+      "count": 1
+     },
+     {
+      "date": "2025-01-01",
+      "count": 1
+     },
+     {
+      "date": "2025-02-01",
+      "count": 1
+     },
+     {
+      "date": "2025-03-01",
+      "count": 2
+     },
+     {
+      "date": "2025-04-01",
+      "count": 1
+     },
+     {
+      "date": "2025-05-01",
+      "count": 1
+     },
+     {
+      "date": "2025-06-01",
+      "count": 2
+     },
+     {
+      "date": "2025-07-01",
+      "count": 1
+     },
+     {
+      "date": "2025-08-01",
+      "count": 1
+     },
+     {
+      "date": "2025-09-01",
+      "count": 2
+     },
+     {
+      "date": "2025-10-01",
+      "count": 1
+     },
+     {
+      "date": "2025-11-01",
+      "count": 1
+     },
+     {
+      "date": "2025-12-01",
+      "count": 2
+     }
+    ],
+    "trafficHistory": [],
+    "founders": []
+   },
+   "website": {
+    "requestedUrl": "https://voltix-gadgets.example",
+    "finalUrl": "https://voltix-gadgets.example/",
+    "finalDomain": "voltix-gadgets.example",
+    "statusCode": 200,
+    "sslValid": true,
+    "blocked": false,
+    "reachable": true,
+    "pages": [
+     {
+      "url": "https://voltix-gadgets.example/",
+      "kind": "home",
+      "statusCode": 200,
+      "text": "Voltix Gadgets: the latest earbuds, fast chargers and smartwatches at unbeatable prices. Free shipping across India."
+     }
+    ],
+    "policyPages": {},
+    "contact": {
+     "emails": [],
+     "phones": [],
+     "addresses": []
+    },
+    "tracking": {
+     "ga": [],
+     "gtm": [],
+     "metaPixel": []
+    },
+    "shingles": [],
+    "domainRegisteredAt": "2026-11-09T00:00:00Z",
+    "domainAgeDays": 40
+   },
+   "websiteClass": {
+    "actualCategory": "Consumer electronics (earbuds, chargers, smartwatches)",
+    "matchesDeclared": "yes",
+    "prohibitedItems": [],
+    "policiesPresent": {
+     "refund": true,
+     "terms": true,
+     "privacy": true,
+     "contact": true
+    },
+    "isPlaceholder": false,
+    "riskTier": "low",
+    "quotes": [
+     "Voltix Gadgets: the latest earbuds, fast chargers and smartwatches at unbeatable prices. F"
+    ]
+   },
+   "declaredCategory": "Consumer electronics (earbuds, chargers, smartwatches)"
+  },
+  {
+   "_label": "SIMULATED SCENARIO (synthetic, not a real company). Fixture-only; never point at a real domain.",
+   "case": 13,
+   "company": {
+    "companyId": "sim-dormant-13",
+    "name": "Dormant Paperworks Example Pvt Ltd",
+    "domain": "dormant-example-old.example",
+    "description": "Handmade stationery, notebooks and paper crafts studio in Pune.",
+    "industry": "Paper products & stationery",
+    "foundedYear": 2017,
+    "hqCountry": "India",
+    "hqCity": "Pune",
+    "headcount": 1,
+    "headcountHistory": [
+     {
+      "date": "2020-06-01",
+      "count": 14
+     },
+     {
+      "date": "2021-06-01",
+      "count": 9
+     },
+     {
+      "date": "2021-12-01",
+      "count": 4
+     },
+     {
+      "date": "2022-01-01",
+      "count": 1
+     },
+     {
+      "date": "2022-02-01",
+      "count": 1
+     },
+     {
+      "date": "2022-03-01",
+      "count": 2
+     },
+     {
+      "date": "2022-04-01",
+      "count": 1
+     },
+     {
+      "date": "2022-05-01",
+      "count": 1
+     },
+     {
+      "date": "2022-06-01",
+      "count": 2
+     },
+     {
+      "date": "2022-07-01",
+      "count": 1
+     },
+     {
+      "date": "2022-08-01",
+      "count": 1
+     },
+     {
+      "date": "2022-09-01",
+      "count": 2
+     },
+     {
+      "date": "2022-10-01",
+      "count": 1
+     },
+     {
+      "date": "2022-11-01",
+      "count": 1
+     },
+     {
+      "date": "2022-12-01",
+      "count": 2
+     },
+     {
+      "date": "2023-01-01",
+      "count": 1
+     },
+     {
+      "date": "2023-02-01",
+      "count": 2
+     },
+     {
+      "date": "2023-03-01",
+      "count": 1
+     },
+     {
+      "date": "2023-04-01",
+      "count": 1
+     },
+     {
+      "date": "2023-05-01",
+      "count": 2
+     },
+     {
+      "date": "2023-06-01",
+      "count": 1
+     },
+     {
+      "date": "2023-07-01",
+      "count": 1
+     },
+     {
+      "date": "2023-08-01",
+      "count": 2
+     },
+     {
+      "date": "2023-09-01",
+      "count": 1
+     },
+     {
+      "date": "2023-10-01",
+      "count": 1
+     },
+     {
+      "date": "2023-11-01",
+      "count": 2
+     },
+     {
+      "date": "2023-12-01",
+      "count": 1
+     },
+     {
+      "date": "2024-01-01",
+      "count": 2
+     },
+     {
+      "date": "2024-02-01",
+      "count": 1
+     },
+     {
+      "date": "2024-03-01",
+      "count": 1
+     },
+     {
+      "date": "2024-04-01",
+      "count": 2
+     },
+     {
+      "date": "2024-05-01",
+      "count": 1
+     },
+     {
+      "date": "2024-06-01",
+      "count": 1
+     },
+     {
+      "date": "2024-07-01",
+      "count": 2
+     },
+     {
+      "date": "2024-08-01",
+      "count": 1
+     },
+     {
+      "date": "2024-09-01",
+      "count": 1
+     },
+     {
+      "date": "2024-10-01",
+      "count": 2
+     },
+     {
+      "date": "2024-11-01",
+      "count": 1
+     },
+     {
+      "date": "2024-12-01",
+      "count": 1
+     },
+     {
+      "date": "2025-01-01",
+      "count": 1
+     },
+     {
+      "date": "2025-02-01",
+      "count": 1
+     },
+     {
+      "date": "2025-03-01",
+      "count": 2
+     },
+     {
+      "date": "2025-04-01",
+      "count": 1
+     },
+     {
+      "date": "2025-05-01",
+      "count": 1
+     },
+     {
+      "date": "2025-06-01",
+      "count": 2
+     },
+     {
+      "date": "2025-07-01",
+      "count": 1
+     },
+     {
+      "date": "2025-08-01",
+      "count": 1
+     },
+     {
+      "date": "2025-09-01",
+      "count": 2
+     },
+     {
+      "date": "2025-10-01",
+      "count": 1
+     },
+     {
+      "date": "2025-11-01",
+      "count": 1
+     },
+     {
+      "date": "2025-12-01",
+      "count": 2
+     }
+    ],
+    "trafficHistory": [],
+    "founders": []
+   },
+   "website": {
+    "requestedUrl": "https://papyra-studio.example",
+    "finalUrl": "https://papyra-studio.example/",
+    "finalDomain": "papyra-studio.example",
+    "statusCode": 200,
+    "sslValid": true,
+    "blocked": false,
+    "reachable": true,
+    "pages": [
+     {
+      "url": "https://papyra-studio.example/",
+      "kind": "home",
+      "statusCode": 200,
+      "text": "Papyra Studio: premium planners, journals and gift sets for modern creators. Order custom notebooks today."
+     }
+    ],
+    "policyPages": {},
+    "contact": {
+     "emails": [],
+     "phones": [],
+     "addresses": []
+    },
+    "tracking": {
+     "ga": [],
+     "gtm": [],
+     "metaPixel": []
+    },
+    "shingles": [],
+    "domainRegisteredAt": "2026-11-09T00:00:00Z",
+    "domainAgeDays": 40
+   },
+   "websiteClass": {
+    "actualCategory": "Stationery and paper crafts",
+    "matchesDeclared": "yes",
+    "prohibitedItems": [],
+    "policiesPresent": {
+     "refund": true,
+     "terms": true,
+     "privacy": true,
+     "contact": true
+    },
+    "isPlaceholder": false,
+    "riskTier": "low",
+    "quotes": [
+     "Papyra Studio: premium planners, journals and gift sets for modern creators. Order custom "
+    ]
+   },
+   "declaredCategory": "Stationery (notebooks, planners, paper crafts)"
+  }
+ ]
+}

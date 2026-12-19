@@ -1,0 +1,25 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/web/enrich/live",
+    "body": {
+      "urls": [
+        "https://blockedshop.in/"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "note": "crafted for T06 tests"
+  },
+  "response": [
+    {
+      "success": true,
+      "url": "https://blockedshop.in/",
+      "timestamp": 1,
+      "title": "Blocked Shop",
+      "http_status": 200,
+      "content": "<html><head><script>fbq('init','123456789012345');</script><script async src=\"https://www.googletagmanager.com/gtag/js?id=G-ABCD1234EF\"></script></head><body><h1>Blocked Shop</h1><p>Handmade candles and home fragrance for every room.</p><footer><a href=\"mailto:hello@blockedshop.in\">Email</a><p>Call us on +91 98765 43210</p><a href=\"/policies/refund-policy\">Refund policy</a></footer></body></html>"
+    }
+  ]
+}

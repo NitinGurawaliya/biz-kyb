@@ -1,0 +1,17 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://deadshop.in"
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "note": "crafted: DNS failure"
+  },
+  "response": {
+    "success": false,
+    "error": "Scrape failed: net::ERR_NAME_NOT_RESOLVED"
+  }
+}

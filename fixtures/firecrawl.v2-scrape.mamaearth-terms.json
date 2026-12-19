@@ -1,0 +1,27 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://mamaearth.in/pages/terms-conditions",
+      "formats": [
+        "markdown"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "note": "crafted for T06 tests"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "markdown": "# Terms and conditions\n\nBy using this website you agree to be bound by these terms. All orders are subject to acceptance and availability.\n",
+      "metadata": {
+        "statusCode": 200,
+        "url": "https://mamaearth.in/pages/terms-conditions",
+        "sourceURL": "https://mamaearth.in/pages/terms-conditions"
+      }
+    }
+  }
+}

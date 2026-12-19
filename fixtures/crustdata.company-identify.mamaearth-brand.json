@@ -1,0 +1,743 @@
+{
+  "_request": {
+    "method": "POST",
+    "url": "https://api.crustdata.com/company/identify",
+    "body": {
+      "names": [
+        "Mamaearth"
+      ]
+    }
+  },
+  "_meta": {
+    "status": 200,
+    "elapsedMs": 1152,
+    "creditsUsed": "0.2",
+    "headers": {
+      "x-credits-used": "0.2",
+      "x-ratelimit-limit": "5",
+      "x-ratelimit-remaining": "4",
+      "x-ratelimit-reset": "60",
+      "content-type": "application/json"
+    }
+  },
+  "response": [
+    {
+      "matched_on": "Mamaearth",
+      "match_type": "name",
+      "matches": [
+        {
+          "confidence_score": 1,
+          "company_data": {
+            "crustdata_company_id": 5844,
+            "basic_info": {
+              "name": "Mamaearth",
+              "crustdata_company_id": 5844,
+              "primary_domain": "mamaearth.in",
+              "all_domains": [
+                "honasa.in",
+                "mamaearth.com",
+                "mamaearth.in"
+              ],
+              "website": "https://mamaearth.in",
+              "professional_network_url": "https://www.linkedin.com/company/mama-earth-in",
+              "professional_network_id": "18636572",
+              "profile_name": "Mamaearth",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/abd84a21b10e518981d74550fda7ed2fe68897b9d2b87becedd30e498f036e51.jpg",
+              "description": "We are parents just like you. Our journey began when we, Ghazal and Varun, were expecting our first child. That’s the time we turned from a bungee jumping, pub hopping, carefree couple to basically a couple of safety wardens. Everything had to be safe, kosher & googled. When the morning sickness became a routine, we were shocked to find that there were no safer alternatives to pills and ended up having to struggle a lot.After 9 rigorous months, we were finally blessed with our tiny little bundle of joy and just like you and every other parent in the world; we too wanted the best for our cute bambino. So we wore our spyglasses & did all the possible research available. Whoa, we were shocked to see how most baby products, be it lotion or shampoo contained toxins which have proven to be harmful to the little ones. We were worried sick and it wasn’t just our baby we were worried about but also for all the little ones we knew in our friend circle. That’s when we decided to do something about it & create products which were completely safe & certified toxin free. A brand, by a parent, for the parent. A brand which develops products from world-class research and attempts to solve every little problem that we as parents face. With the aim of making products which are mum-baby friendly, toxin-free, meet stringent international standards & are basically ultra-awesome, Mamaearth was born.",
+              "company_type": "Privately Held",
+              "year_founded": 2016,
+              "employee_count_range": "51-200",
+              "markets": [
+                "PRIVATE"
+              ],
+              "industries": [
+                "Health, Wellness & Fitness"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 1,
+          "company_data": {
+            "crustdata_company_id": 8262700,
+            "basic_info": {
+              "name": "mamaearth",
+              "crustdata_company_id": 8262700,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "http://www.mamaearth.in",
+              "professional_network_url": "https://www.linkedin.com/company/mamaearth001",
+              "professional_network_id": "89882109",
+              "profile_name": "mamaearth",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/c70c5cd44160570fc088de4d63c76d862176aa59fc1fd5df03ddf94f0c46ef0b.jpg",
+              "description": null,
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "5001-10000",
+              "markets": [],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 1,
+          "company_data": {
+            "crustdata_company_id": 9340681,
+            "basic_info": {
+              "name": "mamaearth",
+              "crustdata_company_id": 9340681,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "http://www.mamaearth.in",
+              "professional_network_url": "https://www.linkedin.com/company/mamaearth009",
+              "professional_network_id": "89884946",
+              "profile_name": "mamaearth",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/bd84d997b3de3d3d77526a3fcb6c694ea1b84feee9a2df2b7c5a389c33f0517b.jpg",
+              "description": null,
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "5001-10000",
+              "markets": [],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.8,
+          "company_data": {
+            "crustdata_company_id": 10222181,
+            "basic_info": {
+              "name": "Mamaearth Srilanka",
+              "crustdata_company_id": 10222181,
+              "primary_domain": "mamaearth.lk",
+              "all_domains": [
+                "mamaearth.lk"
+              ],
+              "website": "https://mamaearth.lk",
+              "professional_network_url": "https://www.linkedin.com/company/mamaearth-srilanka",
+              "professional_network_id": "78812828",
+              "profile_name": "Mamaearth Srilanka",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/24017d58e69816a8909fc91810bb484c1e01db4eed0125001f4f766dd8966722.jpg",
+              "description": "Explore 100% toxin-free and safe skincare products by Mamaearth that are formulated with love and the goodness of natural ingredients.",
+              "company_type": "Privately Held",
+              "year_founded": 2019,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Cosmetics"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.8,
+          "company_data": {
+            "crustdata_company_id": 32515325,
+            "basic_info": {
+              "name": "Mamaearth Global",
+              "crustdata_company_id": 32515325,
+              "primary_domain": "mamaearth.com",
+              "all_domains": [
+                "mamaearth.com"
+              ],
+              "website": "https://mamaearth.com/",
+              "professional_network_url": "https://www.linkedin.com/company/mamaearth-global",
+              "professional_network_id": "107854218",
+              "profile_name": "Mamaearth Global",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/171ffabad6c92f6012b366e31facb68db5b81f60fecc3b7a9f8ac0f279579f79.jpg",
+              "description": null,
+              "company_type": "Public Company",
+              "year_founded": null,
+              "employee_count_range": "501-1000",
+              "markets": [],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.8,
+          "company_data": {
+            "crustdata_company_id": 32515329,
+            "basic_info": {
+              "name": "Mamaearth Dummy",
+              "crustdata_company_id": 32515329,
+              "primary_domain": "mamaearth.in",
+              "all_domains": [
+                "mamaearth.com",
+                "mamaearth.in"
+              ],
+              "website": "https://mamaearth.in/",
+              "professional_network_url": "https://www.linkedin.com/company/mamaearth-dummy",
+              "professional_network_id": "89197953",
+              "profile_name": "Mamaearth Dummy",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/0c7709dd3f0400ca4ed17ddcbc2931cd07052f81ee19a8f18793d1d869d7d68b.jpg",
+              "description": null,
+              "company_type": "Public Company",
+              "year_founded": null,
+              "employee_count_range": "51-200",
+              "markets": [],
+              "industries": [
+                "Wellness and Fitness Services",
+                "Recreational Facilities",
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 29402100,
+            "basic_info": {
+              "name": "MamaearthArabia",
+              "crustdata_company_id": 29402100,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/mamaearth-arabia",
+              "professional_network_id": "69453042",
+              "profile_name": "MamaearthArabia",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/231f77298b1315763ce122f44c6e1bb359c54dd382f75c94e82acae52da3c75f.jpg",
+              "description": "Explore 100% toxin-free and safe skincare products by Mamaearth that are formulated with love and the goodness of natural ingredients.",
+              "company_type": "Privately Held",
+              "year_founded": null,
+              "employee_count_range": "201-500",
+              "markets": [],
+              "industries": [
+                "Wellness and Fitness Services",
+                "Recreational Facilities",
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.6,
+          "company_data": {
+            "crustdata_company_id": 73465514,
+            "basic_info": {
+              "name": "MamaearthReview",
+              "crustdata_company_id": 73465514,
+              "primary_domain": "mamaearthreview.in",
+              "all_domains": [
+                "mamaearthreview.in"
+              ],
+              "website": "https://www.mamaearthreview.in/",
+              "professional_network_url": "https://www.linkedin.com/company/mamaearthreviews",
+              "professional_network_id": "92815031",
+              "profile_name": "MamaearthReview",
+              "logo_permalink": null,
+              "description": "Mamaearth Review is your go-to source for honest and detailed reviews of Mamaearth's natural and toxin-free baby and mom care products. We understand the importance of choosing safe and effective products for your little ones, which is why we provide in-depth analysis and feedback on each product, based on our personal experiences and research. Our mission is to help parents make informed decisions and create a healthy and happy environment for their families. From shampoos and lotions to mosquito repellents and household cleaners, Mamaearth Review covers it all. Join us on our journey towards a healthier and greener lifestyle!",
+              "company_type": "Public Company",
+              "year_founded": null,
+              "employee_count_range": "1001-5000",
+              "markets": [],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 15745674,
+            "basic_info": {
+              "name": "mamabirth",
+              "crustdata_company_id": 15745674,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/mama-birth",
+              "professional_network_id": "101552059",
+              "profile_name": "mamabirth",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/258ddd0e11310aa4fc7a43594c49613cd1cdca8afde015bf2bfaea82bbb8eaec.jpg",
+              "description": "En réconciliant le corps, les sens et l’âme, mamabirth soutient une maternité plus sereine, plus incarnée et profondément humaine pour la mère et pour le bébé.mamabirth est une marque de beauté holistique dédiée à la grossesse, au post-partum et au bébé. Elle transforme chaque geste de soin en un rituel de reconnexion émotionnelle, sensorielle et physique. Des essentiels pour le corps, le visage, les sens et l’âme, formulés en aromathérapie 100 % d’origine naturelle.Une marque qui célèbre le soin comme un langage : celui du lien, du toucher, de la présence et d’une maternité profondément vécue.",
+              "company_type": "Privately Held",
+              "year_founded": 2023,
+              "employee_count_range": "myself only",
+              "markets": [],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 11842841,
+            "basic_info": {
+              "name": "MamaMarta",
+              "crustdata_company_id": 11842841,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": null,
+              "professional_network_url": "https://www.linkedin.com/company/mamamarta",
+              "professional_network_id": "104610865",
+              "profile_name": "MamaMarta",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/3085e9e4ed7cc055971c933a865ce9b221c77f7deeb813310345c28b125ef469.jpg",
+              "description": null,
+              "company_type": "Sole Proprietorship",
+              "year_founded": null,
+              "employee_count_range": "myself only",
+              "markets": [],
+              "industries": [
+                "Design Services",
+                "Professional Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 63909561,
+            "basic_info": {
+              "name": "mjm.earth",
+              "crustdata_company_id": 63909561,
+              "primary_domain": "mjm.earth",
+              "all_domains": [
+                "mjm.earth"
+              ],
+              "website": "http://mjm.earth",
+              "professional_network_url": "https://www.linkedin.com/company/mjm-earth",
+              "professional_network_id": "110434404",
+              "profile_name": "mjm.earth",
+              "logo_permalink": null,
+              "description": null,
+              "company_type": "Sole Proprietorship",
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Professional Training and Coaching",
+                "Education"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 62356248,
+            "basic_info": {
+              "name": "mamaaearth",
+              "crustdata_company_id": 62356248,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "https://thabsheera.digiskillzlearning.com/",
+              "professional_network_url": "https://www.linkedin.com/company/lumiglomanjeri",
+              "professional_network_id": "106196872",
+              "profile_name": "mamaaearth",
+              "logo_permalink": null,
+              "description": null,
+              "company_type": "Self-Employed",
+              "year_founded": null,
+              "employee_count_range": "myself only",
+              "markets": [],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 26492462,
+            "basic_info": {
+              "name": "Mamaerarth Bangladesh",
+              "crustdata_company_id": 26492462,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "https://www.facebook.com/MamaearthBangladesh/",
+              "professional_network_url": "https://www.linkedin.com/company/mamaerarth-bangladesh",
+              "professional_network_id": "69941539",
+              "profile_name": "Mamaerarth Bangladesh",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/99e7dd9d637d11c27ae5b479029d60e228cba580a7a5c7dca1753be8c8c18c67.jpg",
+              "description": "We stand for toxin-free products— more than that we stand for a better way of living. Our latest campaign comes with the tagline of “Goodness Inside”.Mamaearth launched  in Bangladesh on 14th January, 2020.",
+              "company_type": "Privately Held",
+              "year_founded": 2020,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 73062332,
+            "basic_info": {
+              "name": "mamasearth",
+              "crustdata_company_id": 73062332,
+              "primary_domain": "mamasbeauty.care",
+              "all_domains": [
+                "mamasbeauty.care"
+              ],
+              "website": "http://mamasbeauty.care",
+              "professional_network_url": "https://www.linkedin.com/company/mamasearth",
+              "professional_network_id": "82837239",
+              "profile_name": "mamasearth",
+              "logo_permalink": null,
+              "description": null,
+              "company_type": "Public Company",
+              "year_founded": null,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Personal Care Services",
+                "Personal and Laundry Services",
+                "Consumer Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 20011533,
+            "basic_info": {
+              "name": "Mamamart",
+              "crustdata_company_id": 20011533,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "http://mamamart-bali.business.site",
+              "professional_network_url": "https://www.linkedin.com/company/mamamart",
+              "professional_network_id": "89006307",
+              "profile_name": "Mamamart",
+              "logo_permalink": null,
+              "description": "Mamamart is a company based out of Jl. Perkutut No.7, Dajan Peken, Kec. Tabanan, Kabupaten Tabanan, Bali 82114, Indonesia.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 72352782,
+            "basic_info": {
+              "name": "MamaEatz",
+              "crustdata_company_id": 72352782,
+              "primary_domain": "mamaeatz.com",
+              "all_domains": [
+                "mamaeatz.com"
+              ],
+              "website": "https://www.mamaeatz.com/",
+              "professional_network_url": "https://www.linkedin.com/company/mamaeatz",
+              "professional_network_id": "70449737",
+              "profile_name": "MamaEatz",
+              "logo_permalink": null,
+              "description": "We are a group of lifelong foodies inspired by our Mama's cooking who always dared to try something new and something different. Building on our personal experiences of east meets west, we are bringing the same concepts to our food by mixing and matching the styles and flavors of the most popular world cuisines. We will promise that the spirit of experimenting and creating delicious combinations will be an ongoing process and we hope you enjoy our work as much as we enjoy bringing it to you.",
+              "company_type": "Partnership",
+              "year_founded": 2018,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Hospitality",
+                "Accommodation and Food Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 69368911,
+            "basic_info": {
+              "name": "🌱 mamma.earth",
+              "crustdata_company_id": 69368911,
+              "primary_domain": "mamma.earth",
+              "all_domains": [
+                "mamma.earth"
+              ],
+              "website": "https://mamma.earth",
+              "professional_network_url": "https://www.linkedin.com/company/mamma-earth",
+              "professional_network_id": "109676897",
+              "profile_name": "🌱 mamma.earth",
+              "logo_permalink": null,
+              "description": "You did not train to become a web developer, email marketer, or tech troubleshooter. You trained to do the work that changes lives.Yet, holistic practitioners face a quiet, unnamed exhaustion. When your courses, emails, bookings, and website live on separate, disconnected platforms, you pay a heavy energetic and financial price. This is a systems problem.mamma.earth is the structural solution.We build, nurture, and grow complete digital homes specifically architected for the healing arts, life thresholds, soul-work, alternative education, and creative facilitation. We provide an organic alternative to extraction-based software—handling your end-to-end digital infrastructure so you can rest into your zone of genius.🌀 The Integrated Sanctuary (All Under One Roof)We migrate and manage your digital ecosystem as a single, coherent environment:• Beautiful Interfaces: Professional websites designed with calm UI/UX patterns.• Integrated Systems: Seamless booking loops, course hosting, automated email, and client care.• Data Sovereignty: Your domain, contacts, and content remain entirely yours. No lock-ins.🌱 Our Growth ArchitectureWe meet your practice where it is today through a rolling monthly partnership:• Seedling: For solo practitioners bringing their work online.• Sapling: For teachers holding courses, groups, and community in one place.• Deep Root: For school founders and lineages building a global legacy.⚖️ Our Guiding Philosophy• Integrity over optimization• Sustainability over speed• Relationship over transaction• Care over extraction• Depth over reach🌍 Sacred EconomicsRegeneration is written into our core code, not added as an afterthought. 1% of all memberships are directly reinvested into systemic restoration through TreeSisters.org.🍵 Explore our ground or book a 30-minute Tea Call: www.mamma.earth",
+              "company_type": "Privately Held",
+              "year_founded": 2025,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Technology, Information and Media"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 66241132,
+            "basic_info": {
+              "name": "MamaSaath",
+              "crustdata_company_id": 66241132,
+              "primary_domain": "mamasaath.com",
+              "all_domains": [
+                "mamasaath.com"
+              ],
+              "website": "http://www.mamasaath.com",
+              "professional_network_url": "https://www.linkedin.com/company/mamasaath",
+              "professional_network_id": "116042603",
+              "profile_name": "MamaSaath",
+              "logo_permalink": null,
+              "description": "MamaSaath is a holistic postpartum support platform built for every mother navigating life after childbirth and beyond.We understand that motherhood is beautiful and also deeply challenging. From emotional ups and downs to rebuilding fitness, rediscovering nutrition, relaunching a career, and raising a child with confidence mothers deserve real, meaningful support at every step.At MamaSaath, we bring it all together:🧠 Emotional Wellbeing :-Guided support to help mothers heal, feel seen, and thrive mentally🥗 Fitness & Nutrition:- Personalized plans designed for postpartum recovery and long-term health and right nutrition.💼 Career Relaunch :-Resources and mentorship to help mothers return to work on their own terms👶 Parenting & Childcare:-Practical guidance to raise happy, healthy children with confidence",
+              "company_type": "Sole Proprietorship",
+              "year_founded": 2026,
+              "employee_count_range": "myself only",
+              "markets": [],
+              "industries": [
+                "Wellness and Fitness Services",
+                "Recreational Facilities",
+                "Entertainment Providers"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 65579529,
+            "basic_info": {
+              "name": "MathEarth Inc.",
+              "crustdata_company_id": 65579529,
+              "primary_domain": "mathearth.com",
+              "all_domains": [
+                "mathearth.com"
+              ],
+              "website": "https://www.mathearth.com/",
+              "professional_network_url": "https://www.linkedin.com/company/mathearth-inc",
+              "professional_network_id": "116009918",
+              "profile_name": "MathEarth Inc.",
+              "logo_permalink": null,
+              "description": "We combine mathematics, engineering, and intelligent automation to build smarter, more resilient water networks — ensuring reliable performance, sustainability, and next-generation infrastructure management.",
+              "company_type": "Privately Held",
+              "year_founded": 2017,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Civil Engineering",
+                "Construction"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 73948762,
+            "basic_info": {
+              "name": "Momearth",
+              "crustdata_company_id": 73948762,
+              "primary_domain": null,
+              "all_domains": [],
+              "website": "http://momearth.free.nf/",
+              "professional_network_url": "https://www.linkedin.com/company/momearth",
+              "professional_network_id": "99097783",
+              "profile_name": "Momearth",
+              "logo_permalink": null,
+              "description": "\"Welcome to Momearth, where natural radiance takes center stage in our curated skincare essentials. Our lipsticks, sunscreens, and facewashes are meticulously crafted to embrace the purity of Earth's bounty. Join us in celebrating authentic beauty and embark on a skincare journey that harmonizes with the essence of nature. 🌿💄✨ #MomearthBeauty #NaturalHarmony #SkincareEssentials\"",
+              "company_type": "Self-Employed",
+              "year_founded": 2023,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Personal Care Product Manufacturing",
+                "Chemical Manufacturing",
+                "Manufacturing"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 68433936,
+            "basic_info": {
+              "name": "Masaarth",
+              "crustdata_company_id": 68433936,
+              "primary_domain": "masaarth.com",
+              "all_domains": [
+                "masaarth.com"
+              ],
+              "website": "http://www.masaarth.com",
+              "professional_network_url": "https://www.linkedin.com/company/masaarth",
+              "professional_network_id": "111556223",
+              "profile_name": "Masaarth",
+              "logo_permalink": null,
+              "description": null,
+              "company_type": "Sole Proprietorship",
+              "year_founded": null,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Food and Beverage Services",
+                "Accommodation and Food Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 4091994,
+            "basic_info": {
+              "name": "MathEarth",
+              "crustdata_company_id": 4091994,
+              "primary_domain": "mathearth.com",
+              "all_domains": [
+                "mathearth.com"
+              ],
+              "website": "https://www.mathearth.com/",
+              "professional_network_url": "https://www.linkedin.com/company/mathearth",
+              "professional_network_id": "89728903",
+              "profile_name": "MathEarth",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/403cc519257083ce844381514c81443b3693210f0966313bb63460b646e5b420.jpg",
+              "description": "MathEarth specializes in delivering innovative solutions for next-generation pipeline systems. Our cutting-edge technologies—leveraging the power of the Internet of Things, machine learning, and cloud computing—enable real-time pipeline operation monitoring, automatic anomaly detection, event classification and localization, and operational analysis for urban water distribution networks. To stay at the forefront of technological innovation, MathEarth is dedicated to assembling a world-class team of experts and conducting extensive research, revolutionizing pipeline management with smarter, more efficient, and reliable solutions.",
+              "company_type": "Privately Held",
+              "year_founded": 2017,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Civil Engineering",
+                "Construction"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 64217241,
+            "basic_info": {
+              "name": "Mahaarth",
+              "crustdata_company_id": 64217241,
+              "primary_domain": "mahaarth.com",
+              "all_domains": [
+                "mahaarth.com"
+              ],
+              "website": "https://mahaarth.com/",
+              "professional_network_url": "https://www.linkedin.com/company/mahaarth",
+              "professional_network_id": "107898434",
+              "profile_name": "Mahaarth",
+              "logo_permalink": null,
+              "description": "We provide secured and unsecured business loans for MSMEs and Startups, personal loans and home loans for professionals.",
+              "company_type": "Privately Held",
+              "year_founded": 2025,
+              "employee_count_range": "11-50",
+              "markets": [],
+              "industries": [
+                "Financial Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 16572876,
+            "basic_info": {
+              "name": "Mamaheart Nannies",
+              "crustdata_company_id": 16572876,
+              "primary_domain": "mamaheartnannies.com",
+              "all_domains": [
+                "mamaheartnannies.com"
+              ],
+              "website": "https://www.mamaheartnannies.com",
+              "professional_network_url": "https://www.linkedin.com/company/mamaheart-nannies",
+              "professional_network_id": "68055623",
+              "profile_name": "Mamaheart Nannies",
+              "logo_permalink": "https://crustdata-media.s3.us-east-2.amazonaws.com/company/ee676800378c61aa35c505ee9fb351c048bfa780a7a8e609f44b4b2f0cc04d3f.jpg",
+              "description": "At Mamaheart our mission is simple: to create a purposeful and personal family-nanny connection. We know that searching for childcare can be overwhelming and time-consuming and we are passionate about eliminating the stress that can come with trying to find the right match. To us, a Mamaheart comes in many different forms – it’s the first-time mom whose concerned about finding an extension of her heart to care for her newborn when heading back to work, it’s the Super-dads who are looking for extra hands to entertain their twin toddlers after preschool a few hours per week so they can pour further into their careers without worrying about home life, it’s the nanny whose chosen to lovingly care for and protect another’s child. Mamaheart, to us, ultimately embodies the desire of our communities to lovingly impact, protect, guide, and nurture children.",
+              "company_type": "Privately Held",
+              "year_founded": 2020,
+              "employee_count_range": "2-10",
+              "markets": [],
+              "industries": [
+                "Staffing and Recruiting",
+                "Administrative and Support Services"
+              ]
+            },
+            "social_profiles": null
+          }
+        },
+        {
+          "confidence_score": 0.4,
+          "company_data": {
+            "crustdata_company_id": 73286679,
+            "basic_info": {
+              "name": "MAMABirth Education",
+              "crustdata_company_id": 73286679,
+              "primary_domain": "mamabirtheducation.com",
+              "all_domains": [
+                "mamabirtheducation.com"
+              ],
+              "website": "http://mamabirtheducation.com",
+              "professional_network_url": "https://www.linkedin.com/company/mamabirth-education",
+              "professional_network_id": "88762978",
+              "profile_name": "MAMABirth Education",
+              "logo_permalink": null,
+              "description": "MAMABirth Education is a company based out of 38 Gatehouse Dr, Kensington, Victoria, Australia.",
+              "company_type": null,
+              "year_founded": null,
+              "employee_count_range": null,
+              "markets": [],
+              "industries": []
+            },
+            "social_profiles": null
+          }
+        }
+      ]
+    }
+  ]
+}
